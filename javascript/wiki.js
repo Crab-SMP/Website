@@ -12,7 +12,7 @@
     { t: 'The world', u: 'world.html', c: 'Survival', i: 'globe', d: 'World border, the Nether, the End, build limits and caps.', k: 'border nether end dimension build zone limits boats minecarts tnt chain mob cap projectiles lag clear' },
     { t: 'Coins and earning', u: 'money.html', c: 'Money', i: 'money', d: 'How coins work and the best ways to earn them.', k: 'money coins balance pay earn baltop cashout afk playtime mailbox' },
     { t: 'Shop and selling', u: 'shop.html', c: 'Money', i: 'shop', d: 'Buy and sell prices for everything in /shop.', k: 'shop sell prices buy autosell worth enchantments sell value potions' },
-    { t: 'Trading and bounties', u: 'trading.html', c: 'Money', i: 'coins_transfer', d: 'Paying players, the mailbox, trades, auctions and bounties.', k: 'trade auction ah pay bounty mail mailbox send coins orders' },
+    { t: 'Trading and bounties', u: 'trading.html', c: 'Money', i: 'coins_transfer', d: 'Paying players, the mailbox, trades, auctions and bounties.', k: 'trade auction ah pay bounty mail mailbox send coins orders coinflip casino dice slots roulette highlow gamble' },
     { t: 'Crates and keys', u: 'crates.html', c: 'Money', i: 'key_common', d: 'Every crate, how to get keys and what is inside.', k: 'crate keys common epic mythic loot odds goodie bag jackpot claim' },
     { t: 'Spawners', u: 'spawners.html', c: 'Money', i: 'spawner', d: 'Smart spawners, stacking, locks and champions.', k: 'spawner stack mob drops xp champion lock bonus' },
     { t: 'Kits', u: 'kits.html', c: 'Money', i: 'closed_chest', d: 'The starter kit, the Discord Kit and the store kits.', k: 'kit starter discord store cooldown' },

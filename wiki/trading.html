@@ -108,6 +108,7 @@
           <a href="#auction">Auction house</a>
           <a href="#orders">Buy orders</a>
           <a href="#coinflip">Coinflip</a>
+          <a href="#casino">Casino games</a>
           <a href="#bounties">Bounties</a>
           <a href="#death-tax">Death tax</a>
           <a href="#betting">Duel betting</a>
@@ -231,9 +232,23 @@
           <p><button class="cmd" type="button" data-copy="/coinflip" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/coinflip</button> is a flip against the house, not against another player. It is a fair 50% chance at even money: win and you gain your wager, lose and you lose it. Over time you break even.</p>
           <ul class="bullets">
             <li>You need at least 10 coins.</li>
-            <li>You choose your wager with a slider, from 10% of your balance up to all of it.</li>
+            <li>You choose your wager with a slider, from 10% of your balance up to all of it, and never more than 1,000,000,000 coins.</li>
             <li>After a short "Flipping..." the result is shown to everyone online.</li>
           </ul>
+        </section>
+
+        <section class="guide-sec" id="casino" aria-labelledby="casino-title">
+          <h2 id="casino-title">Casino games</h2>
+          <p>Four more games against the house use the same wager rules as coinflip: at least 10 coins, a wager from 10% of your balance up to all of it, never more than 1,000,000,000 coins, and the result shown to everyone online. Dice and high low are fair; slots and roulette keep a small cut for the house.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Game</th><th scope="col">How it works</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><button class="cmd" type="button" data-copy="/dice" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/dice</button></th><td>Pick a number from 1 to 6. If the roll matches, you win 5 times your wager.</td></tr>
+              <tr><th scope="row"><button class="cmd" type="button" data-copy="/slots" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/slots</button></th><td>Three reels of Coal, Iron, Gold, Emerald, Diamond and Crab. Three of a kind wins 5 to 50 times your wager, rarer symbols paying more. Any pair gives your wager back.</td></tr>
+              <tr><th scope="row"><button class="cmd" type="button" data-copy="/roulette" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/roulette</button></th><td>15 pockets: 7 red, 7 black and 1 green. Red or black wins your wager again; green wins 13 times your wager.</td></tr>
+              <tr><th scope="row"><button class="cmd" type="button" data-copy="/highlow" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/highlow</button></th><td>You are dealt a card from 2 to ace. Guess whether the next card is higher or lower; a tie loses. The less likely your guess, the more it pays, and the menu shows each payout. Closing the menu keeps the same card.</td></tr>
+            </tbody>
+          </table></div>
         </section>
 
         <section class="guide-sec" id="bounties" aria-labelledby="bounties-title">
