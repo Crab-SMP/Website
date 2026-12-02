@@ -83,274 +83,277 @@
 
 <main id="main">
 
-  <header class="guide-hero">
-    <div class="guide-hero__bg" aria-hidden="true"></div>
-    <div class="shell shell--guide">
-      <nav class="crumbs" aria-label="Breadcrumb" data-enter>
-        <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Progression</span>
-      </nav>
-      <div class="guide-hero__head" data-enter>
-        <span class="icon-slot icon-slot--lg"><img class="glyph glyph--3" src="../media/icons/glyph/fish.png" alt="" /></span>
-        <div>
+  <div class="shell shell--wide docs">
+    <aside class="docs__side">
+      <nav class="wiki-nav" aria-label="All guides" data-wiki-nav></nav>
+    </aside>
+    <article class="docs__main">
+      <header class="guide-head" data-enter>
+        <div class="guide-head__bar">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Progression</span>
+          </nav>
+          <button class="search-key" type="button" data-search><i class="i i-search" aria-hidden="true"></i><span>Search</span><kbd class="kbd">/</kbd></button>
+        </div>
+        <div class="guide-head__title">
+          <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/fish.png" alt="" /></span>
           <h1>Fishing</h1>
-          <p class="lead">Seven custom rods, four loot tables and a pond at spawn.</p>
         </div>
-      </div>
-    </div>
-  </header>
-
-  <nav class="subnav" aria-label="On this page" data-toc data-subnav>
-    <div class="shell shell--guide subnav__track">
-      <a href="#rules">How custom fishing works</a>
-      <a href="#rods">The seven rods</a>
-      <a href="#get-rods">Where rods come from</a>
-      <a href="#loot">Loot tables</a>
-      <a href="#legendary">Legendary catches</a>
-      <a href="#rewards">Skill XP and battle pass points</a>
-    </div>
-  </nav>
-
-  <div class="shell shell--guide guide">
-
-    <aside class="tldr" data-pop aria-labelledby="tldr-title">
-      <h2 id="tldr-title">In short</h2>
-      <ul>
-        <li>Custom loot only works in the <strong>spawn pond</strong> and only with one of the <strong>seven named rods</strong>.</li>
-        <li><strong>25%</strong> of casts reel in nothing. The Coral Rod cuts that to <strong>10%</strong>.</li>
-        <li>Rods cost <strong>40,000 to 950,000 coins</strong> in the shop, or you can win them from crates and the battle pass.</li>
-        <li>Better rods use better loot tables: Tide, Gilded, Nexus and Crab King. The best prizes, such as Crab and Nexus gear, are <strong>rare catches</strong>.</li>
-        <li>Every catch gives <strong>15 Fishing XP</strong>, or <strong>100</strong> for a legendary one.</li>
-      </ul>
-    </aside>
-
-    <section class="guide-sec" id="rules" aria-labelledby="rules-title">
-      <h2 id="rules-title">How custom fishing works</h2>
-      <p>The seven custom rods only give their loot in the <b>spawn pond</b>, which is any water inside the spawn area. Fish anywhere else and the rod behaves like a normal enchanted fishing rod. A plain vanilla rod in the pond also fishes normally and gets no custom loot.</p>
-      <p>Your catch shows up in chat. Legendary catches are announced to everyone at spawn and in the Discord.</p>
-      <ul class="bullets">
-        <li>Every cast has a <b>25% chance to reel in nothing</b>. An empty reel gives no loot, no perk, no skill XP and no points. The Coral Rod cuts this to 10%, and the Fishing skill perk Steady Line cuts it by a fifth more: 20%, or 8% with the Coral Rod.</li>
-        <li>Rods lose durability like any tool. Unbreaking helps, and the Nexus, Abyssal and Crab King's rods also have Mending.</li>
-        <li>You can rename a rod at an anvil without losing its perk.</li>
-        <li>Fishing keys arrive as key items in your inventory.</li>
-      </ul>
-    </section>
-
-    <section class="guide-sec" id="rods" aria-labelledby="rods-title">
-      <h2 id="rods-title">The seven rods</h2>
-      <p>Each rod uses one of four loot tables. Coral, Prismarine and Abyssal are side steps: they use the same table as the rod before them but swap the perk.</p>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Rod</th><th>Perk</th><th>Loot table</th><th>Shop price</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">Tide Rod</th><td>Steady Hands: a beginner rod with a touch of Lure</td><td>Tide</td><td><span class="money">40,000 coins</span></td></tr>
-          <tr><th scope="row">Coral Rod</th><td>Sure Hook: empty casts drop from 25% to 10%</td><td>Tide</td><td><span class="money">55,000 coins</span></td></tr>
-          <tr><th scope="row">Gilded Rod</th><td>Midas Tug: 30 to 100 bonus coins on every catch, with a 12% chance the bonus is tripled</td><td>Gilded</td><td><span class="money">180,000 coins</span></td></tr>
-          <tr><th scope="row">Prismarine Rod</th><td>Deep Wisdom: 30 to 70 XP on every catch</td><td>Gilded</td><td><span class="money">180,000 coins</span></td></tr>
-          <tr><th scope="row">Nexus Rod</th><td>Void Pull: 20% of catches hook a second reward</td><td>Nexus</td><td><span class="money">500,000 coins</span></td></tr>
-          <tr><th scope="row">Abyssal Rod</th><td>Keyhook: 10% of catches also give an Epic Key</td><td>Nexus</td><td><span class="money">550,000 coins</span></td></tr>
-          <tr><th scope="row">Crab King's Rod</th><td>Shell Luck: rare catches come up twice as often, on 0.6% of catches</td><td>Crab King</td><td><span class="money">950,000 coins</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>Fishing skill perks work alongside rod perks: Double Hook stacks with Void Pull, Steady Line with Sure Hook and Lucky Lure with Shell Luck. Haggler raises coin catches but not the Midas Tug bonus. See <a href="skills.html#perks">Skills</a>.</p>
-    </section>
-
-    <section class="guide-sec" id="get-rods" aria-labelledby="get-rods-title">
-      <h2 id="get-rods-title">Where rods come from</h2>
-      <p>Every rod can be bought in the <button class="cmd" type="button" data-copy="/shop" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/shop</button> under Weapons and Specials. You can also win them.</p>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Source</th><th>Rods</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">Shop</th><td>All seven</td></tr>
-          <tr><th scope="row">Common crate</th><td>Tide, Coral</td></tr>
-          <tr><th scope="row">Epic crate</th><td>Gilded, Prismarine</td></tr>
-          <tr><th scope="row">Mythic crate</th><td>Nexus, Abyssal, Crab King's</td></tr>
-          <tr><th scope="row">Battle pass</th><td>Free tier 20: Tide. Premium tier 25: Gilded. Premium tier 50: Nexus. Premium tier 100: Crab King's</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>See <a href="crates.html">Crates</a> and <a href="battlepass.html">Battle pass and quests</a>.</p>
-    </section>
-
-    <section class="guide-sec" id="loot" aria-labelledby="loot-title">
-      <h2 id="loot-title">Loot tables</h2>
-      <p>Chances are the share of catches that are not empty. Multiply by 0.75 to get the chance per cast, or by 0.9 with the Coral Rod. Amounts are shown before the name. Coin catches pay up to 40% more with the Fishing skill perk Haggler.</p>
-      <p>The Nexus and Crab King tables also have <b>rare catches</b>. Every catch first has a small chance to be a rare one: <b>0.15%</b> on the Nexus and Abyssal rods and <b>0.6%</b> with the Crab King's Rod. A rare catch is then one of the rare prizes, picked by weight. The Fishing skill perk Lucky Lure makes rare catches 25% more likely.</p>
-      <h3>Tide table (Tide and Coral rods)</h3>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Catch</th><th>Chance</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">20 to 100 coins</th><td class="num">11.2%</td></tr>
-          <tr><th scope="row">100 to 250 coins</th><td class="num">3.4%</td></tr>
-          <tr><th scope="row">4 to 12 battle pass points</th><td class="num">4.5%</td></tr>
-          <tr><th scope="row">6 Raw Cod</th><td class="num">7.8%</td></tr>
-          <tr><th scope="row">4 Raw Salmon</th><td class="num">6.7%</td></tr>
-          <tr><th scope="row">2 Tropical Fish</th><td class="num">2.8%</td></tr>
-          <tr><th scope="row">2 Pufferfish</th><td class="num">1.7%</td></tr>
-          <tr><th scope="row">Soggy Boot</th><td class="num">5.0%</td></tr>
-          <tr><th scope="row">4 Tangled Line (string)</th><td class="num">5.0%</td></tr>
-          <tr><th scope="row">8 Clump of Kelp</th><td class="num">4.5%</td></tr>
-          <tr><th scope="row">4 Lily Pad</th><td class="num">3.9%</td></tr>
-          <tr><th scope="row">4 Waterlogged Bone</th><td class="num">3.4%</td></tr>
-          <tr><th scope="row">6 Rotten Flesh</th><td class="num">2.8%</td></tr>
-          <tr><th scope="row">6 Ink Sac</th><td class="num">3.4%</td></tr>
-          <tr><th scope="row">8 Iron Ingots</th><td class="num">4.5%</td></tr>
-          <tr><th scope="row">6 Gold Ingots</th><td class="num">3.4%</td></tr>
-          <tr><th scope="row">16 Coal</th><td class="num">4.5%</td></tr>
-          <tr><th scope="row">12 Lapis Lazuli</th><td class="num">3.9%</td></tr>
-          <tr><th scope="row">16 Redstone Dust</th><td class="num">3.9%</td></tr>
-          <tr><th scope="row">3 Emeralds</th><td class="num">2.2%</td></tr>
-          <tr><th scope="row">12 XP Bottles</th><td class="num">4.5%</td></tr>
-          <tr><th scope="row">8 Prismarine Shards</th><td class="num">2.8%</td></tr>
-          <tr><th scope="row">4 Prismarine Crystals</th><td class="num">1.7%</td></tr>
-          <tr><th scope="row">Nautilus Shell</th><td class="num">1.1%</td></tr>
-          <tr><th scope="row">Common Key</th><td class="num">1.1%</td></tr>
-          <tr><th scope="row">Common Goodie Bag</th><td class="num">0.6%</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>No legendary catches on this table.</p>
-      <h3>Gilded table (Gilded and Prismarine rods)</h3>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Catch</th><th>Chance</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">125 to 425 coins</th><td class="num">18.8%</td></tr>
-          <tr><th scope="row">425 to 1,000 coins</th><td class="num">8.5%</td></tr>
-          <tr><th scope="row">1,000 to 2,100 coins</th><td class="num">2.6%</td></tr>
-          <tr><th scope="row">12 to 34 battle pass points</th><td class="num">6.8%</td></tr>
-          <tr><th scope="row">24 Gold Ingots</th><td class="num">8.5%</td></tr>
-          <tr><th scope="row">3 Gold Blocks</th><td class="num">5.1%</td></tr>
-          <tr><th scope="row">Raw Gold Block</th><td class="num">4.3%</td></tr>
-          <tr><th scope="row">2 Emerald Blocks</th><td class="num">5.1%</td></tr>
-          <tr><th scope="row">6 Diamonds</th><td class="num">5.1%</td></tr>
-          <tr><th scope="row">2 Diamond Blocks</th><td class="num">2.6%</td></tr>
-          <tr><th scope="row">24 Golden Carrots</th><td class="num">6.0%</td></tr>
-          <tr><th scope="row">4 Golden Apples</th><td class="num">4.3%</td></tr>
-          <tr><th scope="row">48 XP Bottles</th><td class="num">6.8%</td></tr>
-          <tr><th scope="row">Soggy Boot</th><td class="num">3.4%</td></tr>
-          <tr><th scope="row">12 Clump of Kelp</th><td class="num">2.6%</td></tr>
-          <tr><th scope="row">Common Key</th><td class="num">4.3%</td></tr>
-          <tr><th scope="row">Epic Key</th><td class="num">1.7%</td></tr>
-          <tr><th scope="row">Common Goodie Bag</th><td class="num">2.6%</td></tr>
-          <tr><th scope="row">Rare Goodie Bag</th><td class="num">0.9%</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>No legendary catches on this table.</p>
-      <h3>Nexus table (Nexus and Abyssal rods)</h3>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Catch</th><th>Chance</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">350 to 1,000 coins</th><td class="num">13.5%</td></tr>
-          <tr><th scope="row">1,000 to 2,100 coins</th><td class="num">4.5%</td></tr>
-          <tr><th scope="row">25 to 60 battle pass points</th><td class="num">9.0%</td></tr>
-          <tr><th scope="row">Enchanted Book, Sharpness V</th><td class="num">4.5%</td></tr>
-          <tr><th scope="row">Enchanted Book, Protection IV</th><td class="num">4.5%</td></tr>
-          <tr><th scope="row">Enchanted Book, Efficiency V</th><td class="num">4.5%</td></tr>
-          <tr><th scope="row">Enchanted Book, Fortune III</th><td class="num">3.4%</td></tr>
-          <tr><th scope="row">Enchanted Book, Looting III</th><td class="num">3.4%</td></tr>
-          <tr><th scope="row">Enchanted Book, Mending</th><td class="num">3.4%</td></tr>
-          <tr><th scope="row">Enchanted Book, Infinity</th><td class="num">2.2%</td></tr>
-          <tr><th scope="row">2 Netherite Scrap</th><td class="num">6.7%</td></tr>
-          <tr><th scope="row">Netherite Ingot</th><td class="num">3.4%</td></tr>
-          <tr><th scope="row">3 Diamond Blocks</th><td class="num">6.7%</td></tr>
-          <tr><th scope="row">2 God Apples</th><td class="num">4.5%</td></tr>
-          <tr><th scope="row">Ender Chest</th><td class="num">4.5%</td></tr>
-          <tr><th scope="row">Shulker Box</th><td class="num">3.4%</td></tr>
-          <tr><th scope="row">Heart of the Sea</th><td class="num">3.4%</td></tr>
-          <tr><th scope="row">Epic Key</th><td class="num">6.7%</td></tr>
-          <tr><th scope="row">Mythic Key</th><td class="num">2.2%</td></tr>
-          <tr><th scope="row">Rare Goodie Bag</th><td class="num">4.5%</td></tr>
-          <tr><th scope="row">Mythic Goodie Bag</th><td class="num">1.1%</td></tr>
-          <tr><th scope="row">Nexus Sword (rare)</th><td class="num">0.06%</td></tr>
-          <tr><th scope="row">Nexus Pickaxe (rare)</th><td class="num">0.06%</td></tr>
-          <tr><th scope="row"><strong>Elytra (rare, legendary)</strong></th><td class="num">0.03%</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h3>Crab King table (Crab King's Rod)</h3>
-      <p>These chances already include Shell Luck.</p>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Catch</th><th>Chance</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">1,250 to 3,400 coins</th><td class="num">22.1%</td></tr>
-          <tr><th scope="row"><strong>3,400 to 7,500 coins (legendary)</strong></th><td class="num">7.9%</td></tr>
-          <tr><th scope="row">50 to 125 battle pass points</th><td class="num">12.6%</td></tr>
-          <tr><th scope="row">2 Epic Keys</th><td class="num">11.0%</td></tr>
-          <tr><th scope="row">Mythic Key</th><td class="num">7.9%</td></tr>
-          <tr><th scope="row">Rare Goodie Bag</th><td class="num">7.9%</td></tr>
-          <tr><th scope="row">Mythic Goodie Bag</th><td class="num">6.3%</td></tr>
-          <tr><th scope="row">2 Netherite Ingots</th><td class="num">7.9%</td></tr>
-          <tr><th scope="row"><strong>Netherite Block (legendary)</strong></th><td class="num">4.7%</td></tr>
-          <tr><th scope="row">3 God Apples</th><td class="num">6.3%</td></tr>
-          <tr><th scope="row">2 Totems of Undying</th><td class="num">4.7%</td></tr>
-          <tr><th scope="row">Lifesteal Heart (rare)</th><td class="num">0.06%</td></tr>
-          <tr><th scope="row">God Book: Sharpness V, Fire Aspect II, Unbreaking III, Mending (rare)</th><td class="num">0.06%</td></tr>
-          <tr><th scope="row">God Book: Protection IV, Unbreaking III, Mending (rare)</th><td class="num">0.06%</td></tr>
-          <tr><th scope="row">Crab Sword (rare)</th><td class="num">0.04%</td></tr>
-          <tr><th scope="row">Crab Pickaxe (rare)</th><td class="num">0.04%</td></tr>
-          <tr><th scope="row">Crab Chestplate (rare)</th><td class="num">0.04%</td></tr>
-          <tr><th scope="row">Crab Helmet (rare)</th><td class="num">0.04%</td></tr>
-          <tr><th scope="row">Nexus Sword (rare)</th><td class="num">0.04%</td></tr>
-          <tr><th scope="row">Nexus Chestplate (rare)</th><td class="num">0.04%</td></tr>
-          <tr><th scope="row"><strong>Beacon (rare, legendary)</strong></th><td class="num">0.04%</td></tr>
-          <tr><th scope="row"><strong>Elytra (rare, legendary)</strong></th><td class="num">0.04%</td></tr>
-          <tr><th scope="row"><strong>Nether Star (rare, legendary)</strong></th><td class="num">0.04%</td></tr>
-          <tr><th scope="row"><strong>Trident (rare, legendary)</strong></th><td class="num">0.02%</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="guide-sec" id="legendary" aria-labelledby="legendary-title">
-      <h2 id="legendary-title">Legendary catches</h2>
-      <p>Legendary catches are the big ones: they are announced to everyone at spawn. The Tide and Gilded tables have none. The Nexus table has one and the Crab King table has six. All of them are rare catches except the Crab King's top coin catch and the Netherite Block.</p>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Table</th><th>Legendary catches</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">Nexus</th><td>Elytra</td></tr>
-          <tr><th scope="row">Crab King</th><td>3,400 to 7,500 coins, Netherite Block, Beacon, Elytra, Nether Star, Trident</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="guide-sec" id="rewards" aria-labelledby="rewards-title">
-      <h2 id="rewards-title">Skill XP and battle pass points</h2>
-      <div class="split">
-        <div>
-          <p>Every catch that is not empty gives <b>Fishing skill XP</b>: 15 for a normal catch and 100 for a legendary one. Battle pass points come from the points entries on the loot tables, so a lucky catch can push your pass forward.</p>
-          <p>The Fishing skill's Double Hook reaches a 15% chance at level 30 to hook an extra reward from the same table, and Triple Hook at level 30 makes that two extra rewards. Its other perks cut empty reels, raise coin catches and make rare catches more likely.</p>
+        <p class="lead">Seven custom rods, four loot tables and a pond at spawn.</p>
+      </header>
+      <nav class="subnav" aria-label="On this page" data-toc data-subnav>
+        <p class="subnav__title" aria-hidden="true">On this page</p>
+        <div class="subnav__track">
+          <a href="#rules">How custom fishing works</a>
+          <a href="#rods">The seven rods</a>
+          <a href="#get-rods">Where rods come from</a>
+          <a href="#loot">Loot tables</a>
+          <a href="#legendary">Legendary catches</a>
+          <a href="#rewards">Skill XP and battle pass points</a>
         </div>
-        <dl class="facts">
-          <dt>Normal catch</dt><dd><b>15</b> Fishing XP</dd>
-          <dt>Legendary catch</dt><dd><b>100</b> Fishing XP</dd>
-          <dt>Empty cast</dt><dd>No XP</dd>
-          <dt>Points range</dt><dd><b>4 to 125</b> by table</dd>
-        </dl>
-      </div>
-      <p>The points ranges are 4 to 12 (Tide and Coral), 12 to 34 (Gilded and Prismarine), 25 to 60 (Nexus and Abyssal) and 50 to 125 (Crab King's). Read about <a href="skills.html">Skills</a> and the <a href="battlepass.html">battle pass</a>.</p>
-    </section>
+      </nav>
+      <div class="guide">
 
-    <aside class="help-box" aria-labelledby="help-title">
-      <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/discord.png" alt="" /></span>
-      <div>
-        <h2 id="help-title">Looking for coins?</h2>
-        <p>Read about <a href="money.html">coins</a> and the <a href="shop.html">shop</a>.</p>
-      </div>
-      <div class="help-box__actions">
-        <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </div>
-    </aside>
+        <aside class="tldr" data-pop aria-labelledby="tldr-title">
+          <h2 id="tldr-title">In short</h2>
+          <ul>
+            <li>Custom loot only works in the <strong>spawn pond</strong> and only with one of the <strong>seven named rods</strong>.</li>
+            <li><strong>25%</strong> of casts reel in nothing. The Coral Rod cuts that to <strong>10%</strong>.</li>
+            <li>Rods cost <strong>40,000 to 950,000 coins</strong> in the shop, or you can win them from crates and the battle pass.</li>
+            <li>Better rods use better loot tables: Tide, Gilded, Nexus and Crab King. The best prizes, such as Crab and Nexus gear, are <strong>rare catches</strong>.</li>
+            <li>Every catch gives <strong>15 Fishing XP</strong>, or <strong>100</strong> for a legendary one.</li>
+          </ul>
+        </aside>
 
-    <nav class="pager" aria-label="More guides" data-pager></nav>
+        <section class="guide-sec" id="rules" aria-labelledby="rules-title">
+          <h2 id="rules-title">How custom fishing works</h2>
+          <p>The seven custom rods only give their loot in the <b>spawn pond</b>, which is any water inside the spawn area. Fish anywhere else and the rod behaves like a normal enchanted fishing rod. A plain vanilla rod in the pond also fishes normally and gets no custom loot.</p>
+          <p>Your catch shows up in chat. Legendary catches are announced to everyone at spawn and in the Discord.</p>
+          <ul class="bullets">
+            <li>Every cast has a <b>25% chance to reel in nothing</b>. An empty reel gives no loot, no perk, no skill XP and no points. The Coral Rod cuts this to 10%, and the Fishing skill perk Steady Line cuts it by a fifth more: 20%, or 8% with the Coral Rod.</li>
+            <li>Rods lose durability like any tool. Unbreaking helps, and the Nexus, Abyssal and Crab King's rods also have Mending.</li>
+            <li>You can rename a rod at an anvil without losing its perk.</li>
+            <li>Items and keys you catch go straight into your inventory as items. If it is full, they go to your mailbox instead; open it with <button class="cmd" type="button" data-copy="/mail" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/mail</button>. A few things cannot be mailed, such as the Soggy Boot and shulker boxes, and drop at your feet.</li>
+          </ul>
+        </section>
 
+        <section class="guide-sec" id="rods" aria-labelledby="rods-title">
+          <h2 id="rods-title">The seven rods</h2>
+          <p>Each rod uses one of four loot tables. Coral, Prismarine and Abyssal are side steps: they use the same table as the rod before them but swap the perk.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Rod</th><th>Perk</th><th>Loot table</th><th>Shop price</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Tide Rod</th><td>Steady Hands: a beginner rod with a touch of Lure</td><td>Tide</td><td><span class="money">40,000 coins</span></td></tr>
+              <tr><th scope="row">Coral Rod</th><td>Sure Hook: empty casts drop from 25% to 10%</td><td>Tide</td><td><span class="money">55,000 coins</span></td></tr>
+              <tr><th scope="row">Gilded Rod</th><td>Midas Tug: 30 to 100 bonus coins on every catch, with a 12% chance the bonus is tripled</td><td>Gilded</td><td><span class="money">180,000 coins</span></td></tr>
+              <tr><th scope="row">Prismarine Rod</th><td>Deep Wisdom: 30 to 70 XP on every catch</td><td>Gilded</td><td><span class="money">180,000 coins</span></td></tr>
+              <tr><th scope="row">Nexus Rod</th><td>Void Pull: 20% of catches hook a second reward</td><td>Nexus</td><td><span class="money">500,000 coins</span></td></tr>
+              <tr><th scope="row">Abyssal Rod</th><td>Keyhook: 10% of catches also give an Epic Key</td><td>Nexus</td><td><span class="money">550,000 coins</span></td></tr>
+              <tr><th scope="row">Crab King's Rod</th><td>Shell Luck: rare catches come up twice as often, on 0.6% of catches</td><td>Crab King</td><td><span class="money">950,000 coins</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Fishing skill perks work alongside rod perks: Double Hook stacks with Void Pull, Steady Line with Sure Hook and Lucky Lure with Shell Luck. Haggler raises coin catches but not the Midas Tug bonus. See <a href="skills.html#perks">Skills</a>.</p>
+        </section>
+
+        <section class="guide-sec" id="get-rods" aria-labelledby="get-rods-title">
+          <h2 id="get-rods-title">Where rods come from</h2>
+          <p>Every rod can be bought in the <button class="cmd" type="button" data-copy="/shop" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/shop</button> under Tools and Utility, on the Fishing Rods page. You can also win them.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Source</th><th>Rods</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Shop</th><td>All seven</td></tr>
+              <tr><th scope="row">Common crate</th><td>Tide, Coral</td></tr>
+              <tr><th scope="row">Epic crate</th><td>Gilded, Prismarine</td></tr>
+              <tr><th scope="row">Mythic crate</th><td>Nexus, Abyssal, Crab King's</td></tr>
+              <tr><th scope="row">Battle pass</th><td>Free tier 20: Tide. Premium tier 25: Gilded. Premium tier 50: Nexus. Premium tier 100: Crab King's</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>See <a href="crates.html">Crates</a> and <a href="battlepass.html">Battle pass and quests</a>.</p>
+        </section>
+
+        <section class="guide-sec" id="loot" aria-labelledby="loot-title">
+          <h2 id="loot-title">Loot tables</h2>
+          <p>Chances are the share of catches that are not empty. Multiply by 0.75 to get the chance per cast, or by 0.9 with the Coral Rod. Amounts are shown before the name. Coin catches pay up to 40% more with the Fishing skill perk Haggler.</p>
+          <p>The Nexus and Crab King tables also have <b>rare catches</b>. Every catch first has a small chance to be a rare one: <b>0.15%</b> on the Nexus and Abyssal rods and <b>0.6%</b> with the Crab King's Rod. A rare catch is then one of the rare prizes, picked by weight. The Fishing skill perk Lucky Lure makes rare catches 25% more likely.</p>
+          <h3>Tide table (Tide and Coral rods)</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Catch</th><th>Chance</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">20 to 100 coins</th><td class="num">11.2%</td></tr>
+              <tr><th scope="row">100 to 250 coins</th><td class="num">3.4%</td></tr>
+              <tr><th scope="row">4 to 12 battle pass points</th><td class="num">4.5%</td></tr>
+              <tr><th scope="row">6 Raw Cod</th><td class="num">7.8%</td></tr>
+              <tr><th scope="row">4 Raw Salmon</th><td class="num">6.7%</td></tr>
+              <tr><th scope="row">2 Tropical Fish</th><td class="num">2.8%</td></tr>
+              <tr><th scope="row">2 Pufferfish</th><td class="num">1.7%</td></tr>
+              <tr><th scope="row">Soggy Boot</th><td class="num">5.0%</td></tr>
+              <tr><th scope="row">4 Tangled Line (string)</th><td class="num">5.0%</td></tr>
+              <tr><th scope="row">8 Clump of Kelp</th><td class="num">4.5%</td></tr>
+              <tr><th scope="row">4 Lily Pad</th><td class="num">3.9%</td></tr>
+              <tr><th scope="row">4 Waterlogged Bone</th><td class="num">3.4%</td></tr>
+              <tr><th scope="row">6 Rotten Flesh</th><td class="num">2.8%</td></tr>
+              <tr><th scope="row">6 Ink Sac</th><td class="num">3.4%</td></tr>
+              <tr><th scope="row">8 Iron Ingots</th><td class="num">4.5%</td></tr>
+              <tr><th scope="row">6 Gold Ingots</th><td class="num">3.4%</td></tr>
+              <tr><th scope="row">16 Coal</th><td class="num">4.5%</td></tr>
+              <tr><th scope="row">12 Lapis Lazuli</th><td class="num">3.9%</td></tr>
+              <tr><th scope="row">16 Redstone Dust</th><td class="num">3.9%</td></tr>
+              <tr><th scope="row">3 Emeralds</th><td class="num">2.2%</td></tr>
+              <tr><th scope="row">12 XP Bottles</th><td class="num">4.5%</td></tr>
+              <tr><th scope="row">8 Prismarine Shards</th><td class="num">2.8%</td></tr>
+              <tr><th scope="row">4 Prismarine Crystals</th><td class="num">1.7%</td></tr>
+              <tr><th scope="row">Nautilus Shell</th><td class="num">1.1%</td></tr>
+              <tr><th scope="row">Common Key</th><td class="num">1.1%</td></tr>
+              <tr><th scope="row">Common Goodie Bag</th><td class="num">0.6%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>No legendary catches on this table.</p>
+          <h3>Gilded table (Gilded and Prismarine rods)</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Catch</th><th>Chance</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">125 to 425 coins</th><td class="num">18.8%</td></tr>
+              <tr><th scope="row">425 to 1,000 coins</th><td class="num">8.5%</td></tr>
+              <tr><th scope="row">1,000 to 2,100 coins</th><td class="num">2.6%</td></tr>
+              <tr><th scope="row">12 to 34 battle pass points</th><td class="num">6.8%</td></tr>
+              <tr><th scope="row">24 Gold Ingots</th><td class="num">8.5%</td></tr>
+              <tr><th scope="row">3 Gold Blocks</th><td class="num">5.1%</td></tr>
+              <tr><th scope="row">Raw Gold Block</th><td class="num">4.3%</td></tr>
+              <tr><th scope="row">2 Emerald Blocks</th><td class="num">5.1%</td></tr>
+              <tr><th scope="row">6 Diamonds</th><td class="num">5.1%</td></tr>
+              <tr><th scope="row">2 Diamond Blocks</th><td class="num">2.6%</td></tr>
+              <tr><th scope="row">24 Golden Carrots</th><td class="num">6.0%</td></tr>
+              <tr><th scope="row">4 Golden Apples</th><td class="num">4.3%</td></tr>
+              <tr><th scope="row">48 XP Bottles</th><td class="num">6.8%</td></tr>
+              <tr><th scope="row">Soggy Boot</th><td class="num">3.4%</td></tr>
+              <tr><th scope="row">12 Clump of Kelp</th><td class="num">2.6%</td></tr>
+              <tr><th scope="row">Common Key</th><td class="num">4.3%</td></tr>
+              <tr><th scope="row">Epic Key</th><td class="num">1.7%</td></tr>
+              <tr><th scope="row">Common Goodie Bag</th><td class="num">2.6%</td></tr>
+              <tr><th scope="row">Rare Goodie Bag</th><td class="num">0.9%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>No legendary catches on this table.</p>
+          <h3>Nexus table (Nexus and Abyssal rods)</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Catch</th><th>Chance</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">350 to 1,000 coins</th><td class="num">13.5%</td></tr>
+              <tr><th scope="row">1,000 to 2,100 coins</th><td class="num">4.5%</td></tr>
+              <tr><th scope="row">25 to 60 battle pass points</th><td class="num">9.0%</td></tr>
+              <tr><th scope="row">Enchanted Book, Sharpness V</th><td class="num">4.5%</td></tr>
+              <tr><th scope="row">Enchanted Book, Protection IV</th><td class="num">4.5%</td></tr>
+              <tr><th scope="row">Enchanted Book, Efficiency V</th><td class="num">4.5%</td></tr>
+              <tr><th scope="row">Enchanted Book, Fortune III</th><td class="num">3.4%</td></tr>
+              <tr><th scope="row">Enchanted Book, Looting III</th><td class="num">3.4%</td></tr>
+              <tr><th scope="row">Enchanted Book, Mending</th><td class="num">3.4%</td></tr>
+              <tr><th scope="row">Enchanted Book, Infinity</th><td class="num">2.2%</td></tr>
+              <tr><th scope="row">2 Netherite Scrap</th><td class="num">6.7%</td></tr>
+              <tr><th scope="row">Netherite Ingot</th><td class="num">3.4%</td></tr>
+              <tr><th scope="row">3 Diamond Blocks</th><td class="num">6.7%</td></tr>
+              <tr><th scope="row">2 God Apples</th><td class="num">4.5%</td></tr>
+              <tr><th scope="row">Ender Chest</th><td class="num">4.5%</td></tr>
+              <tr><th scope="row">Shulker Box</th><td class="num">3.4%</td></tr>
+              <tr><th scope="row">Heart of the Sea</th><td class="num">3.4%</td></tr>
+              <tr><th scope="row">Epic Key</th><td class="num">6.7%</td></tr>
+              <tr><th scope="row">Mythic Key</th><td class="num">2.2%</td></tr>
+              <tr><th scope="row">Rare Goodie Bag</th><td class="num">4.5%</td></tr>
+              <tr><th scope="row">Mythic Goodie Bag</th><td class="num">1.1%</td></tr>
+              <tr><th scope="row">Nexus Sword (rare)</th><td class="num">0.06%</td></tr>
+              <tr><th scope="row">Nexus Pickaxe (rare)</th><td class="num">0.06%</td></tr>
+              <tr><th scope="row"><strong>Elytra (rare, legendary)</strong></th><td class="num">0.03%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Crab King table (Crab King's Rod)</h3>
+          <p>These chances already include Shell Luck.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Catch</th><th>Chance</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">1,250 to 3,400 coins</th><td class="num">22.1%</td></tr>
+              <tr><th scope="row"><strong>3,400 to 7,500 coins (legendary)</strong></th><td class="num">7.9%</td></tr>
+              <tr><th scope="row">50 to 125 battle pass points</th><td class="num">12.6%</td></tr>
+              <tr><th scope="row">2 Epic Keys</th><td class="num">11.0%</td></tr>
+              <tr><th scope="row">Mythic Key</th><td class="num">7.9%</td></tr>
+              <tr><th scope="row">Rare Goodie Bag</th><td class="num">7.9%</td></tr>
+              <tr><th scope="row">Mythic Goodie Bag</th><td class="num">6.3%</td></tr>
+              <tr><th scope="row">2 Netherite Ingots</th><td class="num">7.9%</td></tr>
+              <tr><th scope="row"><strong>Netherite Block (legendary)</strong></th><td class="num">4.7%</td></tr>
+              <tr><th scope="row">3 God Apples</th><td class="num">6.3%</td></tr>
+              <tr><th scope="row">2 Totems of Undying</th><td class="num">4.7%</td></tr>
+              <tr><th scope="row">Lifesteal Heart (rare)</th><td class="num">0.06%</td></tr>
+              <tr><th scope="row">God Book: Sharpness V, Fire Aspect II, Unbreaking III, Mending (rare)</th><td class="num">0.06%</td></tr>
+              <tr><th scope="row">God Book: Protection IV, Unbreaking III, Mending (rare)</th><td class="num">0.06%</td></tr>
+              <tr><th scope="row">Crab Sword (rare)</th><td class="num">0.04%</td></tr>
+              <tr><th scope="row">Crab Pickaxe (rare)</th><td class="num">0.04%</td></tr>
+              <tr><th scope="row">Crab Chestplate (rare)</th><td class="num">0.04%</td></tr>
+              <tr><th scope="row">Crab Helmet (rare)</th><td class="num">0.04%</td></tr>
+              <tr><th scope="row">Nexus Sword (rare)</th><td class="num">0.04%</td></tr>
+              <tr><th scope="row">Nexus Chestplate (rare)</th><td class="num">0.04%</td></tr>
+              <tr><th scope="row"><strong>Beacon (rare, legendary)</strong></th><td class="num">0.04%</td></tr>
+              <tr><th scope="row"><strong>Elytra (rare, legendary)</strong></th><td class="num">0.04%</td></tr>
+              <tr><th scope="row"><strong>Nether Star (rare, legendary)</strong></th><td class="num">0.04%</td></tr>
+              <tr><th scope="row"><strong>Trident (rare, legendary)</strong></th><td class="num">0.02%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="guide-sec" id="legendary" aria-labelledby="legendary-title">
+          <h2 id="legendary-title">Legendary catches</h2>
+          <p>Legendary catches are the big ones: they are announced to everyone at spawn. The Tide and Gilded tables have none. The Nexus table has one and the Crab King table has six. All of them are rare catches except the Crab King's top coin catch and the Netherite Block.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Table</th><th>Legendary catches</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Nexus</th><td>Elytra</td></tr>
+              <tr><th scope="row">Crab King</th><td>3,400 to 7,500 coins, Netherite Block, Beacon, Elytra, Nether Star, Trident</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="guide-sec" id="rewards" aria-labelledby="rewards-title">
+          <h2 id="rewards-title">Skill XP and battle pass points</h2>
+          <div class="split">
+            <div>
+              <p>Every catch that is not empty gives <b>Fishing skill XP</b>: 15 for a normal catch and 100 for a legendary one. Battle pass points come from the points entries on the loot tables, so a lucky catch can push your pass forward.</p>
+              <p>The Fishing skill's Double Hook reaches a 15% chance at level 30 to hook an extra reward from the same table, and Triple Hook at level 30 makes that two extra rewards. Its other perks cut empty reels, raise coin catches and make rare catches more likely.</p>
+            </div>
+            <dl class="facts">
+              <dt>Normal catch</dt><dd><b>15</b> Fishing XP</dd>
+              <dt>Legendary catch</dt><dd><b>100</b> Fishing XP</dd>
+              <dt>Empty cast</dt><dd>No XP</dd>
+              <dt>Points range</dt><dd><b>4 to 125</b> by table</dd>
+            </dl>
+          </div>
+          <p>The points ranges are 4 to 12 (Tide and Coral), 12 to 34 (Gilded and Prismarine), 25 to 60 (Nexus and Abyssal) and 50 to 125 (Crab King's). Read about <a href="skills.html">Skills</a> and the <a href="battlepass.html">battle pass</a>.</p>
+        </section>
+
+        <aside class="help-box" aria-labelledby="help-title">
+          <div>
+            <h2 id="help-title">Looking for coins?</h2>
+            <p>Read about <a href="money.html">coins</a> and the <a href="shop.html">shop</a>.</p>
+          </div>
+          <div class="help-box__actions">
+            <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+        </aside>
+
+        <nav class="pager" aria-label="More guides" data-pager></nav>
+
+      </div>
+    </article>
   </div>
 </main>
 

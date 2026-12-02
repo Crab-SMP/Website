@@ -300,9 +300,7 @@
       try { dest = document.querySelector(url.hash); } catch (err) { return; }
       if (!dest) return;
       e.preventDefault();
-      var bar = $('.topbar');
-      var sub = $('[data-subnav]');
-      var offset = (bar ? bar.offsetHeight : 0) + (sub ? sub.offsetHeight : 0) + 12;
+      var offset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
       syncIfIdle();
       current = window.scrollY || window.pageYOffset;
       aimAt = dest;

@@ -83,213 +83,216 @@
 
 <main id="main">
 
-  <header class="guide-hero">
-    <div class="guide-hero__bg" aria-hidden="true"></div>
-    <div class="shell shell--guide">
-      <nav class="crumbs" aria-label="Breadcrumb" data-enter>
-        <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>PvP and teams</span>
-      </nav>
-      <div class="guide-hero__head" data-enter>
-        <span class="icon-slot icon-slot--lg"><img class="glyph glyph--3" src="../media/icons/glyph/crown_gold.png" alt="" /></span>
-        <div>
+  <div class="shell shell--wide docs">
+    <aside class="docs__side">
+      <nav class="wiki-nav" aria-label="All guides" data-wiki-nav></nav>
+    </aside>
+    <article class="docs__main">
+      <header class="guide-head" data-enter>
+        <div class="guide-head__bar">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>PvP and teams</span>
+          </nav>
+          <button class="search-key" type="button" data-search><i class="i i-search" aria-hidden="true"></i><span>Search</span><kbd class="kbd">/</kbd></button>
+        </div>
+        <div class="guide-head__title">
+          <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/crown_gold.png" alt="" /></span>
           <h1>Events</h1>
-          <p class="lead">King of the Hill, the Fallen Knight boss, loot drops and chat games: when they run and what you win.</p>
         </div>
-      </div>
-    </div>
-  </header>
+        <p class="lead">King of the Hill, the Fallen Knight boss, loot drops and chat games: when they run and what you win.</p>
+      </header>
+      <nav class="subnav" aria-label="On this page" data-toc data-subnav>
+        <p class="subnav__title" aria-hidden="true">On this page</p>
+        <div class="subnav__track">
+          <a href="#schedule">When</a>
+          <a href="#koth">King of the Hill</a>
+          <a href="#boss">Fallen Knight</a>
+          <a href="#eye">Eye of the Knight</a>
+          <a href="#drops">Loot drops</a>
+          <a href="#chat-games">Chat games</a>
+        </div>
+      </nav>
+      <div class="guide">
 
-  <nav class="subnav" aria-label="On this page" data-toc data-subnav>
-    <div class="shell shell--guide subnav__track">
-      <a href="#schedule">When</a>
-      <a href="#koth">King of the Hill</a>
-      <a href="#boss">Fallen Knight</a>
-      <a href="#eye">Eye of the Knight</a>
-      <a href="#drops">Loot drops</a>
-      <a href="#chat-games">Chat games</a>
-    </div>
-  </nav>
-
-  <div class="shell shell--guide guide">
-
-    <aside class="tldr" data-pop aria-labelledby="tldr-title">
-      <h2 id="tldr-title">In short</h2>
-      <ul>
-        <li><strong>King of the Hill</strong> runs for 5 minutes about every 30 minutes at Freeplay. Stay closest to the hill centre to win.</li>
-        <li>The <strong>Fallen Knight</strong> boss wakes at the PvP Arena 5 minutes after each round.</li>
-        <li>Boss rewards go to the <strong>top damage</strong> player and everyone with at least 5% of the damage, if they are online.</li>
-        <li><strong>Loot drops</strong> fall every 15 minutes, at the PvP Arena or spawn.</li>
-        <li><strong>Chat games</strong> pop up about every 10 minutes. The first to type the answer wins 150 to 400 coins.</li>
-        <li>The <strong>tip line</strong> at the top of your screen counts down to the next event.</li>
-      </ul>
-    </aside>
-
-    <section class="guide-sec" id="schedule" aria-labelledby="schedule-title">
-      <h2 id="schedule-title">When events happen</h2>
-      <p>King of the Hill runs on a timer, and the Fallen Knight boss follows each round. The tip line at the top of your screen counts down to the next one, whichever comes first. You do not need to run any command.</p>
-      <div class="tiles">
-        <div class="tile tile--gold"><img class="glyph" src="../media/icons/glyph/crown_gold.png" alt="" /><strong>King of the Hill</strong><span>A 5 minute round about every 30 minutes, at Freeplay.</span></div>
-        <div class="tile tile--red"><img class="glyph" src="../media/icons/glyph/sword.png" alt="" /><strong>Fallen Knight</strong><span>A boss fight 5 minutes after each King of the Hill round, at the PvP Arena.</span></div>
-        <div class="tile tile--aqua"><img class="glyph" src="../media/icons/glyph/gift.png" alt="" /><strong>Loot drops</strong><span>Items fall from the sky every 15 minutes, at the PvP Arena or spawn.</span></div>
-        <div class="tile tile--green"><img class="glyph" src="../media/icons/glyph/chat.png" alt="" /><strong>Chat games</strong><span>A quick puzzle in chat about every 10 minutes, while 2 or more players are online.</span></div>
-      </div>
-    </section>
-
-    <section class="guide-sec" id="koth" aria-labelledby="koth-title">
-      <h2 id="koth-title">King of the Hill</h2>
-      <p>Stand on the hill, stay closest to the centre and collect points. The player with the most points when the round ends wins.</p>
-      <div class="split">
-        <div>
-          <ul class="bullets">
-            <li><strong>Where:</strong> Freeplay, from the warp menu. PvP is on around the hill.</li>
-            <li><strong>When:</strong> the first round starts 5 minutes after the server starts, then one round about every 30 minutes. Each round lasts 5 minutes. A round only starts if someone is online, and the clock pauses while the boss fight runs, so times can shift.</li>
-            <li>Outside a round you cannot stand on the hill. You are sent back to Freeplay with <span class="mc">KOTH isn't active right now</span>.</li>
-            <li>The start is announced with a goat horn and lightning, and the end names the winner and their points. If nobody is on the hill, there is no winner.</li>
+        <aside class="tldr" data-pop aria-labelledby="tldr-title">
+          <h2 id="tldr-title">In short</h2>
+          <ul>
+            <li><strong>King of the Hill</strong> runs for 5 minutes about every 30 minutes at Freeplay. Stay closest to the hill centre to win.</li>
+            <li>The <strong>Fallen Knight</strong> boss wakes at the PvP Arena 5 minutes after each round.</li>
+            <li>Boss rewards go to the <strong>top damage</strong> player and everyone with at least 5% of the damage, if they are online.</li>
+            <li><strong>Loot drops</strong> fall every 15 minutes, at the PvP Arena or spawn.</li>
+            <li><strong>Chat games</strong> pop up about every 10 minutes. The first to type the answer wins 150 to 400 coins.</li>
+            <li>The <strong>tip line</strong> at the top of your screen counts down to the next event.</li>
           </ul>
-        </div>
-        <dl class="facts">
-          <dt>Round length</dt><dd><b>5 minutes</b></dd>
-          <dt>Gap</dt><dd><b>30 minutes</b> between starts</dd>
-          <dt>Hill radius</dt><dd><b>8 blocks</b></dd>
-          <dt>Points</dt><dd><b>1</b> a second</dd>
-        </dl>
-      </div>
-      <h3>Capturing</h3>
-      <p>Every second, the single player closest to the centre of the hill, within 8 blocks, scores 1 point. To take over, stand closer than whoever holds it, or knock them off. Holding it for the whole 300 seconds earns 300 points.</p>
-      <h3>Rewards</h3>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Reward</th><th scope="col">Winner</th><th scope="col">Others with 30 or more points</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Coins</th><td><span class="money">5,000 coins</span> plus <span class="money">100 coins</span> per point, at least <span class="money">1,000 coins</span> and at most <span class="money">30,000 coins</span></td><td><span class="money">2,000 coins</span></td></tr>
-          <tr><th scope="row">Balance bonus</th><td>8% of your balance, up to <span class="money">500,000 coins</span></td><td>None</td></tr>
-          <tr><th scope="row">Battle pass points</th><td>500</td><td>100</td></tr>
-          <tr><th scope="row">Keys</th><td>1 Epic key</td><td>None</td></tr>
-          <tr><th scope="row">Stat</th><td>1 King of the Hill win</td><td>None</td></tr>
-        </tbody>
-      </table></div>
-      <p>The coin part of the winner's prize reaches its cap of <span class="money">30,000 coins</span> from 250 points up. Other players need 30 or more points to be paid.</p>
-      <h3>The balance bonus</h3>
-      <p>The winner's bonus is a percentage of what is in your balance, up to <span class="money">500,000 coins</span>. It shrinks every time you win an event reward in the same day. Each King of the Hill win or boss reward takes 15 percentage points off the next bonus, so the bonus is paid at 100% of its value, then 85%, 70%, 55%, 40%, 25% and finally 10%. It resets at the daily server reset.</p>
-    </section>
+        </aside>
 
-    <section class="guide-sec" id="boss" aria-labelledby="boss-title">
-      <h2 id="boss-title">The Fallen Knight</h2>
-      <p>The Fallen Knight is a boss that wakes at the PvP Arena, about 580 blocks from spawn. You can warp there from the warp menu. Everyone who fights it fights together, and full PvP still applies, so other players can attack you during the fight.</p>
-      <ul class="bullets">
-        <li><strong>When:</strong> 5 minutes after each King of the Hill round ends, so roughly every 30 minutes. It needs at least one player online and no King of the Hill running; if it cannot start it tries again every 2 minutes. A server restart cancels a booked boss, so the next one comes after the next King of the Hill round.</li>
-        <li>The chat announces it with <span class="mc">The Fallen Knight has awoken!</span> and tells you to head to the PvP Arena.</li>
-        <li>It targets players within 48 blocks and is kept within 45 blocks of the arena centre.</li>
-        <li>It cannot be hurt by falling, lightning, drowning, suffocation or the void, and it takes no knockback.</li>
-      </ul>
-      <h3>Stages</h3>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Stat</th><th scope="col">Stage one</th><th scope="col">Stage two (below 50% health)</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Health</th><td>2,500 (1,250 hearts)</td><td>The same pool</td></tr>
-          <tr><th scope="row">Melee damage</th><td>10</td><td>16, plus Wither for 4 seconds</td></tr>
-          <tr><th scope="row">Speed</th><td>0.26</td><td>0.40</td></tr>
-          <tr><th scope="row">Size</th><td>Normal</td><td>2.25 times bigger, with a burning stone skin</td></tr>
-          <tr><th scope="row">Damage taken from players</th><td>Full</td><td>About two thirds. It shrugs off 33%</td></tr>
-        </tbody>
-      </table></div>
-      <p>When it drops below half health, lightning strikes and the Knight roars. Four <strong>Fallen Archers</strong> appear, then two more every 30 seconds, with up to 6 alive at once. Each archer has 40 health. The Knight blinks next to the nearest player who is more than 8 blocks away about every 9 seconds, and the archers blink to about 11 blocks from a player every 16 seconds. Damage from archers and the environment does not count toward your share; ranged hits you land do.</p>
-      <h3>How it ends</h3>
-      <ul class="bullets">
-        <li>Players kill it, and rewards are paid.</li>
-        <li>The fight times out after 15 minutes without a kill.</li>
-        <li>The Knight leaves after 3 minutes with no player hit.</li>
-        <li>Staff can cancel it.</li>
-      </ul>
-      <p>If it is not killed, it vanishes and nothing is paid.</p>
-      <h3>Rewards</h3>
-      <p>You must be online when it dies. The top damage player is paid, not the player who lands the last hit. To count as an assist, you need at least 5% of the total damage. The kill message names the top two damage dealers with their damage and share.</p>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Tier</th><th scope="col">Who</th><th scope="col">Coins</th><th scope="col">Balance bonus</th><th scope="col" class="num">Battle pass points</th><th scope="col">Keys</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Top damage</th><td>Most damage dealt</td><td><span class="money">6,000 coins</span></td><td>8% of your balance, up to <span class="money">500,000 coins</span></td><td class="num">5,000</td><td>2 Mythic, 3 Epic</td></tr>
-          <tr><th scope="row">Boss assist</th><td>Everyone else with at least 5% of total damage</td><td><span class="money">2,500 coins</span></td><td>5% of your balance, up to <span class="money">500,000 coins</span></td><td class="num">2,000</td><td>1 Mythic, 1 Epic</td></tr>
-        </tbody>
-      </table></div>
-      <p>Balance bonuses shrink through the day the same way as King of the Hill, as described in the <a href="#koth">balance bonus</a> section.</p>
-    </section>
+        <section class="guide-sec" id="schedule" aria-labelledby="schedule-title">
+          <h2 id="schedule-title">When events happen</h2>
+          <p>King of the Hill runs on a timer, and the Fallen Knight boss follows each round. The tip line at the top of your screen counts down to the next one, whichever comes first. You do not need to run any command. To hide the tip line, turn off <span class="mc">Bossbar</span> under HUD in <button class="cmd" type="button" data-copy="/settings" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/settings</button>.</p>
+          <div class="tiles">
+            <div class="tile tile--gold"><img class="glyph" src="../media/icons/glyph/crown_gold.png" alt="" /><strong>King of the Hill</strong><span>A 5 minute round about every 30 minutes, at Freeplay.</span></div>
+            <div class="tile tile--red"><img class="glyph" src="../media/icons/glyph/sword.png" alt="" /><strong>Fallen Knight</strong><span>A boss fight 5 minutes after each King of the Hill round, at the PvP Arena.</span></div>
+            <div class="tile tile--aqua"><img class="glyph" src="../media/icons/glyph/gift.png" alt="" /><strong>Loot drops</strong><span>Items fall from the sky every 15 minutes, at the PvP Arena or spawn.</span></div>
+            <div class="tile tile--green"><img class="glyph" src="../media/icons/glyph/chat.png" alt="" /><strong>Chat games</strong><span>A quick puzzle in chat about every 10 minutes, while 2 or more players are online.</span></div>
+          </div>
+        </section>
 
-    <section class="guide-sec" id="eye" aria-labelledby="eye-title">
-      <h2 id="eye-title">Eye of the Knight</h2>
-      <p>There is a <strong>1 in 3</strong> chance that an <span class="mc">Eye of the Knight</span> drops where the Knight falls. It is a real item, so anyone nearby can grab it.</p>
-      <ul class="bullets">
-        <li>Use it while a boss fight is running and the Knight takes <strong>2 times</strong> player damage for the rest of the fight, stage two included. It is announced in chat.</li>
-        <li>Eyes do not stack. A second one, or one used when no fight is running, is refused and is not used up.</li>
-        <li>You can also get an Eye from an Epic crate or a Mythic crate, and from drop parties. See <a href="crates.html">crates</a>.</li>
-      </ul>
-    </section>
+        <section class="guide-sec" id="koth" aria-labelledby="koth-title">
+          <h2 id="koth-title">King of the Hill</h2>
+          <p>Stand on the hill, stay closest to the centre and collect points. The player with the most points when the round ends wins.</p>
+          <div class="split">
+            <div>
+              <ul class="bullets">
+                <li><strong>Where:</strong> Freeplay, from the warp menu. PvP is on around the hill.</li>
+                <li><strong>When:</strong> the first round starts 5 minutes after the server starts, then one round about every 30 minutes. Each round lasts 5 minutes. A round only starts if someone is online, and the clock pauses while the boss fight runs, so times can shift.</li>
+                <li>Outside a round you cannot stand on the hill. You are sent back to Freeplay with <span class="mc">KOTH isn't active right now</span>.</li>
+                <li>The start is announced with a goat horn and lightning, and the end names the winner and their points. If nobody is on the hill, there is no winner.</li>
+              </ul>
+            </div>
+            <dl class="facts">
+              <dt>Round length</dt><dd><b>5 minutes</b></dd>
+              <dt>Gap</dt><dd><b>30 minutes</b> between starts</dd>
+              <dt>Hill radius</dt><dd><b>8 blocks</b></dd>
+              <dt>Points</dt><dd><b>1</b> a second</dd>
+            </dl>
+          </div>
+          <h3>Capturing</h3>
+          <p>Every second, the single player closest to the centre of the hill, within 8 blocks, scores 1 point. To take over, stand closer than whoever holds it, or knock them off. Holding it for the whole 300 seconds earns 300 points.</p>
+          <h3>Rewards</h3>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Reward</th><th scope="col">Winner</th><th scope="col">Others with 30 or more points</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Coins</th><td><span class="money">5,000 coins</span> plus <span class="money">100 coins</span> per point, at least <span class="money">1,000 coins</span> and at most <span class="money">30,000 coins</span></td><td><span class="money">2,000 coins</span></td></tr>
+              <tr><th scope="row">Balance bonus</th><td>8% of your balance, up to <span class="money">500,000 coins</span></td><td>None</td></tr>
+              <tr><th scope="row">Battle pass points</th><td>500</td><td>100</td></tr>
+              <tr><th scope="row">Keys</th><td>1 Epic key</td><td>None</td></tr>
+              <tr><th scope="row">Stat</th><td>1 King of the Hill win</td><td>None</td></tr>
+            </tbody>
+          </table></div>
+          <p>The coin part of the winner's prize reaches its cap of <span class="money">30,000 coins</span> from 250 points up. Other players need 30 or more points to be paid.</p>
+          <h3>The balance bonus</h3>
+          <p>The winner's bonus is a percentage of what is in your balance, up to <span class="money">500,000 coins</span>. It shrinks every time you win an event reward in the same day. Each King of the Hill win or boss reward takes 15 percentage points off the next bonus, so the bonus is paid at 100% of its value, then 85%, 70%, 55%, 40%, 25% and finally 10%. It resets at the daily server reset.</p>
+        </section>
 
-    <section class="guide-sec" id="drops" aria-labelledby="drops-title">
-      <h2 id="drops-title">Loot drops and drop parties</h2>
-      <p>Every 15 minutes the server drops loot, switching between the PvP Arena and spawn. 6 to 10 items land 15 to 20 blocks from the centre. Chat says <span class="mc">A loot drop has landed in the arena. go grab it!</span> or <span class="mc">at spawn</span>.</p>
-      <p>Anything in this list can fall. Keys and hearts are the most common finds, and spawners are very rare.</p>
-      <ul class="bullets">
-        <li>Common keys (2 or 3), Epic keys (1 or 2), or a Mythic key.</li>
-        <li>1 or 2 hearts. See <a href="lifesteal.html">lifesteal</a>.</li>
-        <li>2 enchanted golden apples, or a Totem of Undying.</li>
-        <li>A pig, cow, skeleton, zombie, blaze or creeper spawner. See <a href="spawners.html">spawners</a>.</li>
-      </ul>
-      <p>The arena loot is PvP territory, so expect company. At spawn nobody can be hurt.</p>
-      <h3>Drop parties</h3>
-      <p>Staff can start a drop party at spawn. 200 to 300 items rain down within 6 to 18 blocks of the spawn point over 60 seconds, and chat says <span class="mc">A drop party has started at spawn!</span>. It can include enchanted books, crate items, keys and goodie bags, with no more than one heart per drop.</p>
-    </section>
-
-    <section class="guide-sec" id="chat-games" aria-labelledby="chat-games-title">
-      <h2 id="chat-games-title">Chat games</h2>
-      <p>A chat game is a quick puzzle posted in chat. The first player to type the right answer in chat wins. Nobody needs to go anywhere or run a command.</p>
-      <div class="split">
-        <div>
+        <section class="guide-sec" id="boss" aria-labelledby="boss-title">
+          <h2 id="boss-title">The Fallen Knight</h2>
+          <p>The Fallen Knight is a boss that wakes at the PvP Arena, about 580 blocks from spawn. You can warp there from the warp menu. Everyone who fights it fights together, and full PvP still applies, so other players can attack you during the fight.</p>
           <ul class="bullets">
-            <li><strong>When:</strong> the first game comes 3 minutes after the server starts, then the next one 10 minutes after each game ends. Games only start while 2 or more players are online.</li>
-            <li>You have <strong>60 seconds</strong> to answer. If nobody gets it, chat shows the answer and the next game is 10 minutes away.</li>
-            <li>Capitals, punctuation and extra spaces do not matter. A wrong guess shows in chat like any other message; the right answer is hidden and the winner is announced with how fast they were.</li>
-            <li>Your answer is a normal chat message, so you cannot answer while you are muted.</li>
+            <li><strong>When:</strong> 5 minutes after each King of the Hill round ends, so roughly every 30 minutes. It needs at least one player online and no King of the Hill running; if it cannot start it tries again every 2 minutes. A server restart cancels a booked boss, so the next one comes after the next King of the Hill round.</li>
+            <li>The chat announces it with <span class="mc">The Fallen Knight has awoken!</span> and tells you to head to the PvP Arena.</li>
+            <li>It targets players within 48 blocks and is kept within 45 blocks of the arena centre.</li>
+            <li>It cannot be hurt by falling, lightning, drowning, suffocation or the void, and it takes no knockback.</li>
           </ul>
-        </div>
-        <dl class="facts">
-          <dt>Gap</dt><dd><b>10 minutes</b> after each game</dd>
-          <dt>Time to answer</dt><dd><b>60 seconds</b></dd>
-          <dt>Players needed</dt><dd><b>2</b> online</dd>
-          <dt>Prize</dt><dd><span class="money">150 to 400 coins</span> and <b>25</b> battle pass points</dd>
-        </dl>
+          <h3>Stages</h3>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Stat</th><th scope="col">Stage one</th><th scope="col">Stage two (below 50% health)</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Health</th><td>2,500 (1,250 hearts)</td><td>The same pool</td></tr>
+              <tr><th scope="row">Melee damage</th><td>10</td><td>16, plus Wither for 4 seconds</td></tr>
+              <tr><th scope="row">Speed</th><td>0.26</td><td>0.40</td></tr>
+              <tr><th scope="row">Size</th><td>Normal</td><td>2.25 times bigger, with a burning stone skin</td></tr>
+              <tr><th scope="row">Damage taken from players</th><td>Full</td><td>About two thirds. It shrugs off 33%</td></tr>
+            </tbody>
+          </table></div>
+          <p>When it drops below half health, lightning strikes and the Knight roars. Four <strong>Fallen Archers</strong> appear, then two more every 30 seconds, with up to 6 alive at once. Each archer has 40 health. The Knight blinks next to the nearest player who is more than 8 blocks away about every 9 seconds, and the archers blink to about 11 blocks from a player every 16 seconds. Damage from archers and the environment does not count toward your share; ranged hits you land do.</p>
+          <h3>How it ends</h3>
+          <ul class="bullets">
+            <li>Players kill it, and rewards are paid.</li>
+            <li>The fight times out after 15 minutes without a kill.</li>
+            <li>The Knight leaves after 3 minutes with no player hit.</li>
+            <li>Staff can cancel it.</li>
+          </ul>
+          <p>If it is not killed, it vanishes and nothing is paid.</p>
+          <h3>Rewards</h3>
+          <p>You must be online when it dies. The top damage player is paid, not the player who lands the last hit. To count as an assist, you need at least 5% of the total damage. The kill message names the top two damage dealers with their damage and share.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Tier</th><th scope="col">Who</th><th scope="col">Coins</th><th scope="col">Balance bonus</th><th scope="col" class="num">Battle pass points</th><th scope="col">Keys</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Top damage</th><td>Most damage dealt</td><td><span class="money">6,000 coins</span></td><td>8% of your balance, up to <span class="money">500,000 coins</span></td><td class="num">5,000</td><td>2 Mythic, 3 Epic</td></tr>
+              <tr><th scope="row">Boss assist</th><td>Everyone else with at least 5% of total damage</td><td><span class="money">2,500 coins</span></td><td>5% of your balance, up to <span class="money">500,000 coins</span></td><td class="num">2,000</td><td>1 Mythic, 1 Epic</td></tr>
+            </tbody>
+          </table></div>
+          <p>Balance bonuses shrink through the day the same way as King of the Hill, as described in the <a href="#koth">balance bonus</a> section.</p>
+        </section>
+
+        <section class="guide-sec" id="eye" aria-labelledby="eye-title">
+          <h2 id="eye-title">Eye of the Knight</h2>
+          <p>There is a <strong>1 in 3</strong> chance that an <span class="mc">Eye of the Knight</span> drops where the Knight falls. It is a real item, so anyone nearby can grab it.</p>
+          <ul class="bullets">
+            <li>Use it while a boss fight is running and the Knight takes <strong>2 times</strong> player damage for the rest of the fight, stage two included. It is announced in chat.</li>
+            <li>Eyes do not stack. A second one, or one used when no fight is running, is refused and is not used up.</li>
+            <li>You can also get an Eye from an Epic crate or a Mythic crate, and from drop parties. See <a href="crates.html">crates</a>.</li>
+          </ul>
+        </section>
+
+        <section class="guide-sec" id="drops" aria-labelledby="drops-title">
+          <h2 id="drops-title">Loot drops and drop parties</h2>
+          <p>Every 15 minutes the server drops loot, switching between the PvP Arena and spawn. 6 to 10 items land 15 to 20 blocks from the centre. Chat says <span class="mc">A loot drop has landed in the arena. go grab it!</span> or <span class="mc">at spawn</span>.</p>
+          <p>Anything in this list can fall. Keys and hearts are the most common finds, and spawners are very rare.</p>
+          <ul class="bullets">
+            <li>Common keys (2 or 3), Epic keys (1 or 2), or a Mythic key.</li>
+            <li>1 or 2 hearts. See <a href="lifesteal.html">lifesteal</a>.</li>
+            <li>2 enchanted golden apples, or a Totem of Undying.</li>
+            <li>A pig, cow, skeleton, zombie, blaze or creeper spawner. See <a href="spawners.html">spawners</a>.</li>
+          </ul>
+          <p>The arena loot is PvP territory, so expect company. At spawn nobody can be hurt.</p>
+          <h3>Drop parties</h3>
+          <p>Staff can start a drop party at spawn. 200 to 300 items rain down within 6 to 18 blocks of the spawn point over 60 seconds, and chat says <span class="mc">A drop party has started at spawn!</span>. It can include enchanted books, crate items, keys and goodie bags, with no more than one heart per drop.</p>
+        </section>
+
+        <section class="guide-sec" id="chat-games" aria-labelledby="chat-games-title">
+          <h2 id="chat-games-title">Chat games</h2>
+          <p>A chat game is a quick puzzle posted in chat. The first player to type the right answer in chat wins. Nobody needs to go anywhere or run a command.</p>
+          <div class="split">
+            <div>
+              <ul class="bullets">
+                <li><strong>When:</strong> the first game comes 3 minutes after the server starts, then the next one 10 minutes after each game ends. Games only start while 2 or more players are online.</li>
+                <li>You have <strong>60 seconds</strong> to answer. If nobody gets it, chat shows the answer and the next game is 10 minutes away.</li>
+                <li>Capitals, punctuation and extra spaces do not matter. A wrong guess shows in chat like any other message; the right answer is hidden and the winner is announced with how fast they were.</li>
+                <li>Your answer is a normal chat message, so you cannot answer while you are muted.</li>
+              </ul>
+            </div>
+            <dl class="facts">
+              <dt>Gap</dt><dd><b>10 minutes</b> after each game</dd>
+              <dt>Time to answer</dt><dd><b>60 seconds</b></dd>
+              <dt>Players needed</dt><dd><b>2</b> online</dd>
+              <dt>Prize</dt><dd><span class="money">150 to 400 coins</span> and <b>25</b> battle pass points</dd>
+            </dl>
+          </div>
+          <h3>The six games</h3>
+          <p>Each game is picked at random.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Game</th><th scope="col">What you do</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Unscramble</th><td>Put the letters of a scrambled word back in order.</td></tr>
+              <tr><th scope="row">Fast Type</th><td>Type the phrase shown, exactly.</td></tr>
+              <tr><th scope="row">Quick Maths</th><td>Solve a sum: an addition, a subtraction or a times table up to 12 x 12.</td></tr>
+              <tr><th scope="row">Backwards</th><td>Type the word shown backwards.</td></tr>
+              <tr><th scope="row">Fill the Gaps</th><td>Fill in the missing letters of a word. The first letter is always shown.</td></tr>
+              <tr><th scope="row">Trivia</th><td>Answer a Minecraft question. Common spellings and plurals are accepted.</td></tr>
+            </tbody>
+          </table></div>
+          <p>The words are Minecraft and CrabSMP words, such as mobs, blocks and items.</p>
+          <h3>The chat games menu</h3>
+          <p>Type <button class="cmd" type="button" data-copy="/chatgames" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/chatgames</button> to open the menu. It shows the game that is running and how long is left, or how long until the next one, the prize and how many chat games you have won. While a game is running, <span class="mc">Show the Question</span> repeats it in your chat.</p>
+          <div class="note note--info"><img class="glyph glyph--1" src="../media/icons/glyph/chat.png" alt="" /><p class="note__label">Hide chat games</p><p>Turn off <span class="mc">Chat Games</span> under Notifications in <button class="cmd" type="button" data-copy="/settings" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/settings</button> to stop seeing them. You can still answer one if you see it.</p></div>
+        </section>
+
+
+        <aside class="help-box" aria-labelledby="help-title">
+          <div>
+            <h2 id="help-title">Still stuck?</h2>
+            <p>Ask in the Discord if an event does not start or pay out as described here.</p>
+          </div>
+          <div class="help-box__actions">
+            <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+        </aside>
+
+        <nav class="pager" aria-label="More guides" data-pager></nav>
+
       </div>
-      <h3>The six games</h3>
-      <p>Each game is picked at random.</p>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Game</th><th scope="col">What you do</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Unscramble</th><td>Put the letters of a scrambled word back in order.</td></tr>
-          <tr><th scope="row">Fast Type</th><td>Type the phrase shown, exactly.</td></tr>
-          <tr><th scope="row">Quick Maths</th><td>Solve a sum: an addition, a subtraction or a times table up to 12 x 12.</td></tr>
-          <tr><th scope="row">Backwards</th><td>Type the word shown backwards.</td></tr>
-          <tr><th scope="row">Fill the Gaps</th><td>Fill in the missing letters of a word. The first letter is always shown.</td></tr>
-          <tr><th scope="row">Trivia</th><td>Answer a Minecraft question. Common spellings and plurals are accepted.</td></tr>
-        </tbody>
-      </table></div>
-      <p>The words are Minecraft and CrabSMP words, such as mobs, blocks and items.</p>
-      <h3>The chat games menu</h3>
-      <p>Type <button class="cmd" type="button" data-copy="/chatgames" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/chatgames</button> to open the menu. It shows the game that is running and how long is left, or how long until the next one, the prize and how many chat games you have won. While a game is running, <span class="mc">Show the Question</span> repeats it in your chat.</p>
-      <div class="note note--info"><img class="glyph glyph--1" src="../media/icons/glyph/chat.png" alt="" /><p class="note__label">Hide chat games</p><p>Turn off <span class="mc">Chat Games</span> under Notifications in <button class="cmd" type="button" data-copy="/settings" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/settings</button> to stop seeing them. You can still answer one if you see it.</p></div>
-    </section>
-
-
-    <aside class="help-box" aria-labelledby="help-title">
-      <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/discord.png" alt="" /></span>
-      <div>
-        <h2 id="help-title">Still stuck?</h2>
-        <p>Ask in the Discord if an event does not start or pay out as described here.</p>
-      </div>
-      <div class="help-box__actions">
-        <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </div>
-    </aside>
-
-    <nav class="pager" aria-label="More guides" data-pager></nav>
-
+    </article>
   </div>
 </main>
 

@@ -83,340 +83,344 @@
 
 <main id="main">
 
-  <header class="guide-hero">
-    <div class="guide-hero__bg" aria-hidden="true"></div>
-    <div class="shell shell--guide">
-      <nav class="crumbs" aria-label="Breadcrumb" data-enter>
-        <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Progression</span>
-      </nav>
-      <div class="guide-hero__head" data-enter>
-        <span class="icon-slot icon-slot--lg"><img class="glyph glyph--3" src="../media/icons/glyph/pickaxe.png" alt="" /></span>
-        <div>
+  <div class="shell shell--wide docs">
+    <aside class="docs__side">
+      <nav class="wiki-nav" aria-label="All guides" data-wiki-nav></nav>
+    </aside>
+    <article class="docs__main">
+      <header class="guide-head" data-enter>
+        <div class="guide-head__bar">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Progression</span>
+          </nav>
+          <button class="search-key" type="button" data-search><i class="i i-search" aria-hidden="true"></i><span>Search</span><kbd class="kbd">/</kbd></button>
+        </div>
+        <div class="guide-head__title">
+          <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/pickaxe.png" alt="" /></span>
           <h1>Skills</h1>
-          <p class="lead">Five skills to level up, a perk tree for each, and coins at every level.</p>
         </div>
-      </div>
-    </div>
-  </header>
-
-  <nav class="subnav" aria-label="On this page" data-toc data-subnav>
-    <div class="shell shell--guide subnav__track">
-      <a href="#open">Open the menu</a>
-      <a href="#levels">Levels, XP and rewards</a>
-      <a href="#perks">Perks</a>
-      <a href="#xp-sources">How to earn XP</a>
-      <a href="#leaderboards">Top players</a>
-      <a href="#pet">Pet crab</a>
-    </div>
-  </nav>
-
-  <div class="shell shell--guide guide">
-
-    <aside class="tldr" data-pop aria-labelledby="tldr-title">
-      <h2 id="tldr-title">In short</h2>
-      <ul>
-        <li>Five skills: <strong>Mining, Woodcutting, Farming, Combat and Fishing</strong>. Open them with <span class="mc">/skills</span>.</li>
-        <li>The level cap is <strong>30</strong>. Each level pays <strong>50 coins times the level</strong>, and levels <strong>10, 20 and 30</strong> also give crate keys.</li>
-        <li>Each skill has a root perk that grows every level, plus <strong>five tree perks</strong> that unlock at levels 5, 10, 15, 25 and 30.</li>
-        <li>Blocks you placed yourself give <strong>no XP</strong>.</li>
-        <li>Reach level 30 in Mining, Woodcutting and Farming to unlock the <strong>pet crab</strong>.</li>
-      </ul>
-    </aside>
-
-    <section class="guide-sec" id="open" aria-labelledby="open-title">
-      <h2 id="open-title">Open the menu</h2>
-      <p>Type <button class="cmd" type="button" data-copy="/skills" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/skills</button> or press the Skills button in your stats menu. The first screen is your profile: your total level out of 150, how many of the 25 tree perks you have, how close you are to the pet crab, and a row for each skill with its level and XP. It also has a <span class="mc">Top Players</span> button.</p>
-      <p>Click a skill to open its tree. The left side shows your level, your XP, the coins for the next level and the next key reward. The tree shows every perk with its level and name. Click the root at the bottom for the full detail page, with the root perk, every tree perk, the level rewards and the XP sources. Click any other node to see that perk and how much XP you still need for it. <span class="mc">All Skills</span> takes you back to the profile.</p>
-      <p>Every time you earn XP, a small card appears at the top right of the screen with your level and progress. It slides away a few seconds after you stop. Level ups are announced in chat with the coins you were paid and any perk you unlocked. Creative mode earns no XP.</p>
-      <div class="split">
-        <div>
-          <p>There are five skills. Each one has a root perk that gets better with every level and five tree perks that unlock along the way.</p>
+        <p class="lead">Five skills to level up, a perk tree for each, and coins at every level.</p>
+      </header>
+      <nav class="subnav" aria-label="On this page" data-toc data-subnav>
+        <p class="subnav__title" aria-hidden="true">On this page</p>
+        <div class="subnav__track">
+          <a href="#open">Open the menu</a>
+          <a href="#levels">Levels, XP and rewards</a>
+          <a href="#perks">Perks</a>
+          <a href="#xp-sources">How to earn XP</a>
+          <a href="#leaderboards">Top players</a>
+          <a href="#pet">Pet crab</a>
         </div>
-        <dl class="facts">
-          <dt>Skills</dt><dd><b>Mining</b>, <b>Woodcutting</b>, <b>Farming</b>, <b>Combat</b>, <b>Fishing</b></dd>
-          <dt>Level cap</dt><dd><b>30</b></dd>
-          <dt>Total XP for level 30</dt><dd><b>278,048</b></dd>
-          <dt>Coins for a maxed skill</dt><dd><span class="money">23,250 coins</span></dd>
-          <dt>Keys for a maxed skill</dt><dd><b>2</b> Common, <b>1</b> Epic, <b>1</b> Mythic</dd>
-        </dl>
-      </div>
-    </section>
+      </nav>
+      <div class="guide">
 
-    <section class="guide-sec" id="levels" aria-labelledby="levels-title">
-      <h2 id="levels-title">Levels, XP and rewards</h2>
-      <p>Each level costs more XP than the one before. Reaching a level pays you coins straight away: <b>50 coins times the level</b>. XP keeps counting after level 30, but there are no more levels.</p>
-      <p>A maxed skill has paid out <b>23,250 coins</b> in total, so all five maxed pay <b>116,250 coins</b>.</p>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Level</th><th>XP for this level</th><th>Total XP</th><th>Coins paid</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">1</th><td class="num">100</td><td class="num">100</td><td class="num"><span class="money">50 coins</span></td></tr>
-          <tr><th scope="row">2</th><td class="num">303</td><td class="num">403</td><td class="num"><span class="money">100 coins</span></td></tr>
-          <tr><th scope="row">3</th><td class="num">580</td><td class="num">983</td><td class="num"><span class="money">150 coins</span></td></tr>
-          <tr><th scope="row">4</th><td class="num">919</td><td class="num">1,902</td><td class="num"><span class="money">200 coins</span></td></tr>
-          <tr><th scope="row">5</th><td class="num">1,313</td><td class="num">3,215</td><td class="num"><span class="money">250 coins</span></td></tr>
-          <tr><th scope="row">6</th><td class="num">1,758</td><td class="num">4,973</td><td class="num"><span class="money">300 coins</span></td></tr>
-          <tr><th scope="row">7</th><td class="num">2,250</td><td class="num">7,223</td><td class="num"><span class="money">350 coins</span></td></tr>
-          <tr><th scope="row">8</th><td class="num">2,786</td><td class="num">10,009</td><td class="num"><span class="money">400 coins</span></td></tr>
-          <tr><th scope="row">9</th><td class="num">3,363</td><td class="num">13,372</td><td class="num"><span class="money">450 coins</span></td></tr>
-          <tr><th scope="row">10</th><td class="num">3,981</td><td class="num">17,353</td><td class="num"><span class="money">500 coins</span></td></tr>
-          <tr><th scope="row">11</th><td class="num">4,637</td><td class="num">21,990</td><td class="num"><span class="money">550 coins</span></td></tr>
-          <tr><th scope="row">12</th><td class="num">5,330</td><td class="num">27,320</td><td class="num"><span class="money">600 coins</span></td></tr>
-          <tr><th scope="row">13</th><td class="num">6,058</td><td class="num">33,378</td><td class="num"><span class="money">650 coins</span></td></tr>
-          <tr><th scope="row">14</th><td class="num">6,820</td><td class="num">40,198</td><td class="num"><span class="money">700 coins</span></td></tr>
-          <tr><th scope="row">15</th><td class="num">7,616</td><td class="num">47,814</td><td class="num"><span class="money">750 coins</span></td></tr>
-          <tr><th scope="row">16</th><td class="num">8,445</td><td class="num">56,259</td><td class="num"><span class="money">800 coins</span></td></tr>
-          <tr><th scope="row">17</th><td class="num">9,305</td><td class="num">65,564</td><td class="num"><span class="money">850 coins</span></td></tr>
-          <tr><th scope="row">18</th><td class="num">10,196</td><td class="num">75,760</td><td class="num"><span class="money">900 coins</span></td></tr>
-          <tr><th scope="row">19</th><td class="num">11,117</td><td class="num">86,877</td><td class="num"><span class="money">950 coins</span></td></tr>
-          <tr><th scope="row">20</th><td class="num">12,068</td><td class="num">98,945</td><td class="num"><span class="money">1,000 coins</span></td></tr>
-          <tr><th scope="row">21</th><td class="num">13,048</td><td class="num">111,993</td><td class="num"><span class="money">1,050 coins</span></td></tr>
-          <tr><th scope="row">22</th><td class="num">14,056</td><td class="num">126,049</td><td class="num"><span class="money">1,100 coins</span></td></tr>
-          <tr><th scope="row">23</th><td class="num">15,093</td><td class="num">141,142</td><td class="num"><span class="money">1,150 coins</span></td></tr>
-          <tr><th scope="row">24</th><td class="num">16,156</td><td class="num">157,298</td><td class="num"><span class="money">1,200 coins</span></td></tr>
-          <tr><th scope="row">25</th><td class="num">17,247</td><td class="num">174,545</td><td class="num"><span class="money">1,250 coins</span></td></tr>
-          <tr><th scope="row">26</th><td class="num">18,364</td><td class="num">192,909</td><td class="num"><span class="money">1,300 coins</span></td></tr>
-          <tr><th scope="row">27</th><td class="num">19,507</td><td class="num">212,416</td><td class="num"><span class="money">1,350 coins</span></td></tr>
-          <tr><th scope="row">28</th><td class="num">20,675</td><td class="num">233,091</td><td class="num"><span class="money">1,400 coins</span></td></tr>
-          <tr><th scope="row">29</th><td class="num">21,869</td><td class="num">254,960</td><td class="num"><span class="money">1,450 coins</span></td></tr>
-          <tr><th scope="row">30</th><td class="num">23,088</td><td class="num">278,048</td><td class="num"><span class="money">1,500 coins</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h3>Key rewards</h3>
-      <p>Levels 10, 20 and 30 of every skill also give crate keys, once per skill. With all five skills maxed that is 10 Common keys, 5 Epic keys and 5 Mythic keys.</p>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Level</th><th>Keys</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">10</th><td>2 Common keys</td></tr>
-          <tr><th scope="row">20</th><td>1 Epic key</td></tr>
-          <tr><th scope="row">30</th><td>1 Mythic key</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <ul class="bullets">
-        <li>The keys arrive as key items in your inventory. If it is full, they drop at your feet.</li>
-        <li>Skill keys always arrive in full. The 75% chance on earned keys does not apply to them; see <a href="crates.html#keys">Crates</a>.</li>
-        <li>If you were already past one of these levels when key rewards were added, you get those keys the next time you earn skill XP or open <button class="cmd" type="button" data-copy="/skills" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/skills</button>.</li>
-      </ul>
-    </section>
+        <aside class="tldr" data-pop aria-labelledby="tldr-title">
+          <h2 id="tldr-title">In short</h2>
+          <ul>
+            <li>Five skills: <strong>Mining, Woodcutting, Farming, Combat and Fishing</strong>. Open them with <span class="mc">/skills</span>.</li>
+            <li>The level cap is <strong>30</strong>. Each level pays <strong>50 coins times the level</strong>, and levels <strong>10, 20 and 30</strong> also give crate keys.</li>
+            <li>Each skill has a root perk that grows every level, plus <strong>five tree perks</strong> that unlock at levels 5, 10, 15, 25 and 30.</li>
+            <li>Blocks you placed yourself give <strong>no XP</strong>.</li>
+            <li>Reach level 30 in Mining, Woodcutting and Farming to unlock the <strong>pet crab</strong>.</li>
+          </ul>
+        </aside>
 
-    <section class="guide-sec" id="perks" aria-labelledby="perks-title">
-      <h2 id="perks-title">Perks</h2>
-      <p>Every skill has a <b>root perk</b> that is always on. Its chance grows by the same amount each level, so you feel it from level 1 and it tops out at level 30. On top of that, each skill has <b>five tree perks</b> that unlock at levels 5, 10, 15, 25 and 30 and then stay on for good.</p>
-      <p>The trees follow one pattern. Level 5 is a handy extra. Levels 10 and 25, on the left branch, are one perk in two ranks. Levels 15 and 30, on the right branch, are about loot, and the level 30 perk usually makes the root perk drop triple instead of double.</p>
-      <h3>Root perks</h3>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Skill</th><th>Perk</th><th>What it does</th><th>Per level</th><th>At level 30</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">Mining</th><td>Prospector</td><td>Chance an ore drops its loot a second time</td><td class="num">1%</td><td class="num">30%</td></tr>
-          <tr><th scope="row">Woodcutting</th><td>Timber</td><td>Chance a log drops its loot a second time</td><td class="num">2%</td><td class="num">60%</td></tr>
-          <tr><th scope="row">Farming</th><td>Green Thumb</td><td>Chance a crop you plant starts half grown</td><td class="num">2%</td><td class="num">60%</td></tr>
-          <tr><th scope="row">Combat</th><td>Spoils</td><td>Chance a hostile mob drops its loot a second time</td><td class="num">1%</td><td class="num">30%</td></tr>
-          <tr><th scope="row">Fishing</th><td>Double Hook</td><td>Chance a spawn pond catch hooks an extra reward from the same rod</td><td class="num">0.5%</td><td class="num">15%</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h3>Mining tree</h3>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Level</th><th>Perk</th><th>What it does</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">5</th><td>Night Owl</td><td>Night Vision while you hold a pickaxe below Y 0</td></tr>
-          <tr><th scope="row">10</th><td>Haste I</td><td>Haste I while you hold a pickaxe</td></tr>
-          <tr><th scope="row">15</th><td>Smelter</td><td>Iron, gold and copper ore drop ingots instead of raw ore</td></tr>
-          <tr><th scope="row">25</th><td>Haste II</td><td>Haste II while you hold a pickaxe</td></tr>
-          <tr><th scope="row">30</th><td>Motherlode</td><td>Prospector triples ore drops instead of doubling them</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h3>Woodcutting tree</h3>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Level</th><th>Perk</th><th>What it does</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">5</th><td>Forager</td><td>5% chance a log also drops an apple</td></tr>
-          <tr><th scope="row">10</th><td>Haste I</td><td>Haste I while you hold an axe</td></tr>
-          <tr><th scope="row">15</th><td>Seedkeeper</td><td>10% chance a log also drops its sapling</td></tr>
-          <tr><th scope="row">25</th><td>Haste II</td><td>Haste II while you hold an axe</td></tr>
-          <tr><th scope="row">30</th><td>Heartwood</td><td>Timber triples log drops instead of doubling them</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h3>Farming tree</h3>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Level</th><th>Perk</th><th>What it does</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">5</th><td>Replant</td><td>Harvesting a grown crop replants it with a seed from your inventory</td></tr>
-          <tr><th scope="row">10</th><td>Speed I</td><td>Speed I while you stand on farmland</td></tr>
-          <tr><th scope="row">15</th><td>Bountiful</td><td>20% chance a grown crop drops double</td></tr>
-          <tr><th scope="row">25</th><td>Speed II</td><td>Speed II while you stand on farmland</td></tr>
-          <tr><th scope="row">30</th><td>Bumper Crop</td><td>Bountiful's chance rises to 40%</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h3>Combat tree</h3>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Level</th><th>Perk</th><th>What it does</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">5</th><td>Second Wind</td><td>Killing a hostile mob heals one heart</td></tr>
-          <tr><th scope="row">10</th><td>Brute I</td><td>Deal 10% more damage to hostile mobs</td></tr>
-          <tr><th scope="row">15</th><td>Wisdom</td><td>Hostile mob kills give 5 extra XP points</td></tr>
-          <tr><th scope="row">25</th><td>Brute II</td><td>Deal 20% more damage to hostile mobs</td></tr>
-          <tr><th scope="row">30</th><td>Plunder</td><td>Spoils triples mob drops instead of doubling them</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h3>Fishing tree</h3>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Level</th><th>Perk</th><th>What it does</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">5</th><td>Steady Line</td><td>20% fewer empty reels at the spawn pond</td></tr>
-          <tr><th scope="row">10</th><td>Haggler I</td><td>Coin catches pay 20% more</td></tr>
-          <tr><th scope="row">15</th><td>Lucky Lure</td><td>Rare catches are 25% more likely</td></tr>
-          <tr><th scope="row">25</th><td>Haggler II</td><td>Coin catches pay 40% more</td></tr>
-          <tr><th scope="row">30</th><td>Triple Hook</td><td>Double Hook lands two extra rewards instead of one</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h3>How the perks work</h3>
-      <ul class="bullets">
-        <li>A bonus drop is rolled again with the tool you used, so Fortune, Silk Touch and Looting count for it too. With Motherlode, Heartwood or Plunder it is rolled twice.</li>
-        <li>Prospector and Timber work on ores and logs only, not on plain stone. Spoils works on hostile mobs, except the Warden, the Wither and the Ender Dragon.</li>
-        <li>Green Thumb works on wheat, carrots, potatoes, beetroot, nether wart and cocoa that you plant.</li>
-        <li>Bountiful works on grown wheat, carrots, potatoes, beetroot, nether wart and cocoa, and on melons and pumpkins you did not place. Sugar cane and cactus never drop double. Farming's double drops come only from Bountiful, not from the root perk.</li>
-        <li>Replant works on wheat, carrots, potatoes, beetroot and nether wart, not cocoa. It takes one seed from your inventory (wheat seeds, a carrot, a potato, beetroot seeds or nether wart), so keep some with you. The new crop starts from the beginning.</li>
-        <li>Smelter works on iron, gold and copper ore, deepslate versions included, and turns the Prospector bonus into ingots as well.</li>
-        <li>Seedkeeper drops the matching sapling: a mangrove propagule for mangrove logs, and a fungus for crimson and warped stems.</li>
-        <li>Haste from Mining or Woodcutting and Haste from a Nexus tool do not stack. The higher one applies.</li>
-        <li>Night Owl stops when you put the pickaxe away or climb above Y 0. It never turns off Night Vision you switched on with <button class="cmd" type="button" data-copy="/nv" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/nv</button>.</li>
-        <li>Farmland Speed wears off a few seconds after you step off. It does not replace a stronger Speed effect, such as one from a potion.</li>
-        <li>Brute, Second Wind and Wisdom only count mobs that give Combat XP, so Brute never adds damage against players.</li>
-        <li>The fishing perks only work on spawn pond catches with a named rod. Haggler raises coin catches, not the Gilded Rod's bonus coins. See <a href="fishing.html">Fishing</a>.</li>
-      </ul>
-    </section>
+        <section class="guide-sec" id="open" aria-labelledby="open-title">
+          <h2 id="open-title">Open the menu</h2>
+          <p>Type <button class="cmd" type="button" data-copy="/skills" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/skills</button> or press the Skills button in your stats menu. The first screen is your profile: your total level out of 150, how many of the 25 tree perks you have, how close you are to the pet crab, and a row for each skill with its level and XP. It also has a <span class="mc">Top Players</span> button.</p>
+          <p>Click a skill to open its tree. The left side shows your level, your XP, the coins for the next level and the next key reward. The tree shows every perk with its level and name. Click the root at the bottom for the full detail page, with the root perk, every tree perk, the level rewards and the XP sources. Click any other node to see that perk and how much XP you still need for it. <span class="mc">All Skills</span> takes you back to the profile.</p>
+          <p>Level ups are announced in chat with the coins you were paid and any perk you unlocked. Creative mode earns no XP.</p>
+          <p>You can also get a small card at the top right of the screen with your level and progress every time you earn XP. It slides away a few seconds after you stop. The card is off by default: turn on <span class="mc">Skills Popup</span> under HUD in <button class="cmd" type="button" data-copy="/settings" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/settings</button>.</p>
+          <div class="split">
+            <div>
+              <p>There are five skills. Each one has a root perk that gets better with every level and five tree perks that unlock along the way.</p>
+            </div>
+            <dl class="facts">
+              <dt>Skills</dt><dd><b>Mining</b>, <b>Woodcutting</b>, <b>Farming</b>, <b>Combat</b>, <b>Fishing</b></dd>
+              <dt>Level cap</dt><dd><b>30</b></dd>
+              <dt>Total XP for level 30</dt><dd><b>278,048</b></dd>
+              <dt>Coins for a maxed skill</dt><dd><span class="money">23,250 coins</span></dd>
+              <dt>Keys for a maxed skill</dt><dd><b>2</b> Common, <b>1</b> Epic, <b>1</b> Mythic</dd>
+            </dl>
+          </div>
+        </section>
 
-    <section class="guide-sec" id="xp-sources" aria-labelledby="xp-sources-title">
-      <h2 id="xp-sources-title">How to earn XP</h2>
-      <p>Only the block you hit or the mob you kill counts. Extra blocks broken by the area and tree tools of Crab and Nexus gear give no XP and no Prospector bonus.</p>
-      <div class="note note--warn">
-        <img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" />
-        <p class="note__label">Placed blocks</p>
-        <p>Blocks you placed yourself give no XP. Placing a log, ore, stone, melon, pumpkin, sugar cane or cactus and breaking it again earns nothing.</p>
-      </div>
-      <h3>Mining</h3>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Blocks</th><th>XP</th><th>Prospector</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">Stone, cobblestone, deepslate, cobbled deepslate, granite, diorite, andesite, tuff, calcite, netherrack, blackstone, basalt, end stone</th><td class="num">1</td><td>No</td></tr>
-          <tr><th scope="row">Coal ore, copper ore</th><td class="num">5</td><td>Yes</td></tr>
-          <tr><th scope="row">Nether quartz ore, nether gold ore</th><td class="num">6</td><td>Yes</td></tr>
-          <tr><th scope="row">Iron ore, redstone ore</th><td class="num">8</td><td>Yes</td></tr>
-          <tr><th scope="row">Gold ore, lapis ore</th><td class="num">10</td><td>Yes</td></tr>
-          <tr><th scope="row">Emerald ore</th><td class="num">30</td><td>Yes</td></tr>
-          <tr><th scope="row">Diamond ore</th><td class="num">40</td><td>Yes</td></tr>
-          <tr><th scope="row">Ancient debris</th><td class="num">80</td><td>Yes</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>Deepslate versions of ores give the same XP as the normal ones.</p>
-      <h3>Woodcutting</h3>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Blocks</th><th>XP</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">Oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, pale oak and poplar logs; crimson and warped stems</th><td class="num">5</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h3>Farming</h3>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Blocks</th><th>XP</th><th>Condition</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">Wheat, carrots, potatoes, beetroot</th><td class="num">4</td><td>Fully grown</td></tr>
-          <tr><th scope="row">Nether wart</th><td class="num">5</td><td>Fully grown</td></tr>
-          <tr><th scope="row">Cocoa</th><td class="num">5</td><td>Fully grown</td></tr>
-          <tr><th scope="row">Melon block, pumpkin</th><td class="num">5</td><td>Not placed by a player</td></tr>
-          <tr><th scope="row">Sugar cane, cactus</th><td class="num">2</td><td>Not placed by a player</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h3>Combat</h3>
-      <p>Kills by a player count, and bow kills count. Passive animals, players and custom bosses give nothing. Mobs from spawners that never die give nothing either.</p>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Mobs</th><th>XP</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">Zombie, husk, drowned, zombie villager, skeleton, stray, bogged, spider, cave spider, silverfish, endermite, slime</th><td class="num">8</td></tr>
-          <tr><th scope="row">Creeper, phantom, piglin, zombified piglin, magma cube</th><td class="num">10</td></tr>
-          <tr><th scope="row">Witch, enderman, blaze, guardian, pillager, vindicator, vex, hoglin, zoglin</th><td class="num">15</td></tr>
-          <tr><th scope="row">Wither skeleton, ghast, piglin brute, evoker, breeze, shulker</th><td class="num">25</td></tr>
-          <tr><th scope="row">Ravager, elder guardian</th><td class="num">60</td></tr>
-          <tr><th scope="row">Warden, Wither, Ender Dragon</th><td class="num">500</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <h3>Fishing</h3>
-      <p>Only catches from the spawn pond with a named rod count. Fishing anywhere else earns nothing, and so does reeling in nothing. See <a href="fishing.html">Fishing</a>.</p>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th>Catch</th><th>XP</th></tr></thead>
-          <tbody>
-          <tr><th scope="row">Normal catch</th><td class="num">15</td></tr>
-          <tr><th scope="row">Legendary catch</th><td class="num">100</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
+        <section class="guide-sec" id="levels" aria-labelledby="levels-title">
+          <h2 id="levels-title">Levels, XP and rewards</h2>
+          <p>Each level costs more XP than the one before. Reaching a level pays you coins straight away: <b>50 coins times the level</b>. XP keeps counting after level 30, but there are no more levels.</p>
+          <p>A maxed skill has paid out <b>23,250 coins</b> in total, so all five maxed pay <b>116,250 coins</b>.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Level</th><th>XP for this level</th><th>Total XP</th><th>Coins paid</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">1</th><td class="num">100</td><td class="num">100</td><td class="num"><span class="money">50 coins</span></td></tr>
+              <tr><th scope="row">2</th><td class="num">303</td><td class="num">403</td><td class="num"><span class="money">100 coins</span></td></tr>
+              <tr><th scope="row">3</th><td class="num">580</td><td class="num">983</td><td class="num"><span class="money">150 coins</span></td></tr>
+              <tr><th scope="row">4</th><td class="num">919</td><td class="num">1,902</td><td class="num"><span class="money">200 coins</span></td></tr>
+              <tr><th scope="row">5</th><td class="num">1,313</td><td class="num">3,215</td><td class="num"><span class="money">250 coins</span></td></tr>
+              <tr><th scope="row">6</th><td class="num">1,758</td><td class="num">4,973</td><td class="num"><span class="money">300 coins</span></td></tr>
+              <tr><th scope="row">7</th><td class="num">2,250</td><td class="num">7,223</td><td class="num"><span class="money">350 coins</span></td></tr>
+              <tr><th scope="row">8</th><td class="num">2,786</td><td class="num">10,009</td><td class="num"><span class="money">400 coins</span></td></tr>
+              <tr><th scope="row">9</th><td class="num">3,363</td><td class="num">13,372</td><td class="num"><span class="money">450 coins</span></td></tr>
+              <tr><th scope="row">10</th><td class="num">3,981</td><td class="num">17,353</td><td class="num"><span class="money">500 coins</span></td></tr>
+              <tr><th scope="row">11</th><td class="num">4,637</td><td class="num">21,990</td><td class="num"><span class="money">550 coins</span></td></tr>
+              <tr><th scope="row">12</th><td class="num">5,330</td><td class="num">27,320</td><td class="num"><span class="money">600 coins</span></td></tr>
+              <tr><th scope="row">13</th><td class="num">6,058</td><td class="num">33,378</td><td class="num"><span class="money">650 coins</span></td></tr>
+              <tr><th scope="row">14</th><td class="num">6,820</td><td class="num">40,198</td><td class="num"><span class="money">700 coins</span></td></tr>
+              <tr><th scope="row">15</th><td class="num">7,616</td><td class="num">47,814</td><td class="num"><span class="money">750 coins</span></td></tr>
+              <tr><th scope="row">16</th><td class="num">8,445</td><td class="num">56,259</td><td class="num"><span class="money">800 coins</span></td></tr>
+              <tr><th scope="row">17</th><td class="num">9,305</td><td class="num">65,564</td><td class="num"><span class="money">850 coins</span></td></tr>
+              <tr><th scope="row">18</th><td class="num">10,196</td><td class="num">75,760</td><td class="num"><span class="money">900 coins</span></td></tr>
+              <tr><th scope="row">19</th><td class="num">11,117</td><td class="num">86,877</td><td class="num"><span class="money">950 coins</span></td></tr>
+              <tr><th scope="row">20</th><td class="num">12,068</td><td class="num">98,945</td><td class="num"><span class="money">1,000 coins</span></td></tr>
+              <tr><th scope="row">21</th><td class="num">13,048</td><td class="num">111,993</td><td class="num"><span class="money">1,050 coins</span></td></tr>
+              <tr><th scope="row">22</th><td class="num">14,056</td><td class="num">126,049</td><td class="num"><span class="money">1,100 coins</span></td></tr>
+              <tr><th scope="row">23</th><td class="num">15,093</td><td class="num">141,142</td><td class="num"><span class="money">1,150 coins</span></td></tr>
+              <tr><th scope="row">24</th><td class="num">16,156</td><td class="num">157,298</td><td class="num"><span class="money">1,200 coins</span></td></tr>
+              <tr><th scope="row">25</th><td class="num">17,247</td><td class="num">174,545</td><td class="num"><span class="money">1,250 coins</span></td></tr>
+              <tr><th scope="row">26</th><td class="num">18,364</td><td class="num">192,909</td><td class="num"><span class="money">1,300 coins</span></td></tr>
+              <tr><th scope="row">27</th><td class="num">19,507</td><td class="num">212,416</td><td class="num"><span class="money">1,350 coins</span></td></tr>
+              <tr><th scope="row">28</th><td class="num">20,675</td><td class="num">233,091</td><td class="num"><span class="money">1,400 coins</span></td></tr>
+              <tr><th scope="row">29</th><td class="num">21,869</td><td class="num">254,960</td><td class="num"><span class="money">1,450 coins</span></td></tr>
+              <tr><th scope="row">30</th><td class="num">23,088</td><td class="num">278,048</td><td class="num"><span class="money">1,500 coins</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Key rewards</h3>
+          <p>Levels 10, 20 and 30 of every skill also give crate keys, once per skill. With all five skills maxed that is 10 Common keys, 5 Epic keys and 5 Mythic keys.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Level</th><th>Keys</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">10</th><td>2 Common keys</td></tr>
+              <tr><th scope="row">20</th><td>1 Epic key</td></tr>
+              <tr><th scope="row">30</th><td>1 Mythic key</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul class="bullets">
+            <li>The keys arrive as key items in your inventory. If it is full, they go to your mailbox instead; open it with <button class="cmd" type="button" data-copy="/mail" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/mail</button>.</li>
+            <li>Skill keys always arrive in full. The 75% chance on earned keys does not apply to them; see <a href="crates.html#keys">Crates</a>.</li>
+            <li>If you were already past one of these levels when key rewards were added, you get those keys the next time you earn skill XP or open <button class="cmd" type="button" data-copy="/skills" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/skills</button>.</li>
+          </ul>
+        </section>
 
-    <section class="guide-sec" id="leaderboards" aria-labelledby="leaderboards-title">
-      <h2 id="leaderboards-title">Top players</h2>
-      <p>Press <span class="mc">Top Players</span> on the profile screen to pick a board. <b>All Skills</b> ranks everyone by total level across the five skills, with total XP breaking ties. Each skill also has its own board, ranked by XP. The <span class="mc">Top Players</span> button inside a skill tree opens that skill's board straight away.</p>
-      <ul class="bullets">
-        <li>Each board shows the top ten, then your own rank.</li>
-        <li>Boards refresh every few minutes, so a level you just reached can take up to five minutes to show.</li>
-      </ul>
-    </section>
+        <section class="guide-sec" id="perks" aria-labelledby="perks-title">
+          <h2 id="perks-title">Perks</h2>
+          <p>Every skill has a <b>root perk</b> that is always on. Its chance grows by the same amount each level, so you feel it from level 1 and it tops out at level 30. On top of that, each skill has <b>five tree perks</b> that unlock at levels 5, 10, 15, 25 and 30 and then stay on for good.</p>
+          <p>The trees follow one pattern. Level 5 is a handy extra. Levels 10 and 25, on the left branch, are one perk in two ranks. Levels 15 and 30, on the right branch, are about loot, and the level 30 perk usually makes the root perk drop triple instead of double.</p>
+          <h3>Root perks</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Skill</th><th>Perk</th><th>What it does</th><th>Per level</th><th>At level 30</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Mining</th><td>Prospector</td><td>Chance an ore drops its loot a second time</td><td class="num">1%</td><td class="num">30%</td></tr>
+              <tr><th scope="row">Woodcutting</th><td>Timber</td><td>Chance a log drops its loot a second time</td><td class="num">2%</td><td class="num">60%</td></tr>
+              <tr><th scope="row">Farming</th><td>Green Thumb</td><td>Chance a crop you plant starts half grown</td><td class="num">2%</td><td class="num">60%</td></tr>
+              <tr><th scope="row">Combat</th><td>Spoils</td><td>Chance a hostile mob drops its loot a second time</td><td class="num">1%</td><td class="num">30%</td></tr>
+              <tr><th scope="row">Fishing</th><td>Double Hook</td><td>Chance a spawn pond catch hooks an extra reward from the same rod</td><td class="num">0.5%</td><td class="num">15%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Mining tree</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Level</th><th>Perk</th><th>What it does</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">5</th><td>Night Owl</td><td>Night Vision while you hold a pickaxe below Y 0</td></tr>
+              <tr><th scope="row">10</th><td>Haste I</td><td>Haste I while you hold a pickaxe</td></tr>
+              <tr><th scope="row">15</th><td>Smelter</td><td>Iron, gold and copper ore drop ingots instead of raw ore</td></tr>
+              <tr><th scope="row">25</th><td>Haste II</td><td>Haste II while you hold a pickaxe</td></tr>
+              <tr><th scope="row">30</th><td>Motherlode</td><td>Prospector triples ore drops instead of doubling them</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Woodcutting tree</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Level</th><th>Perk</th><th>What it does</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">5</th><td>Forager</td><td>5% chance a log also drops an apple</td></tr>
+              <tr><th scope="row">10</th><td>Haste I</td><td>Haste I while you hold an axe</td></tr>
+              <tr><th scope="row">15</th><td>Seedkeeper</td><td>10% chance a log also drops its sapling</td></tr>
+              <tr><th scope="row">25</th><td>Haste II</td><td>Haste II while you hold an axe</td></tr>
+              <tr><th scope="row">30</th><td>Heartwood</td><td>Timber triples log drops instead of doubling them</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Farming tree</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Level</th><th>Perk</th><th>What it does</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">5</th><td>Replant</td><td>Harvesting a grown crop replants it with a seed from your inventory</td></tr>
+              <tr><th scope="row">10</th><td>Speed I</td><td>Speed I while you stand on farmland</td></tr>
+              <tr><th scope="row">15</th><td>Bountiful</td><td>20% chance a grown crop drops double</td></tr>
+              <tr><th scope="row">25</th><td>Speed II</td><td>Speed II while you stand on farmland</td></tr>
+              <tr><th scope="row">30</th><td>Bumper Crop</td><td>Bountiful's chance rises to 40%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Combat tree</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Level</th><th>Perk</th><th>What it does</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">5</th><td>Second Wind</td><td>Killing a hostile mob heals one heart</td></tr>
+              <tr><th scope="row">10</th><td>Brute I</td><td>Deal 10% more damage to hostile mobs</td></tr>
+              <tr><th scope="row">15</th><td>Wisdom</td><td>Hostile mob kills give 5 extra XP points</td></tr>
+              <tr><th scope="row">25</th><td>Brute II</td><td>Deal 20% more damage to hostile mobs</td></tr>
+              <tr><th scope="row">30</th><td>Plunder</td><td>Spoils triples mob drops instead of doubling them</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Fishing tree</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Level</th><th>Perk</th><th>What it does</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">5</th><td>Steady Line</td><td>20% fewer empty reels at the spawn pond</td></tr>
+              <tr><th scope="row">10</th><td>Haggler I</td><td>Coin catches pay 20% more</td></tr>
+              <tr><th scope="row">15</th><td>Lucky Lure</td><td>Rare catches are 25% more likely</td></tr>
+              <tr><th scope="row">25</th><td>Haggler II</td><td>Coin catches pay 40% more</td></tr>
+              <tr><th scope="row">30</th><td>Triple Hook</td><td>Double Hook lands two extra rewards instead of one</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>How the perks work</h3>
+          <ul class="bullets">
+            <li>A bonus drop is rolled again with the tool you used, so Fortune, Silk Touch and Looting count for it too. With Motherlode, Heartwood or Plunder it is rolled twice.</li>
+            <li>Prospector and Timber work on ores and logs only, not on plain stone. Spoils works on hostile mobs, except the Warden, the Wither and the Ender Dragon.</li>
+            <li>Green Thumb works on wheat, carrots, potatoes, beetroot, nether wart and cocoa that you plant.</li>
+            <li>Bountiful works on grown wheat, carrots, potatoes, beetroot, nether wart and cocoa, and on melons and pumpkins you did not place. Sugar cane and cactus never drop double. Farming's double drops come only from Bountiful, not from the root perk.</li>
+            <li>Replant works on wheat, carrots, potatoes, beetroot and nether wart, not cocoa. It takes one seed from your inventory (wheat seeds, a carrot, a potato, beetroot seeds or nether wart), so keep some with you. The new crop starts from the beginning.</li>
+            <li>Smelter works on iron, gold and copper ore, deepslate versions included, and turns the Prospector bonus into ingots as well.</li>
+            <li>Seedkeeper drops the matching sapling: a mangrove propagule for mangrove logs, and a fungus for crimson and warped stems.</li>
+            <li>Haste from Mining or Woodcutting and Haste from a Nexus tool do not stack. The higher one applies.</li>
+            <li>Night Owl stops when you put the pickaxe away or climb above Y 0. It never turns off Night Vision you switched on with <button class="cmd" type="button" data-copy="/nv" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/nv</button>.</li>
+            <li>Farmland Speed wears off a few seconds after you step off. It does not replace a stronger Speed effect, such as one from a potion.</li>
+            <li>Brute, Second Wind and Wisdom only count mobs that give Combat XP, so Brute never adds damage against players.</li>
+            <li>The fishing perks only work on spawn pond catches with a named rod. Haggler raises coin catches, not the Gilded Rod's bonus coins. See <a href="fishing.html">Fishing</a>.</li>
+          </ul>
+        </section>
 
-    <section class="guide-sec" id="pet" aria-labelledby="pet-title">
-      <h2 id="pet-title">Pet crab</h2>
-      <div class="split">
-        <div>
-          <p>Get <b>Mining, Woodcutting and Farming</b> all to level 30 and you unlock a pet crab. Combat and Fishing are not needed.</p>
-          <p>Open the menu with <button class="cmd" type="button" data-copy="/pet" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/pet</button> to summon or dismiss it and to pick a colour. Changing colour is free and you can do it whenever you like.</p>
-        </div>
-        <dl class="facts">
-          <dt>Unlock</dt><dd>Mining, Woodcutting and Farming at <b>30</b></dd>
-          <dt>Colours</dt><dd>Blue, Red, Gold, Green, Purple</dd>
-        </dl>
+        <section class="guide-sec" id="xp-sources" aria-labelledby="xp-sources-title">
+          <h2 id="xp-sources-title">How to earn XP</h2>
+          <p>Only the block you hit or the mob you kill counts. Extra blocks broken by the area and tree tools of Crab and Nexus gear give no XP and no Prospector bonus.</p>
+          <div class="note note--warn">
+            <img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" />
+            <p class="note__label">Placed blocks</p>
+            <p>Blocks you placed yourself give no XP. Placing a log, ore, stone, melon, pumpkin, sugar cane or cactus and breaking it again earns nothing.</p>
+          </div>
+          <h3>Mining</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Blocks</th><th>XP</th><th>Prospector</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Stone, cobblestone, deepslate, cobbled deepslate, granite, diorite, andesite, tuff, calcite, netherrack, blackstone, basalt, end stone</th><td class="num">1</td><td>No</td></tr>
+              <tr><th scope="row">Coal ore, copper ore</th><td class="num">5</td><td>Yes</td></tr>
+              <tr><th scope="row">Nether quartz ore, nether gold ore</th><td class="num">6</td><td>Yes</td></tr>
+              <tr><th scope="row">Iron ore, redstone ore</th><td class="num">8</td><td>Yes</td></tr>
+              <tr><th scope="row">Gold ore, lapis ore</th><td class="num">10</td><td>Yes</td></tr>
+              <tr><th scope="row">Emerald ore</th><td class="num">30</td><td>Yes</td></tr>
+              <tr><th scope="row">Diamond ore</th><td class="num">40</td><td>Yes</td></tr>
+              <tr><th scope="row">Ancient debris</th><td class="num">80</td><td>Yes</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Deepslate versions of ores give the same XP as the normal ones.</p>
+          <h3>Woodcutting</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Blocks</th><th>XP</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, pale oak and poplar logs; crimson and warped stems</th><td class="num">5</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Farming</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Blocks</th><th>XP</th><th>Condition</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Wheat, carrots, potatoes, beetroot</th><td class="num">4</td><td>Fully grown</td></tr>
+              <tr><th scope="row">Nether wart</th><td class="num">5</td><td>Fully grown</td></tr>
+              <tr><th scope="row">Cocoa</th><td class="num">5</td><td>Fully grown</td></tr>
+              <tr><th scope="row">Melon block, pumpkin</th><td class="num">5</td><td>Not placed by a player</td></tr>
+              <tr><th scope="row">Sugar cane, cactus</th><td class="num">2</td><td>Not placed by a player</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Combat</h3>
+          <p>Kills by a player count, and bow kills count. Passive animals, players and custom bosses give nothing. Mobs from spawners that never die give nothing either.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Mobs</th><th>XP</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Zombie, husk, drowned, zombie villager, skeleton, stray, bogged, spider, cave spider, silverfish, endermite, slime</th><td class="num">8</td></tr>
+              <tr><th scope="row">Creeper, phantom, piglin, zombified piglin, magma cube</th><td class="num">10</td></tr>
+              <tr><th scope="row">Witch, enderman, blaze, guardian, pillager, vindicator, vex, hoglin, zoglin</th><td class="num">15</td></tr>
+              <tr><th scope="row">Wither skeleton, ghast, piglin brute, evoker, breeze, shulker</th><td class="num">25</td></tr>
+              <tr><th scope="row">Ravager, elder guardian</th><td class="num">60</td></tr>
+              <tr><th scope="row">Warden, Wither, Ender Dragon</th><td class="num">500</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Fishing</h3>
+          <p>Only catches from the spawn pond with a named rod count. Fishing anywhere else earns nothing, and so does reeling in nothing. See <a href="fishing.html">Fishing</a>.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Catch</th><th>XP</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Normal catch</th><td class="num">15</td></tr>
+              <tr><th scope="row">Legendary catch</th><td class="num">100</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="guide-sec" id="leaderboards" aria-labelledby="leaderboards-title">
+          <h2 id="leaderboards-title">Top players</h2>
+          <p>Press <span class="mc">Top Players</span> on the profile screen to pick a board. <b>All Skills</b> ranks everyone by total level across the five skills, with total XP breaking ties. Each skill also has its own board, ranked by XP. The <span class="mc">Top Players</span> button inside a skill tree opens that skill's board straight away.</p>
+          <ul class="bullets">
+            <li>Each board shows the top ten, then your own rank.</li>
+            <li>Boards refresh every few minutes, so a level you just reached can take up to five minutes to show.</li>
+          </ul>
+        </section>
+
+        <section class="guide-sec" id="pet" aria-labelledby="pet-title">
+          <h2 id="pet-title">Pet crab</h2>
+          <div class="split">
+            <div>
+              <p>Get <b>Mining, Woodcutting and Farming</b> all to level 30 and you unlock a pet crab. Combat and Fishing are not needed.</p>
+              <p>Open the menu with <button class="cmd" type="button" data-copy="/pet" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/pet</button> to summon or dismiss it and to pick a colour. Changing colour is free and you can do it whenever you like.</p>
+            </div>
+            <dl class="facts">
+              <dt>Unlock</dt><dd>Mining, Woodcutting and Farming at <b>30</b></dd>
+              <dt>Colours</dt><dd>Blue, Red, Gold, Green, Purple</dd>
+            </dl>
+          </div>
+          <ul class="bullets">
+            <li>The crab follows you and cannot be hurt, pushed, renamed or tamed by hand.</li>
+            <li>It leaves when you log off and comes back when you join.</li>
+            <li>If it falls far behind or you change dimension, it reappears beside you.</li>
+          </ul>
+        </section>
+
+        <aside class="help-box" aria-labelledby="help-title">
+          <div>
+            <h2 id="help-title">Want to know where the coins go?</h2>
+            <p>Spend them in the <a href="shop.html">shop</a>, or read about <a href="money.html">coins</a>.</p>
+          </div>
+          <div class="help-box__actions">
+            <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+        </aside>
+
+        <nav class="pager" aria-label="More guides" data-pager></nav>
+
       </div>
-      <ul class="bullets">
-        <li>The crab follows you and cannot be hurt, pushed, renamed or tamed by hand.</li>
-        <li>It leaves when you log off and comes back when you join.</li>
-        <li>If it falls far behind or you change dimension, it reappears beside you.</li>
-      </ul>
-    </section>
-
-    <aside class="help-box" aria-labelledby="help-title">
-      <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/discord.png" alt="" /></span>
-      <div>
-        <h2 id="help-title">Want to know where the coins go?</h2>
-        <p>Spend them in the <a href="shop.html">shop</a>, or read about <a href="money.html">coins</a>.</p>
-      </div>
-      <div class="help-box__actions">
-        <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </div>
-    </aside>
-
-    <nav class="pager" aria-label="More guides" data-pager></nav>
-
+    </article>
   </div>
 </main>
 

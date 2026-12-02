@@ -81,148 +81,151 @@
 
 <main id="main">
 
-  <header class="guide-hero">
-    <div class="guide-hero__bg" aria-hidden="true"></div>
-    <div class="shell shell--guide">
-      <nav class="crumbs" aria-label="Breadcrumb" data-enter>
-        <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Money</span>
-      </nav>
-      <div class="guide-hero__head" data-enter>
-        <span class="icon-slot icon-slot--lg"><img class="glyph glyph--3" src="../media/icons/glyph/closed_chest.png" alt="" /></span>
-        <div>
+  <div class="shell shell--wide docs">
+    <aside class="docs__side">
+      <nav class="wiki-nav" aria-label="All guides" data-wiki-nav></nav>
+    </aside>
+    <article class="docs__main">
+      <header class="guide-head" data-enter>
+        <div class="guide-head__bar">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Money</span>
+          </nav>
+          <button class="search-key" type="button" data-search><i class="i i-search" aria-hidden="true"></i><span>Search</span><kbd class="kbd">/</kbd></button>
+        </div>
+        <div class="guide-head__title">
+          <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/closed_chest.png" alt="" /></span>
           <h1>Kits</h1>
-          <p class="lead">What each kit holds, who can use it and how often.</p>
         </div>
-      </div>
-    </div>
-  </header>
-
-  <nav class="subnav" aria-label="On this page" data-toc data-subnav>
-    <div class="shell shell--guide subnav__track">
-      <a href="#overview">Overview</a>
-      <a href="#starter">Starter kit</a>
-      <a href="#discord">Discord Kit</a>
-      <a href="#store">Store kits</a>
-    </div>
-  </nav>
-
-  <div class="shell shell--guide guide">
-
-    <aside class="tldr" data-pop aria-labelledby="tldr-title">
-      <h2 id="tldr-title">In short</h2>
-      <ul>
-        <li>You get the <strong>starter kit</strong> on first join. Lost it? Use <button class="cmd" type="button" data-copy="/starterkit" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/starterkit</button> or the chest at spawn, every <strong>10 minutes</strong>.</li>
-        <li>Link your Discord to claim the <strong>Discord Kit</strong>, once: diamond gear, keys and 5,000 coins.</li>
-        <li><strong>Knight, Warrior and Crusader</strong> are sold at store.crabsmp.net. Prices are on the store.</li>
-        <li>There are no rank kits and no kit command.</li>
-      </ul>
-    </aside>
-
-    <section class="guide-sec" id="overview" aria-labelledby="overview-title">
-      <h2 id="overview-title">All the kits</h2>
-      <p>There are five kits. Two are free and three are sold in the store. Ranks do not come with a kit you can claim again and again, and there is no kit command.</p>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Kit</th><th scope="col">Who can use it</th><th scope="col">Cooldown</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Starter kit</th><td>Every player, on first join</td><td>Reclaim every 10 minutes</td></tr>
-          <tr><th scope="row">Discord Kit</th><td>Anyone who links their Discord account</td><td>Once per player</td></tr>
-          <tr><th scope="row">Knight</th><td>Anyone who buys it in the store</td><td>One delivery per purchase</td></tr>
-          <tr><th scope="row">Warrior</th><td>Anyone who buys it in the store</td><td>One delivery per purchase</td></tr>
-          <tr><th scope="row">Crusader</th><td>Anyone who buys it in the store</td><td>One delivery per purchase</td></tr>
-        </tbody>
-      </table></div>
-    </section>
-
-    <section class="guide-sec" id="starter" aria-labelledby="starter-title">
-      <h2 id="starter-title">Starter kit</h2>
-      <p>You get this when you first join. If you lose your gear, you can get the items again from the starter chest at spawn or with <button class="cmd" type="button" data-copy="/starterkit" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/starterkit</button>, once every <strong>10 minutes</strong>. The 3 Common keys you got on your first join are not given again.</p>
-      <div class="split">
-        <div>
-      <ul class="bullets">
-        <li>Chainmail armour with Protection I and Unbreaking II</li>
-        <li>Iron sword with Sharpness I and Unbreaking II</li>
-        <li>Iron pickaxe, axe and shovel with Efficiency II and Unbreaking II</li>
-        <li>16 bread</li>
-      </ul>
+        <p class="lead">What each kit holds, who can use it and how often.</p>
+      </header>
+      <nav class="subnav" aria-label="On this page" data-toc data-subnav>
+        <p class="subnav__title" aria-hidden="true">On this page</p>
+        <div class="subnav__track">
+          <a href="#overview">Overview</a>
+          <a href="#starter">Starter kit</a>
+          <a href="#discord">Discord Kit</a>
+          <a href="#store">Store kits</a>
         </div>
-        <dl class="facts">
-          <dt>Reclaim</dt><dd><button class="cmd" type="button" data-copy="/starterkit" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/starterkit</button> or the starter chest at spawn</dd>
-          <dt>Cooldown</dt><dd><b>10</b> minutes</dd>
-          <dt>First join only</dt><dd>3 Common keys</dd>
-        </dl>
+      </nav>
+      <div class="guide">
+
+        <aside class="tldr" data-pop aria-labelledby="tldr-title">
+          <h2 id="tldr-title">In short</h2>
+          <ul>
+            <li>You get the <strong>starter kit</strong> on first join. Lost it? Use <button class="cmd" type="button" data-copy="/starterkit" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/starterkit</button> or the chest at spawn, every <strong>10 minutes</strong>.</li>
+            <li>Link your Discord to claim the <strong>Discord Kit</strong>, once: diamond gear, keys and 5,000 coins.</li>
+            <li><strong>Knight, Warrior and Crusader</strong> are sold at store.crabsmp.net. Prices are on the store.</li>
+            <li>There are no rank kits and no kit command.</li>
+          </ul>
+        </aside>
+
+        <section class="guide-sec" id="overview" aria-labelledby="overview-title">
+          <h2 id="overview-title">All the kits</h2>
+          <p>There are five kits. Two are free and three are sold in the store. Ranks do not come with a kit you can claim again and again, and there is no kit command.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Kit</th><th scope="col">Who can use it</th><th scope="col">Cooldown</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Starter kit</th><td>Every player, on first join</td><td>Reclaim every 10 minutes</td></tr>
+              <tr><th scope="row">Discord Kit</th><td>Anyone who links their Discord account</td><td>Once per player</td></tr>
+              <tr><th scope="row">Knight</th><td>Anyone who buys it in the store</td><td>One delivery per purchase</td></tr>
+              <tr><th scope="row">Warrior</th><td>Anyone who buys it in the store</td><td>One delivery per purchase</td></tr>
+              <tr><th scope="row">Crusader</th><td>Anyone who buys it in the store</td><td>One delivery per purchase</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+
+        <section class="guide-sec" id="starter" aria-labelledby="starter-title">
+          <h2 id="starter-title">Starter kit</h2>
+          <p>You get this when you first join. If you lose your gear, you can get the items again from the starter chest at spawn or with <button class="cmd" type="button" data-copy="/starterkit" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/starterkit</button>, once every <strong>10 minutes</strong>. The 3 Common keys you got on your first join are not given again.</p>
+          <div class="split">
+            <div>
+          <ul class="bullets">
+            <li>Chainmail armour with Protection I and Unbreaking II</li>
+            <li>Iron sword with Sharpness I and Unbreaking II</li>
+            <li>Iron pickaxe, axe and shovel with Efficiency II and Unbreaking II</li>
+            <li>16 bread</li>
+          </ul>
+            </div>
+            <dl class="facts">
+              <dt>Reclaim</dt><dd><button class="cmd" type="button" data-copy="/starterkit" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/starterkit</button> or the starter chest at spawn</dd>
+              <dt>Cooldown</dt><dd><b>10</b> minutes</dd>
+              <dt>First join only</dt><dd>3 Common keys</dd>
+            </dl>
+          </div>
+        </section>
+
+        <section class="guide-sec" id="discord" aria-labelledby="discord-title">
+          <h2 id="discord-title">Discord Kit</h2>
+          <p>Link your Discord account to your Minecraft account to unlock this kit. Open your menu item and pick <span class="mc">Discord Kit</span>. You can claim it once per player. Linking is explained in <a href="discord.html">Discord</a>.</p>
+          <ul class="bullets">
+            <li>Full diamond armour with Protection II and Unbreaking III</li>
+            <li>Diamond sword with Sharpness II and Unbreaking III</li>
+            <li>Diamond pickaxe with Efficiency III, Fortune I and Unbreaking III</li>
+            <li>Diamond axe and shovel with Efficiency III and Unbreaking III</li>
+            <li>16 bread, 2 golden apples and an ender chest</li>
+            <li>2 Epic keys and 1 Mythic key</li>
+            <li><span class="money">5,000 coins</span></li>
+          </ul>
+        </section>
+
+        <section class="guide-sec" id="store" aria-labelledby="store-title">
+          <h2 id="store-title">Store kits</h2>
+          <p>Knight, Warrior and Crusader are sold at <a href="https://store.crabsmp.net" target="_blank" rel="noopener">store.crabsmp.net<span class="visually-hidden"> (opens in a new tab)</span></a>. Prices are on the store. After you buy one, it is delivered by the game.</p>
+          <ul class="bullets">
+            <li>If you are offline, or in a duel, the kit waits and arrives about 3 seconds after you next spawn.</li>
+            <li>Items that do not fit in your inventory go to your <a href="trading.html#mailbox">mailbox</a>. A few, such as the shield, cannot be mailed and drop at your feet, so make room first.</li>
+            <li>A purchase is announced in chat, keys arrive as digital keys, and a mail from Store lists what was delivered.</li>
+          </ul>
+          <h3>Knight</h3>
+          <ul class="bullets">
+            <li>Iron armour with Protection II</li>
+            <li>Diamond sword with Sharpness II</li>
+            <li>Iron pickaxe with Efficiency III</li>
+            <li>16 cooked beef and 3 golden apples</li>
+            <li>3 Common keys</li>
+            <li><span class="money">15,000 coins</span></li>
+          </ul>
+          <h3>Warrior</h3>
+          <ul class="bullets">
+            <li>Diamond armour with Protection III and Unbreaking III</li>
+            <li>Diamond sword with Sharpness III, Fire Aspect I, Looting II and Unbreaking III</li>
+            <li>Mace with Density III, and a trident with Impaling III and Loyalty III</li>
+            <li>Diamond axe and pickaxe with Fortune II</li>
+            <li>Shield, a bow with Power IV and 64 arrows</li>
+            <li>8 ender pearls, 32 cooked beef, 16 golden carrots and 8 golden apples</li>
+            <li>20 hearts</li>
+            <li>5 Common keys and 2 Epic keys</li>
+            <li><span class="money">50,000 coins</span></li>
+          </ul>
+          <h3>Crusader</h3>
+          <ul class="bullets">
+            <li>Netherite armour with Protection IV, Unbreaking III and Mending</li>
+            <li>Netherite sword with Sharpness V, Fire Aspect II, Looting III, Knockback II and Mending</li>
+            <li>Mace with Density V and Wind Burst III, and a trident with Impaling V, Loyalty III and Channeling</li>
+            <li>Netherite axe and pickaxe with Fortune III</li>
+            <li>Shield, a crossbow with Quick Charge III and Piercing IV, and 64 arrows</li>
+            <li>16 ender pearls, 64 cooked beef, 32 golden carrots and 16 enchanted golden apples</li>
+            <li>4 totems and 30 hearts</li>
+            <li>8 Common keys, 4 Epic keys and 2 Mythic keys</li>
+            <li><span class="money">150,000 coins</span></li>
+          </ul>
+        </section>
+
+        <aside class="help-box" aria-labelledby="help-title">
+          <div>
+            <h2 id="help-title">Still stuck?</h2>
+            <p>If a kit did not arrive, tell staff in the Discord and say which one you bought.</p>
+          </div>
+          <div class="help-box__actions">
+            <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+        </aside>
+
+        <nav class="pager" aria-label="More guides" data-pager></nav>
+
       </div>
-    </section>
-
-    <section class="guide-sec" id="discord" aria-labelledby="discord-title">
-      <h2 id="discord-title">Discord Kit</h2>
-      <p>Link your Discord account to your Minecraft account to unlock this kit. Open your menu item and pick <span class="mc">Discord Kit</span>. You can claim it once per player. Linking is explained in <a href="discord.html">Discord</a>.</p>
-      <ul class="bullets">
-        <li>Full diamond armour with Protection II and Unbreaking III</li>
-        <li>Diamond sword with Sharpness II and Unbreaking III</li>
-        <li>Diamond pickaxe with Efficiency III, Fortune I and Unbreaking III</li>
-        <li>Diamond axe and shovel with Efficiency III and Unbreaking III</li>
-        <li>16 bread, 2 golden apples and an ender chest</li>
-        <li>2 Epic keys and 1 Mythic key</li>
-        <li><span class="money">5,000 coins</span></li>
-      </ul>
-    </section>
-
-    <section class="guide-sec" id="store" aria-labelledby="store-title">
-      <h2 id="store-title">Store kits</h2>
-      <p>Knight, Warrior and Crusader are sold at <a href="https://store.crabsmp.net" target="_blank" rel="noopener">store.crabsmp.net<span class="visually-hidden"> (opens in a new tab)</span></a>. Prices are on the store. After you buy one, it is delivered by the game.</p>
-      <ul class="bullets">
-        <li>If you are offline, or in a duel, the kit waits and arrives about 3 seconds after you next spawn.</li>
-        <li>Items that do not fit in your inventory drop at your feet, so make room first.</li>
-        <li>A purchase is announced in chat, and keys arrive as digital keys.</li>
-      </ul>
-      <h3>Knight</h3>
-      <ul class="bullets">
-        <li>Iron armour with Protection II</li>
-        <li>Diamond sword with Sharpness II</li>
-        <li>Iron pickaxe with Efficiency III</li>
-        <li>16 cooked beef and 3 golden apples</li>
-        <li>3 Common keys</li>
-        <li><span class="money">15,000 coins</span></li>
-      </ul>
-      <h3>Warrior</h3>
-      <ul class="bullets">
-        <li>Diamond armour with Protection III and Unbreaking III</li>
-        <li>Diamond sword with Sharpness III, Fire Aspect I, Looting II and Unbreaking III</li>
-        <li>Mace with Density III, and a trident with Impaling III and Loyalty III</li>
-        <li>Diamond axe and pickaxe with Fortune II</li>
-        <li>Shield, a bow with Power IV and 64 arrows</li>
-        <li>8 ender pearls, 32 cooked beef, 16 golden carrots and 8 golden apples</li>
-        <li>20 hearts</li>
-        <li>5 Common keys and 2 Epic keys</li>
-        <li><span class="money">50,000 coins</span></li>
-      </ul>
-      <h3>Crusader</h3>
-      <ul class="bullets">
-        <li>Netherite armour with Protection IV, Unbreaking III and Mending</li>
-        <li>Netherite sword with Sharpness V, Fire Aspect II, Looting III, Knockback II and Mending</li>
-        <li>Mace with Density V and Wind Burst III, and a trident with Impaling V, Loyalty III and Channeling</li>
-        <li>Netherite axe and pickaxe with Fortune III</li>
-        <li>Shield, a crossbow with Quick Charge III and Piercing IV, and 64 arrows</li>
-        <li>16 ender pearls, 64 cooked beef, 32 golden carrots and 16 enchanted golden apples</li>
-        <li>4 totems and 30 hearts</li>
-        <li>8 Common keys, 4 Epic keys and 2 Mythic keys</li>
-        <li><span class="money">150,000 coins</span></li>
-      </ul>
-    </section>
-
-    <aside class="help-box" aria-labelledby="help-title">
-      <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/discord.png" alt="" /></span>
-      <div>
-        <h2 id="help-title">Still stuck?</h2>
-        <p>If a kit did not arrive, tell staff in the Discord and say which one you bought.</p>
-      </div>
-      <div class="help-box__actions">
-        <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </div>
-    </aside>
-
-    <nav class="pager" aria-label="More guides" data-pager></nav>
-
+    </article>
   </div>
 </main>
 

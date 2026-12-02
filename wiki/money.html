@@ -81,207 +81,213 @@
 
 <main id="main">
 
-  <header class="guide-hero">
-    <div class="guide-hero__bg" aria-hidden="true"></div>
-    <div class="shell shell--guide">
-      <nav class="crumbs" aria-label="Breadcrumb" data-enter>
-        <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Money</span>
-      </nav>
-      <div class="guide-hero__head" data-enter>
-        <span class="icon-slot icon-slot--lg"><img class="glyph glyph--3" src="../media/icons/glyph/money.png" alt="" /></span>
-        <div>
+  <div class="shell shell--wide docs">
+    <aside class="docs__side">
+      <nav class="wiki-nav" aria-label="All guides" data-wiki-nav></nav>
+    </aside>
+    <article class="docs__main">
+      <header class="guide-head" data-enter>
+        <div class="guide-head__bar">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Money</span>
+          </nav>
+          <button class="search-key" type="button" data-search><i class="i i-search" aria-hidden="true"></i><span>Search</span><kbd class="kbd">/</kbd></button>
+        </div>
+        <div class="guide-head__title">
+          <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/money.png" alt="" /></span>
           <h1>Coins and earning</h1>
-          <p class="lead">Where coins come from, easiest first, and how to keep track of them.</p>
         </div>
-      </div>
-    </div>
-  </header>
-
-  <nav class="subnav" aria-label="On this page" data-toc data-subnav>
-    <div class="shell shell--guide subnav__track">
-      <a href="#currencies">Coins and XP levels</a>
-      <a href="#earn">Ways to earn coins</a>
-      <a href="#afk">The AFK zone</a>
-      <a href="#daily">Daily rewards and streaks</a>
-      <a href="#playtime">Playtime rewards</a>
-      <a href="#cashout">Cashout</a>
-      <a href="#voting">Voting</a>
-      <a href="#balance">Balance and the richest players</a>
-      <a href="#sending">Sending coins</a>
-      <a href="#debt">Debt</a>
-      <a href="#frozen">Frozen balance</a>
-    </div>
-  </nav>
-
-  <div class="shell shell--guide guide">
-
-    <aside class="tldr" data-pop aria-labelledby="tldr-title">
-      <h2 id="tldr-title">In short</h2>
-      <ul>
-        <li>You start with <strong>500 coins</strong>. Check your balance with <button class="cmd" type="button" data-copy="/bal" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/bal</button> and the richest players with <button class="cmd" type="button" data-copy="/baltop" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/baltop</button>.</li>
-        <li>Stand in the <strong>AFK zone</strong> at spawn for steady coins, and <strong>vote</strong> on all 3 sites every day.</li>
-        <li>Claim <button class="cmd" type="button" data-copy="/daily" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/daily</button> every day and run <button class="cmd" type="button" data-copy="/cashout" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/cashout</button> at least every 2 hours.</li>
-        <li>There is no pay command. Send coins from the menu: <span class="mc">Economy</span>, <span class="mc">Transfer Money</span>.</li>
-        <li>Swearing costs coins and can put you in debt; <strong>25%</strong> of what you earn then goes to paying it off.</li>
-      </ul>
-    </aside>
-
-    <section class="guide-sec" id="currencies" aria-labelledby="currencies-title">
-      <h2 id="currencies-title">Coins and XP levels</h2>
-      <p>Coins are the server's money. You earn them, spend them in the shop and send them to other players. Your balance is on the sidebar, and every amount is a whole number of coins.</p>
-      <p>XP levels are a second price. The enchantments shop and the two dealers charge levels instead of coins for some things, so keep some of your levels for them. There is no exchange between levels and coins.</p>
-      <div class="split">
-        <div>
-          <p>You start with <strong>500 coins</strong> the first time you join. Crate keys are a third kind of currency, covered in <a href="crates.html">Crates and keys</a>.</p>
+        <p class="lead">Where coins come from, easiest first, and how to keep track of them.</p>
+      </header>
+      <nav class="subnav" aria-label="On this page" data-toc data-subnav>
+        <p class="subnav__title" aria-hidden="true">On this page</p>
+        <div class="subnav__track">
+          <a href="#currencies">Coins and XP levels</a>
+          <a href="#earn">Ways to earn coins</a>
+          <a href="#afk">The AFK zone</a>
+          <a href="#daily">Daily rewards and streaks</a>
+          <a href="#playtime">Playtime rewards</a>
+          <a href="#cashout">Cashout</a>
+          <a href="#voting">Voting</a>
+          <a href="#balance">Balance and the richest players</a>
+          <a href="#sending">Sending coins</a>
+          <a href="#debt">Debt</a>
+          <a href="#frozen">Frozen balance</a>
         </div>
-        <dl class="facts">
-          <dt>Starting balance</dt><dd><b>500</b> coins</dd>
-          <dt>Check your balance</dt><dd><button class="cmd" type="button" data-copy="/bal" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/bal</button></dd>
-          <dt>Richest players</dt><dd><button class="cmd" type="button" data-copy="/baltop" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/baltop</button></dd>
-        </dl>
-      </div>
-    </section>
+      </nav>
+      <div class="guide">
 
-    <section class="guide-sec" id="earn" aria-labelledby="earn-title">
-      <h2 id="earn-title">Ways to earn coins</h2>
-      <p>This is the order most new players should try them in, easiest first.</p>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Method</th><th scope="col">What you get</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Starter money</th><td><span class="money">500 coins</span> on your first join.</td></tr>
-          <tr><th scope="row">AFK zone</th><td>Stand in the zone at spawn and coins arrive on their own. <a href="#afk">Details below.</a></td></tr>
-          <tr><th scope="row">Voting</th><td><span class="money">1,000,000 coins</span> plus 3% of your balance and 2 Common keys for each of 3 sites, every day. <a href="#voting">Voting</a>.</td></tr>
-          <tr><th scope="row">Discord Kit</th><td><span class="money">5,000 coins</span>, a diamond kit and keys, once. <a href="kits.html#discord">Kits</a>.</td></tr>
-          <tr><th scope="row">Daily reward</th><td>One prize every 24 hours, with streak bonuses. <a href="#daily">Daily rewards</a>.</td></tr>
-          <tr><th scope="row">Selling</th><td>Sell what you farm and mine for 75% of the listed price, with extra for enchantments. <a href="shop.html#selling">Selling</a>.</td></tr>
-          <tr><th scope="row">Cashout</th><td>Turns your playtime into up to 7% of your balance. <a href="#cashout">Cashout</a>.</td></tr>
-          <tr><th scope="row">Crates</th><td>Coin prizes from 90 to 12,000, plus items. <a href="crates.html">Crates and keys</a>.</td></tr>
-          <tr><th scope="row">Auctions and buy orders</th><td>Whatever other players pay you, less a 5% fee. <a href="trading.html">Trading and bounties</a>.</td></tr>
-          <tr><th scope="row">Spawners</th><td>Mob drops that you sell. <a href="spawners.html">Spawners</a>.</td></tr>
-          <tr><th scope="row">Killing players</th><td>2% of their balance, up to 2,500 coins, plus any bounty on them. <a href="trading.html#bounties">Bounties</a>.</td></tr>
-          <tr><th scope="row">Discord bumps</th><td><span class="money">500,000 coins</span> for each server bump in Discord, <span class="money">125,000 coins</span> for a Sentry bump. Link your Discord account within 10 minutes to still get it.</td></tr>
-          <tr><th scope="row">Chat games</th><td>Be the first to type the answer to a chat game for 150 to 400 coins. A new one starts about every 10 minutes while at least 2 players are online.</td></tr>
-          <tr><th scope="row">Discord invites</th><td><span class="money">5,000,000 coins</span> at 3 invites, <span class="money">25,000,000 coins</span> at 10 and <span class="money">100,000,000 coins</span> at 15. Each tier pays once, and invited accounts must be at least 7 days old and still in the server.</td></tr>
-        </tbody>
-      </table></div>
-      <p>Fishing, the skills, King of the Hill and the boss event also pay coins; their guides have the numbers. <a href="fishing.html">Fishing</a> and <a href="skills.html">Skills</a> are good places to start.</p>
-    </section>
-
-    <section class="guide-sec" id="afk" aria-labelledby="afk-title">
-      <h2 id="afk-title">The AFK zone</h2>
-      <p>The AFK zone is a round area at spawn. Stand inside it and you are paid every 10 seconds, with no input needed. A message in chat tells you your rate, what the next 30 minutes will pay and how much of your daily cap is left.</p>
-      <div class="split">
-        <div>
-          <ul class="bullets">
-            <li>A new player earns <strong>30 coins</strong> every 10 seconds. The rate rises with your total playtime and reaches <strong>100 coins</strong> every 10 seconds at 4 hours.</li>
-            <li>Every time you walk in, a bonus of <strong>12% of your balance</strong> (up to 500,000) is paid out over the next 30 minutes, on top of the base pay.</li>
-            <li>The longer you stay in one visit, the less it pays: 70% after 75 minutes and 40% after 150 minutes. Step out and back in to start again.</li>
+        <aside class="tldr" data-pop aria-labelledby="tldr-title">
+          <h2 id="tldr-title">In short</h2>
+          <ul>
+            <li>You start with <strong>500 coins</strong>. Check your balance with <button class="cmd" type="button" data-copy="/bal" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/bal</button> and the richest players with <button class="cmd" type="button" data-copy="/baltop" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/baltop</button>.</li>
+            <li>Stand in the <strong>AFK zone</strong> at spawn for steady coins, and <strong>vote</strong> on all 3 sites every day.</li>
+            <li>Claim <button class="cmd" type="button" data-copy="/daily" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/daily</button> every day and run <button class="cmd" type="button" data-copy="/cashout" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/cashout</button> at least every 2 hours.</li>
+            <li>Send coins with <button class="cmd" type="button" data-copy="/pay" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/pay</button>, even to offline players; they arrive in the <a href="trading.html#mailbox">mailbox</a>.</li>
+            <li>Swearing costs coins and can put you in debt; <strong>25%</strong> of what you earn then goes to paying it off.</li>
           </ul>
-        </div>
-        <dl class="facts">
-          <dt>Pays every</dt><dd><b>10</b> seconds</dd>
-          <dt>Daily cap</dt><dd><b>10,000,000</b> coins</dd>
-          <dt>Cap resets</dt><dd>Midnight, UTC+1</dd>
-          <dt>Where</dt><dd>At spawn</dd>
-        </dl>
+        </aside>
+
+        <section class="guide-sec" id="currencies" aria-labelledby="currencies-title">
+          <h2 id="currencies-title">Coins and XP levels</h2>
+          <p>Coins are the server's money. You earn them, spend them in the shop and send them to other players. Your balance is on the sidebar, and every amount is a whole number of coins.</p>
+          <p>XP levels are a second price. The enchantments shop and the two dealers charge levels instead of coins for some things, so keep some of your levels for them. There is no exchange between levels and coins.</p>
+          <div class="split">
+            <div>
+              <p>You start with <strong>500 coins</strong> the first time you join. Crate keys are a third kind of currency, covered in <a href="crates.html">Crates and keys</a>.</p>
+            </div>
+            <dl class="facts">
+              <dt>Starting balance</dt><dd><b>500</b> coins</dd>
+              <dt>Check your balance</dt><dd><button class="cmd" type="button" data-copy="/bal" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/bal</button></dd>
+              <dt>Richest players</dt><dd><button class="cmd" type="button" data-copy="/baltop" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/baltop</button></dd>
+            </dl>
+          </div>
+        </section>
+
+        <section class="guide-sec" id="earn" aria-labelledby="earn-title">
+          <h2 id="earn-title">Ways to earn coins</h2>
+          <p>This is the order most new players should try them in, easiest first.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Method</th><th scope="col">What you get</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Starter money</th><td><span class="money">500 coins</span> on your first join.</td></tr>
+              <tr><th scope="row">AFK zone</th><td>Stand in the zone at spawn and coins arrive on their own. <a href="#afk">Details below.</a></td></tr>
+              <tr><th scope="row">Voting</th><td><span class="money">3,000,000 coins</span> plus 3% of your balance and 2 Common keys for each of 3 sites, every day. <a href="#voting">Voting</a>.</td></tr>
+              <tr><th scope="row">Discord Kit</th><td><span class="money">5,000 coins</span>, a diamond kit and keys, once. <a href="kits.html#discord">Kits</a>.</td></tr>
+              <tr><th scope="row">Daily reward</th><td>One prize every 24 hours, with streak bonuses. <a href="#daily">Daily rewards</a>.</td></tr>
+              <tr><th scope="row">Selling</th><td>Sell what you farm and mine for 75% of the listed price, with extra for enchantments. <a href="shop.html#selling">Selling</a>.</td></tr>
+              <tr><th scope="row">Cashout</th><td>Turns your playtime into up to 7% of your balance, at most 5,000,000 coins. <a href="#cashout">Cashout</a>.</td></tr>
+              <tr><th scope="row">Crates</th><td>Coin prizes from 90 to 12,000, plus items. <a href="crates.html">Crates and keys</a>.</td></tr>
+              <tr><th scope="row">Auctions and buy orders</th><td>Whatever other players pay you, less a 5% fee. <a href="trading.html">Trading and bounties</a>.</td></tr>
+              <tr><th scope="row">Spawners</th><td>Mob drops that you sell. <a href="spawners.html">Spawners</a>.</td></tr>
+              <tr><th scope="row">Killing players</th><td>2% of their balance, up to 2,500 coins, plus any bounty on them. <a href="trading.html#bounties">Bounties</a>.</td></tr>
+              <tr><th scope="row">Discord bumps</th><td><span class="money">1,500,000 coins</span> for each server bump in Discord, <span class="money">375,000 coins</span> for a Sentry bump. Link your Discord account within 10 minutes to still get it.</td></tr>
+              <tr><th scope="row">Chat games</th><td>Be the first to type the answer to a chat game for 150 to 400 coins. A new one starts about every 10 minutes while at least 2 players are online.</td></tr>
+              <tr><th scope="row">Discord invites</th><td><span class="money">5,000,000 coins</span> at 3 invites, <span class="money">25,000,000 coins</span> at 10 and <span class="money">100,000,000 coins</span> at 15. Each tier pays once, and invited accounts must be at least 7 days old and still in the server.</td></tr>
+            </tbody>
+          </table></div>
+          <p>Fishing, the skills, King of the Hill and the boss event also pay coins; their guides have the numbers. <a href="fishing.html">Fishing</a> and <a href="skills.html">Skills</a> are good places to start.</p>
+        </section>
+
+        <section class="guide-sec" id="afk" aria-labelledby="afk-title">
+          <h2 id="afk-title">The AFK zone</h2>
+          <p>The AFK zone is a round area at spawn. Stand inside it and you are paid every 10 seconds, with no input needed. A message in chat tells you your rate, what the next 30 minutes will pay and how much of your daily cap is left.</p>
+          <div class="split">
+            <div>
+              <ul class="bullets">
+                <li>A new player earns <strong>30 coins</strong> every 10 seconds. The rate rises with your total playtime and reaches <strong>100 coins</strong> every 10 seconds at 4 hours.</li>
+                <li>Every time you walk in, a bonus of <strong>12% of your balance</strong> (up to 500,000) is paid out over the next 30 minutes, on top of the base pay.</li>
+                <li>The longer you stay in one visit, the less it pays: 70% after 75 minutes and 40% after 150 minutes. Step out and back in to start again.</li>
+                <li>If you stand idle for 10 minutes away from spawn, you get a 60 second warning and are then moved to the AFK zone. Use <button class="cmd" type="button" data-copy="/back" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/back</button> to return. This never happens in combat or a duel.</li>
+              </ul>
+            </div>
+            <dl class="facts">
+              <dt>Pays every</dt><dd><b>10</b> seconds</dd>
+              <dt>Daily cap</dt><dd><b>10,000,000</b> coins</dd>
+              <dt>Cap resets</dt><dd>Midnight, UTC+1</dd>
+              <dt>Where</dt><dd>At spawn, or <button class="cmd" type="button" data-copy="/afk" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/afk</button></dd>
+            </dl>
+          </div>
+        </section>
+
+        <section class="guide-sec" id="daily" aria-labelledby="daily-title">
+          <h2 id="daily-title">Daily rewards and streaks</h2>
+          <p>Use <button class="cmd" type="button" data-copy="/daily" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/daily</button> or talk to the Daily Rewards NPC to claim one random prize every 24 hours. The timer runs from your last claim, so it is not tied to the calendar day. <button class="cmd" type="button" data-copy="/streak" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/streak</button> shows your streak.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Prize</th><th scope="col" class="num">Chance</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1,500 to 3,500 coins</th><td class="num">30%</td></tr>
+              <tr><th scope="row">1 Common key</th><td class="num">20%</td></tr>
+              <tr><th scope="row">4,000 to 7,500 coins</th><td class="num">10%</td></tr>
+              <tr><th scope="row">64 XP bottles</th><td class="num">10%</td></tr>
+              <tr><th scope="row">1 Epic key</th><td class="num">8%</td></tr>
+              <tr><th scope="row">24 emeralds</th><td class="num">8%</td></tr>
+              <tr><th scope="row">32 gold ingots</th><td class="num">7%</td></tr>
+              <tr><th scope="row">6 diamonds</th><td class="num">4%</td></tr>
+              <tr><th scope="row">1 Mythic key</th><td class="num">2%</td></tr>
+              <tr><th scope="row">2 netherite scrap</th><td class="num">1%</td></tr>
+            </tbody>
+          </table></div>
+          <p>Your streak goes up by one for each claim and resets if you go 48 hours without claiming. Milestones pay a bonus on top of the daily prize:</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Streak</th><th scope="col">Bonus</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">3 days</th><td><span class="money">5,000 coins</span> and 1 Common key</td></tr>
+              <tr><th scope="row">7 days</th><td><span class="money">15,000 coins</span> and 1 Epic key</td></tr>
+              <tr><th scope="row">14 days</th><td><span class="money">35,000 coins</span> and 1 Epic key</td></tr>
+              <tr><th scope="row">30 days, then every 30 days</th><td><span class="money">100,000 coins</span> and 1 Mythic key</td></tr>
+            </tbody>
+          </table></div>
+          <div class="note note--tip"><img class="glyph glyph--1" src="../media/icons/glyph/help.png" alt="" /><p class="note__label">Keys can miss</p><p>Earned keys only arrive 75% of the time. If a daily key misses, you get 500 coins instead.</p></div>
+        </section>
+
+        <section class="guide-sec" id="playtime" aria-labelledby="playtime-title">
+          <h2 id="playtime-title">Playtime rewards</h2>
+          <p>Just by playing you earn keys automatically: a Common key every 60 minutes, an Epic key every 150 minutes and a Mythic key every 480 minutes. Each one has a 75% chance to arrive, and chat says "KEYALL" when it does.</p>
+          <p>When you reach 3 days of total playtime, the Premium Battlepass unlocks for free. See <a href="battlepass.html">Battlepass</a>.</p>
+        </section>
+
+        <section class="guide-sec" id="cashout" aria-labelledby="cashout-title">
+          <h2 id="cashout-title">Cashout</h2>
+          <p>Use <button class="cmd" type="button" data-copy="/cashout" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/cashout</button> to turn your playtime into coins. The game banks the time you have played since your last cashout, up to 120 minutes, and pays <strong>7% of your balance</strong> for a full bank, up to 5,000,000 coins. A half full bank pays 3.5%.</p>
+          <ul class="bullets">
+            <li>You need at least 10 minutes banked.</li>
+            <li>Cashing out empties the bank.</li>
+            <li>Time past 120 minutes is lost, so cash out at least every 2 hours.</li>
+            <li>From 30 minutes banked, a mail from Cashout waits in your <a href="trading.html#mailbox">mailbox</a>, and opening it is another way to cash out. Chat tells you once when it arrives.</li>
+            <li><button class="cmd" type="button" data-copy="/playtime" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/playtime</button> shows your total playtime and how much is banked.</li>
+          </ul>
+          <div class="note note--tip"><img class="glyph glyph--1" src="../media/icons/glyph/help.png" alt="" /><p class="note__label">Crab ranks cash out by themselves</p><p>With any Crab rank, the game cashes out for you shortly after your bank reaches 120 minutes, so you do not lose time past the limit. It does not while your balance is frozen.</p></div>
+        </section>
+
+        <section class="guide-sec" id="voting" aria-labelledby="voting-title">
+          <h2 id="voting-title">Voting</h2>
+          <p>Voting is one of the best earners in the game. Each vote on one of the three sites pays <strong>3,000,000 coins</strong>, <strong>3% of your balance</strong> (up to 500,000 coins), 2 Common keys and some Battlepass points, and you can vote on every site once a day. Votes made while you are offline are paid when you next join. The streak bonuses and the links are on the <a href="voting.html">voting guide</a>.</p>
+        </section>
+
+        <section class="guide-sec" id="balance" aria-labelledby="balance-title">
+          <h2 id="balance-title">Balance and the richest players</h2>
+          <p><button class="cmd" type="button" data-copy="/bal" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/bal</button> shows your balance, where you rank among all players and your share of all the coins on the server. <button class="cmd" type="button" data-copy="/bal" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/bal</button> followed by a player's name shows theirs, even when they are offline.</p>
+          <p><button class="cmd" type="button" data-copy="/baltop" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/baltop</button> shows how many coins are in circulation, the top 10 players and your own position. The top three are also shown on the podium at spawn.</p>
+        </section>
+
+        <section class="guide-sec" id="sending" aria-labelledby="sending-title">
+          <h2 id="sending-title">Sending coins</h2>
+          <p>Type <button class="cmd" type="button" data-copy="/pay" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/pay</button> followed by a player's name and an amount, or use your menu item, then <span class="mc">Economy</span>, then <span class="mc">Transfer Money</span>. You can send up to 50,000 coins at a time, and the receiver gets 95% of it. A player who is offline gets the coins as a mail in their <a href="trading.html#mailbox">mailbox</a>. The limit, the fee and the other ways to move coins are in <a href="trading.html">Trading and bounties</a>.</p>
+        </section>
+
+        <section class="guide-sec" id="debt" aria-labelledby="debt-title">
+          <h2 id="debt-title">Debt</h2>
+          <p>The only way into debt is the chat filter. Swearing or using a severe word costs <strong>2% of your balance</strong> (at least 1 coin) on top of the usual warning. If you have no coins, the bank lends you 10 coins, which becomes debt.</p>
+          <ul class="bullets">
+            <li>Debt grows by <strong>5% a day</strong>, even while you are offline, and stops growing at 10,000 coins.</li>
+            <li>Until it is cleared, <strong>25% of every coin you earn</strong> goes to the debt automatically.</li>
+            <li>You are told about your debt when you join.</li>
+          </ul>
+          <p>To pay it off sooner, use <button class="cmd" type="button" data-copy="/debt" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/debt</button>: pay everything you can, or choose an amount. If you think the filter fined you by mistake, ask staff in the Discord.</p>
+        </section>
+
+        <section class="guide-sec" id="frozen" aria-labelledby="frozen-title">
+          <h2 id="frozen-title">Frozen balance</h2>
+          <p>Staff can freeze a balance while they review it. Nothing is taken from you and you can keep playing, but no coins can move in or out. You see "Your balance has been frozen for review" with a case number, and the shop, selling, transfers, coinflip, the auction house, buy orders, AFK pay and auto sell all stop working until the case is closed.</p>
+          <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Do not sell while frozen</p><p><button class="cmd" type="button" data-copy="/sellall" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/sellall</button> and <button class="cmd" type="button" data-copy="/sell" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/sell</button> take your items, but a frozen balance cannot be paid, so you get nothing for them. Wait for the review to finish before you sell anything.</p></div>
+          <p>Staff lift the freeze themselves, so there is nothing for you to do except wait. If you want to know how long it will take, ask in the Discord and quote your case number.</p>
+        </section>
+
+        <aside class="help-box" aria-labelledby="help-title">
+          <div>
+            <h2 id="help-title">Next: spending it</h2>
+            <p>Spend coins in the shop, and sell what you gather.</p>
+          </div>
+          <div class="help-box__actions">
+            <a class="mc-btn mc-btn--sm" href="shop.html">Shop and selling</a>
+          </div>
+        </aside>
+
+        <nav class="pager" aria-label="More guides" data-pager></nav>
+
       </div>
-    </section>
-
-    <section class="guide-sec" id="daily" aria-labelledby="daily-title">
-      <h2 id="daily-title">Daily rewards and streaks</h2>
-      <p>Use <button class="cmd" type="button" data-copy="/daily" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/daily</button> or talk to the Daily Rewards NPC to claim one random prize every 24 hours. The timer runs from your last claim, so it is not tied to the calendar day. <button class="cmd" type="button" data-copy="/streak" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/streak</button> shows your streak.</p>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Prize</th><th scope="col" class="num">Chance</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">1,500 to 3,500 coins</th><td class="num">30%</td></tr>
-          <tr><th scope="row">1 Common key</th><td class="num">20%</td></tr>
-          <tr><th scope="row">4,000 to 7,500 coins</th><td class="num">10%</td></tr>
-          <tr><th scope="row">64 XP bottles</th><td class="num">10%</td></tr>
-          <tr><th scope="row">1 Epic key</th><td class="num">8%</td></tr>
-          <tr><th scope="row">24 emeralds</th><td class="num">8%</td></tr>
-          <tr><th scope="row">32 gold ingots</th><td class="num">7%</td></tr>
-          <tr><th scope="row">6 diamonds</th><td class="num">4%</td></tr>
-          <tr><th scope="row">1 Mythic key</th><td class="num">2%</td></tr>
-          <tr><th scope="row">2 netherite scrap</th><td class="num">1%</td></tr>
-        </tbody>
-      </table></div>
-      <p>Your streak goes up by one for each claim and resets if you go 48 hours without claiming. Milestones pay a bonus on top of the daily prize:</p>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Streak</th><th scope="col">Bonus</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">3 days</th><td><span class="money">5,000 coins</span> and 1 Common key</td></tr>
-          <tr><th scope="row">7 days</th><td><span class="money">15,000 coins</span> and 1 Epic key</td></tr>
-          <tr><th scope="row">14 days</th><td><span class="money">35,000 coins</span> and 1 Epic key</td></tr>
-          <tr><th scope="row">30 days, then every 30 days</th><td><span class="money">100,000 coins</span> and 1 Mythic key</td></tr>
-        </tbody>
-      </table></div>
-      <div class="note note--tip"><img class="glyph glyph--1" src="../media/icons/glyph/help.png" alt="" /><p class="note__label">Keys can miss</p><p>Earned keys only arrive 75% of the time. If a daily key misses, you get 500 coins instead.</p></div>
-    </section>
-
-    <section class="guide-sec" id="playtime" aria-labelledby="playtime-title">
-      <h2 id="playtime-title">Playtime rewards</h2>
-      <p>Just by playing you earn keys automatically: a Common key every 60 minutes, an Epic key every 150 minutes and a Mythic key every 480 minutes. Each one has a 75% chance to arrive, and chat says "KEYALL" when it does.</p>
-      <p>When you reach 3 days of total playtime, the Premium Battlepass unlocks for free. See <a href="battlepass.html">Battlepass</a>.</p>
-    </section>
-
-    <section class="guide-sec" id="cashout" aria-labelledby="cashout-title">
-      <h2 id="cashout-title">Cashout</h2>
-      <p>Use <button class="cmd" type="button" data-copy="/cashout" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/cashout</button> to turn your playtime into coins. The game banks the time you have played since your last cashout, up to 120 minutes, and pays <strong>7% of your balance</strong> for a full bank, up to 500,000 coins. A half full bank pays 3.5%.</p>
-      <ul class="bullets">
-        <li>You need at least 10 minutes banked.</li>
-        <li>Cashing out empties the bank.</li>
-        <li>Time past 120 minutes is lost, so cash out at least every 2 hours.</li>
-        <li>From 30 minutes banked, chat reminds you now and then.</li>
-      </ul>
-    </section>
-
-    <section class="guide-sec" id="voting" aria-labelledby="voting-title">
-      <h2 id="voting-title">Voting</h2>
-      <p>Voting is one of the best earners in the game. Each vote on one of the three sites pays <strong>1,000,000 coins</strong>, <strong>3% of your balance</strong> (up to 500,000 coins), 2 Common keys and some Battlepass points, and you can vote on every site once a day. Votes made while you are offline are paid when you next join. The streak bonuses and the links are on the <a href="voting.html">voting guide</a>.</p>
-    </section>
-
-    <section class="guide-sec" id="balance" aria-labelledby="balance-title">
-      <h2 id="balance-title">Balance and the richest players</h2>
-      <p><button class="cmd" type="button" data-copy="/bal" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/bal</button> shows your balance, where you rank among all players and your share of all the coins on the server. <button class="cmd" type="button" data-copy="/bal" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/bal</button> followed by a player's name shows theirs, even when they are offline.</p>
-      <p><button class="cmd" type="button" data-copy="/baltop" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/baltop</button> shows how many coins are in circulation, the top 10 players and your own position. The top three are also shown on the podium at spawn.</p>
-    </section>
-
-    <section class="guide-sec" id="sending" aria-labelledby="sending-title">
-      <h2 id="sending-title">Sending coins</h2>
-      <p>There is no pay command. Open your menu item, then <span class="mc">Economy</span>, then <span class="mc">Transfer Money</span>, pick an online player and type an amount. You can send up to 50,000 coins at a time, and the receiver gets 95% of it. The limit, the fee and the other ways to move coins are in <a href="trading.html">Trading and bounties</a>.</p>
-    </section>
-
-    <section class="guide-sec" id="debt" aria-labelledby="debt-title">
-      <h2 id="debt-title">Debt</h2>
-      <p>The only way into debt is the chat filter. Swearing or using a severe word costs <strong>2% of your balance</strong> (at least 1 coin) on top of the usual warning. If you have no coins, the bank lends you 10 coins, which becomes debt.</p>
-      <ul class="bullets">
-        <li>Debt grows by <strong>5% a day</strong>, even while you are offline, and stops growing at 10,000 coins.</li>
-        <li>Until it is cleared, <strong>25% of every coin you earn</strong> goes to the debt automatically.</li>
-        <li>You are told about your debt when you join.</li>
-      </ul>
-      <p>To pay it off sooner, use <button class="cmd" type="button" data-copy="/debt" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/debt</button>: pay everything you can, or choose an amount. If you think the filter fined you by mistake, ask staff in the Discord.</p>
-    </section>
-
-    <section class="guide-sec" id="frozen" aria-labelledby="frozen-title">
-      <h2 id="frozen-title">Frozen balance</h2>
-      <p>Staff can freeze a balance while they review it. Nothing is taken from you and you can keep playing, but no coins can move in or out. You see "Your balance has been frozen for review" with a case number, and the shop, selling, transfers, coinflip, the auction house, buy orders, AFK pay and auto sell all stop working until the case is closed.</p>
-      <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Do not sell while frozen</p><p><button class="cmd" type="button" data-copy="/sellall" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/sellall</button> and <button class="cmd" type="button" data-copy="/sell" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/sell</button> take your items, but a frozen balance cannot be paid, so you get nothing for them. Wait for the review to finish before you sell anything.</p></div>
-      <p>Staff lift the freeze themselves, so there is nothing for you to do except wait. If you want to know how long it will take, ask in the Discord and quote your case number.</p>
-    </section>
-
-    <aside class="help-box" aria-labelledby="help-title">
-      <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/shop.png" alt="" /></span>
-      <div>
-        <h2 id="help-title">Next: spending it</h2>
-        <p>Spend coins in the shop, and sell what you gather.</p>
-      </div>
-      <div class="help-box__actions">
-        <a class="mc-btn mc-btn--sm" href="shop.html">Shop and selling</a>
-      </div>
-    </aside>
-
-    <nav class="pager" aria-label="More guides" data-pager></nav>
-
+    </article>
   </div>
 </main>
 

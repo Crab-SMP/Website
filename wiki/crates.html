@@ -81,284 +81,289 @@
 
 <main id="main">
 
-  <header class="guide-hero">
-    <div class="guide-hero__bg" aria-hidden="true"></div>
-    <div class="shell shell--guide">
-      <nav class="crumbs" aria-label="Breadcrumb" data-enter>
-        <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Money</span>
-      </nav>
-      <div class="guide-hero__head" data-enter>
-        <span class="icon-slot icon-slot--lg"><img class="glyph glyph--3" src="../media/icons/glyph/key_common.png" alt="" /></span>
-        <div>
-          <h1>Crates and keys</h1>
-          <p class="lead">The three crates, how to get keys, and what you can win.</p>
+  <div class="shell shell--wide docs">
+    <aside class="docs__side">
+      <nav class="wiki-nav" aria-label="All guides" data-wiki-nav></nav>
+    </aside>
+    <article class="docs__main">
+      <header class="guide-head" data-enter>
+        <div class="guide-head__bar">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Money</span>
+          </nav>
+          <button class="search-key" type="button" data-search><i class="i i-search" aria-hidden="true"></i><span>Search</span><kbd class="kbd">/</kbd></button>
         </div>
+        <div class="guide-head__title">
+          <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/key_common.png" alt="" /></span>
+          <h1>Crates and keys</h1>
+        </div>
+        <p class="lead">The three crates, how to get keys, and what you can win.</p>
+      </header>
+      <nav class="subnav" aria-label="On this page" data-toc data-subnav>
+        <p class="subnav__title" aria-hidden="true">On this page</p>
+        <div class="subnav__track">
+          <a href="#crates">The crates</a>
+          <a href="#opening">Opening</a>
+          <a href="#keys">Getting keys</a>
+          <a href="#common">Common prizes</a>
+          <a href="#epic">Epic prizes</a>
+          <a href="#mythic">Mythic prizes</a>
+          <a href="#goodie">Goodie bags</a>
+        </div>
+      </nav>
+      <div class="guide">
+
+        <aside class="tldr" data-pop aria-labelledby="tldr-title">
+          <h2 id="tldr-title">In short</h2>
+          <ul>
+            <li>There are three crates: <strong>Common, Epic and Mythic</strong>. Click one at spawn or run <button class="cmd" type="button" data-copy="/crates" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/crates</button>.</li>
+            <li>Each key can win <strong>nothing</strong>: 25% on Common, 18% on Epic, 10% on Mythic.</li>
+            <li>Press <strong>Claim</strong> to get your prize. Closing the menu does not lose it.</li>
+            <li>Keys come from playing, voting, <button class="cmd" type="button" data-copy="/daily" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/daily</button>, kits, dealers and more. Earned keys arrive <strong>75%</strong> of the time.</li>
+            <li>Use <strong>Key Conversion</strong> in <button class="cmd" type="button" data-copy="/crates" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/crates</button> to turn physical keys into digital ones.</li>
+          </ul>
+        </aside>
+
+        <section class="guide-sec" id="crates" aria-labelledby="crates-title">
+          <h2 id="crates-title">The three crates</h2>
+          <p>There are three crates, and each one needs its own key. The better the crate, the better the prizes.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Crate</th><th scope="col">Key</th><th scope="col" class="num">Prizes</th><th scope="col" class="num">Chance of nothing</th><th scope="col" class="num">Biggest coin prize</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Common crate</th><td>Common key</td><td class="num">31</td><td class="num">25%</td><td class="num">400</td></tr>
+              <tr><th scope="row">Epic crate</th><td>Epic key</td><td class="num">44</td><td class="num">18%</td><td class="num">2,000</td></tr>
+              <tr><th scope="row">Mythic crate</th><td>Mythic key</td><td class="num">44</td><td class="num">10%</td><td class="num">12,000</td></tr>
+            </tbody>
+          </table></div>
+          <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Every key can come up empty</p><p>Each key has a flat chance of winning nothing, and the key is still used. The chances above are on top of that, and the prize tables below already include it.</p></div>
+        </section>
+
+        <section class="guide-sec" id="opening" aria-labelledby="opening-title">
+          <h2 id="opening-title">Opening a crate</h2>
+          <ol class="steps">
+            <li><strong>Get a key</strong>You need a key for that crate. The next section lists every way to get one.</li>
+            <li><strong>Find a crate</strong>Click a physical crate at spawn, or run <button class="cmd" type="button" data-copy="/crates" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/crates</button> to open one from anywhere. The odds are the same either way.</li>
+            <li><strong>Choose how many</strong>Open 1, 3 or 5 keys at once. At a physical crate the lid opens and your prizes rise out of it. One key then plays a spinning reel that lands on your prize; 3 or 5 keys show a results chest.</li>
+            <li><strong>Press Claim</strong>The <span class="mc">Claim</span> button unlocks once the reel stops, and the prize is only given when you press it. If you close the menu it reopens on your prize, and if you disconnect during a spin it is waiting for you when you join again.</li>
+          </ol>
+          <ul class="bullets">
+            <li>There is a 5 second wait between opens.</li>
+            <li>Only one prize can wait to be claimed at a time, and only one player on the server can open a crate at a time, so you may have to wait a few seconds.</li>
+            <li>The rarest prizes play a special sound, show a <span class="mc">JACKPOT</span> banner on the reel and are announced at spawn.</li>
+            <li>The chance shown on a prize in game is its weight in the crate, not its true chance per key. The tables below give the true chances.</li>
+            <li>Most item prizes that do not fit in your inventory go to your <a href="trading.html#mailbox">mailbox</a>; a shulker box drops at your feet. A spawner prize does neither, so keep a slot free before you claim one.</li>
+            <li>Hitting or clicking a crate without a key opens nothing.</li>
+          </ul>
+        </section>
+
+        <section class="guide-sec" id="keys" aria-labelledby="keys-title">
+          <h2 id="keys-title">Getting keys</h2>
+          <p>Keys are held either as items or as a digital balance. When you open a crate, digital keys are used first.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Source</th><th scope="col">Keys</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Server keyall</th><td>Everyone online gets 1 Common key every 120 minutes, 1 Epic key every 300 minutes and 1 Mythic key every 720 minutes. The crates show when the next one is due.</td></tr>
+              <tr><th scope="row">Playing</th><td>1 Common key per 60 minutes you play, 1 Epic key per 150 minutes and 1 Mythic key per 480 minutes.</td></tr>
+              <tr><th scope="row">Voting</th><td>2 Common keys per site per day, plus streak bonuses. <a href="voting.html">Voting</a>.</td></tr>
+              <tr><th scope="row">Daily reward</th><td>A chance at a key every day, and keys at streak milestones. <a href="money.html#daily">Daily rewards</a>.</td></tr>
+              <tr><th scope="row">Starter kit</th><td>3 Common keys when you first join.</td></tr>
+              <tr><th scope="row">Discord Kit</th><td>2 Epic keys and 1 Mythic key, once. <a href="kits.html#discord">Kits</a>.</td></tr>
+              <tr><th scope="row">Store kits</th><td>Knight gives 3 Common; Warrior 5 Common and 2 Epic; Crusader 8 Common, 4 Epic and 2 Mythic. <a href="kits.html#store">Kits</a>.</td></tr>
+              <tr><th scope="row">Battlepass</th><td>Keys on some tiers. <a href="battlepass.html">Battlepass</a>.</td></tr>
+              <tr><th scope="row">Skills</th><td>2 Common keys at level 10, 1 Epic key at level 20 and 1 Mythic key at level 30, in every skill. <a href="skills.html#levels">Skills</a>.</td></tr>
+              <tr><th scope="row">Dealers</th><td>Common key for 2,500 coins, Epic key for 15 XP levels, Mythic key for 40 XP levels. Stock changes every hour. <a href="shop.html#dealers">Dealers</a>.</td></tr>
+              <tr><th scope="row">Spawn parkour</th><td>Reach the top for one of a Common key, an Epic key or an extra heart, once every 15 minutes.</td></tr>
+              <tr><th scope="row">Goodie bags</th><td>Some rolls give keys. See below.</td></tr>
+              <tr><th scope="row">Crates</th><td>An Epic key in the Common crate, a Mythic key in the Epic crate and 3 Mythic keys in the Mythic crate.</td></tr>
+              <tr><th scope="row">Fishing</th><td>The Abyssal Rod snags an Epic key on one catch in ten. <a href="fishing.html">Fishing</a>.</td></tr>
+            </tbody>
+          </table></div>
+          <h3>Only 75% of earned keys arrive</h3>
+          <p>Every key you earn from playing, voting, the daily reward and the Battlepass has a <strong>75% chance</strong> to arrive. Two vote keys count as 1.5, so you get 1 key half the time and 2 keys the other half. The server keyall is not affected, and neither are keys from skills, kits, dealers or crates.</p>
+          <h3>Key conversion</h3>
+          <p>Open <button class="cmd" type="button" data-copy="/crates" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/crates</button> and pick <span class="mc">Key Conversion</span> to turn all your physical keys for one crate, or for every crate, into digital keys. Keys never turn into coins.</p>
+        </section>
+
+        <section class="guide-sec" id="common" aria-labelledby="common-title">
+          <h2 id="common-title">Common crate prizes</h2>
+          <p>Nothing: <strong>25%</strong>. Prize names with a bracket are enchanted gear, and a God Apple is an enchanted golden apple.</p>
+          <div class="table-wrap table-wrap--long"><table class="table">
+            <thead><tr><th scope="col">Prize</th><th scope="col" class="num">Chance per key</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Nothing</th><td class="num">25%</td></tr>
+              <tr><th scope="row">90 coins</th><td class="num">4.30%</td></tr>
+              <tr><th scope="row">XP Bottles x32</th><td class="num">4.30%</td></tr>
+              <tr><th scope="row">Diamonds x8</th><td class="num">3.76%</td></tr>
+              <tr><th scope="row">Tidebreaker [Sharp II]</th><td class="num">3.76%</td></tr>
+              <tr><th scope="row">Prospector [Eff II]</th><td class="num">3.76%</td></tr>
+              <tr><th scope="row">+60 Battle Pass Points</th><td class="num">3.23%</td></tr>
+              <tr><th scope="row">Common Goodie Bag</th><td class="num">3.23%</td></tr>
+              <tr><th scope="row">Iron Blocks x8</th><td class="num">3.23%</td></tr>
+              <tr><th scope="row">Golden Apples x4</th><td class="num">3.23%</td></tr>
+              <tr><th scope="row">Golden Carrots x16</th><td class="num">3.23%</td></tr>
+              <tr><th scope="row">Ender Pearls x8</th><td class="num">3.23%</td></tr>
+              <tr><th scope="row">Shellshot [Power II]</th><td class="num">3.23%</td></tr>
+              <tr><th scope="row">175 coins</th><td class="num">2.69%</td></tr>
+              <tr><th scope="row">Gold Blocks x4</th><td class="num">2.69%</td></tr>
+              <tr><th scope="row">Reefsplitter [Sharp I]</th><td class="num">2.69%</td></tr>
+              <tr><th scope="row">Shellguard Helmet [Prot I]</th><td class="num">2.69%</td></tr>
+              <tr><th scope="row">Shellguard Chestplate [Prot I]</th><td class="num">2.69%</td></tr>
+              <tr><th scope="row">Shellguard Leggings [Prot I]</th><td class="num">2.69%</td></tr>
+              <tr><th scope="row">Shellguard Boots [Prot I]</th><td class="num">2.69%</td></tr>
+              <tr><th scope="row">Knockback Stick</th><td class="num">2.69%</td></tr>
+              <tr><th scope="row">+120 Battle Pass Points</th><td class="num">1.61%</td></tr>
+              <tr><th scope="row">Epic Key</th><td class="num">1.61%</td></tr>
+              <tr><th scope="row">Tide Rod</th><td class="num">1.61%</td></tr>
+              <tr><th scope="row">400 coins</th><td class="num">1.08%</td></tr>
+              <tr><th scope="row">God Apple</th><td class="num">1.08%</td></tr>
+              <tr><th scope="row">Heart</th><td class="num">1.08%</td></tr>
+              <tr><th scope="row">Lifesteal Book I</th><td class="num">1.08%</td></tr>
+              <tr><th scope="row">Coral Rod</th><td class="num">1.08%</td></tr>
+              <tr><th scope="row">Skeleton Spawner</th><td class="num">0.27%</td></tr>
+              <tr><th scope="row">Spider Spawner</th><td class="num">0.27%</td></tr>
+              <tr><th scope="row">Zombie Spawner</th><td class="num">0.27%</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+
+        <section class="guide-sec" id="epic" aria-labelledby="epic-title">
+          <h2 id="epic-title">Epic crate prizes</h2>
+          <p>Nothing: <strong>18%</strong>. The Eye of the Knight is used in the boss fight; see <a href="events.html">Events</a>. The fishing rods are for the spawn pond; see <a href="fishing.html">Fishing</a>.</p>
+          <div class="table-wrap table-wrap--long"><table class="table">
+            <thead><tr><th scope="col">Prize</th><th scope="col" class="num">Chance per key</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Nothing</th><td class="num">18%</td></tr>
+              <tr><th scope="row">500 coins</th><td class="num">3.57%</td></tr>
+              <tr><th scope="row">+150 Battle Pass Points</th><td class="num">3.06%</td></tr>
+              <tr><th scope="row">Golden Apples x16</th><td class="num">3.06%</td></tr>
+              <tr><th scope="row">Ender Pearls x16</th><td class="num">3.06%</td></tr>
+              <tr><th scope="row">Stormfang [Sharp III]</th><td class="num">3.06%</td></tr>
+              <tr><th scope="row">Deepcutter [Eff III]</th><td class="num">3.06%</td></tr>
+              <tr><th scope="row">Stormcaller [Power III]</th><td class="num">3.06%</td></tr>
+              <tr><th scope="row">Rare Goodie Bag</th><td class="num">2.55%</td></tr>
+              <tr><th scope="row">Diamond Blocks x4</th><td class="num">2.55%</td></tr>
+              <tr><th scope="row">Netherite Scrap x3</th><td class="num">2.55%</td></tr>
+              <tr><th scope="row">God Apples x2</th><td class="num">2.55%</td></tr>
+              <tr><th scope="row">Tidecleaver [Sharp II]</th><td class="num">2.55%</td></tr>
+              <tr><th scope="row">Stormplate Helmet [Prot II]</th><td class="num">2.55%</td></tr>
+              <tr><th scope="row">Stormplate Chestplate [Prot II]</th><td class="num">2.55%</td></tr>
+              <tr><th scope="row">Stormplate Leggings [Prot II]</th><td class="num">2.55%</td></tr>
+              <tr><th scope="row">Stormplate Boots [Prot II]</th><td class="num">2.55%</td></tr>
+              <tr><th scope="row">1,000 coins</th><td class="num">2.04%</td></tr>
+              <tr><th scope="row">Totem of Undying</th><td class="num">2.04%</td></tr>
+              <tr><th scope="row">Riptide [Impaling III]</th><td class="num">2.04%</td></tr>
+              <tr><th scope="row">Crab Helmet</th><td class="num">2.04%</td></tr>
+              <tr><th scope="row">Crab Chestplate</th><td class="num">2.04%</td></tr>
+              <tr><th scope="row">Crab Leggings</th><td class="num">2.04%</td></tr>
+              <tr><th scope="row">Crab Boots</th><td class="num">2.04%</td></tr>
+              <tr><th scope="row">+300 Battle Pass Points</th><td class="num">1.53%</td></tr>
+              <tr><th scope="row">Ancient Debris x2</th><td class="num">1.53%</td></tr>
+              <tr><th scope="row">Netherite Upgrade Template</th><td class="num">1.53%</td></tr>
+              <tr><th scope="row">Shulker Box</th><td class="num">1.53%</td></tr>
+              <tr><th scope="row">Crab Sword</th><td class="num">1.53%</td></tr>
+              <tr><th scope="row">Crab Pickaxe</th><td class="num">1.53%</td></tr>
+              <tr><th scope="row">Crab Axe</th><td class="num">1.53%</td></tr>
+              <tr><th scope="row">Crab Shovel</th><td class="num">1.53%</td></tr>
+              <tr><th scope="row">Hearts x2</th><td class="num">1.53%</td></tr>
+              <tr><th scope="row">Gilded Rod</th><td class="num">1.53%</td></tr>
+              <tr><th scope="row">2,000 coins</th><td class="num">1.02%</td></tr>
+              <tr><th scope="row">Nether Star</th><td class="num">1.02%</td></tr>
+              <tr><th scope="row">Skyfall [Density III]</th><td class="num">1.02%</td></tr>
+              <tr><th scope="row">Lifesteal Book II</th><td class="num">1.02%</td></tr>
+              <tr><th scope="row">Mythic Key</th><td class="num">1.02%</td></tr>
+              <tr><th scope="row">Prismarine Rod</th><td class="num">1.02%</td></tr>
+              <tr><th scope="row">Eye of the Knight</th><td class="num">0.51%</td></tr>
+              <tr><th scope="row">Creeper Spawner</th><td class="num">0.25%</td></tr>
+              <tr><th scope="row">Blaze Spawner</th><td class="num">0.25%</td></tr>
+              <tr><th scope="row">Slime Spawner</th><td class="num">0.25%</td></tr>
+              <tr><th scope="row">Cave Spider Spawner</th><td class="num">0.25%</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+
+        <section class="guide-sec" id="mythic" aria-labelledby="mythic-title">
+          <h2 id="mythic-title">Mythic crate prizes</h2>
+          <p>Nothing: <strong>10%</strong>. Gear marked Max has top level enchantments.</p>
+          <div class="table-wrap table-wrap--long"><table class="table">
+            <thead><tr><th scope="col">Prize</th><th scope="col" class="num">Chance per key</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Nothing</th><td class="num">10%</td></tr>
+              <tr><th scope="row">Netherite Ingots x3</th><td class="num">4.41%</td></tr>
+              <tr><th scope="row">2,500 coins</th><td class="num">3.78%</td></tr>
+              <tr><th scope="row">Rare Goodie Bags x2</th><td class="num">3.78%</td></tr>
+              <tr><th scope="row">Ancient Debris x4</th><td class="num">3.78%</td></tr>
+              <tr><th scope="row">Netherite Sword [Max]</th><td class="num">3.78%</td></tr>
+              <tr><th scope="row">Netherite Pickaxe [Max]</th><td class="num">3.78%</td></tr>
+              <tr><th scope="row">+500 Battle Pass Points</th><td class="num">3.15%</td></tr>
+              <tr><th scope="row">Netherite Axe [Max]</th><td class="num">3.15%</td></tr>
+              <tr><th scope="row">Netherite Helmet [Max]</th><td class="num">3.15%</td></tr>
+              <tr><th scope="row">Netherite Chestplate [Max]</th><td class="num">3.15%</td></tr>
+              <tr><th scope="row">Netherite Leggings [Max]</th><td class="num">3.15%</td></tr>
+              <tr><th scope="row">Netherite Boots [Max]</th><td class="num">3.15%</td></tr>
+              <tr><th scope="row">Mythic Goodie Bag</th><td class="num">2.52%</td></tr>
+              <tr><th scope="row">God Apples x16</th><td class="num">2.52%</td></tr>
+              <tr><th scope="row">God Mace [Max]</th><td class="num">2.52%</td></tr>
+              <tr><th scope="row">God Trident [Max]</th><td class="num">2.52%</td></tr>
+              <tr><th scope="row">God Bow [Max]</th><td class="num">2.52%</td></tr>
+              <tr><th scope="row">5,000 coins</th><td class="num">1.89%</td></tr>
+              <tr><th scope="row">Totems x8</th><td class="num">1.89%</td></tr>
+              <tr><th scope="row">Beacon</th><td class="num">1.89%</td></tr>
+              <tr><th scope="row">Elytra [Mending]</th><td class="num">1.89%</td></tr>
+              <tr><th scope="row">Nexus Sword</th><td class="num">1.89%</td></tr>
+              <tr><th scope="row">Nexus Helmet</th><td class="num">1.89%</td></tr>
+              <tr><th scope="row">Nexus Chestplate</th><td class="num">1.89%</td></tr>
+              <tr><th scope="row">Nexus Leggings</th><td class="num">1.89%</td></tr>
+              <tr><th scope="row">Nexus Boots</th><td class="num">1.89%</td></tr>
+              <tr><th scope="row">Eye of the Knight x2</th><td class="num">1.89%</td></tr>
+              <tr><th scope="row">Nexus Rod</th><td class="num">1.89%</td></tr>
+              <tr><th scope="row">+1000 Battle Pass Points</th><td class="num">1.26%</td></tr>
+              <tr><th scope="row">Netherite Block</th><td class="num">1.26%</td></tr>
+              <tr><th scope="row">Nether Stars x4</th><td class="num">1.26%</td></tr>
+              <tr><th scope="row">Nexus Pickaxe</th><td class="num">1.26%</td></tr>
+              <tr><th scope="row">Nexus Axe</th><td class="num">1.26%</td></tr>
+              <tr><th scope="row">Nexus Shovel</th><td class="num">1.26%</td></tr>
+              <tr><th scope="row">Hearts x5</th><td class="num">1.26%</td></tr>
+              <tr><th scope="row">Lifesteal Book III</th><td class="num">1.26%</td></tr>
+              <tr><th scope="row">Abyssal Rod</th><td class="num">1.26%</td></tr>
+              <tr><th scope="row">12,000 coins</th><td class="num">0.63%</td></tr>
+              <tr><th scope="row">Mythic Keys x3</th><td class="num">0.63%</td></tr>
+              <tr><th scope="row">Crab King's Rod</th><td class="num">0.63%</td></tr>
+              <tr><th scope="row">Wither Skeleton Spawner</th><td class="num">0.31%</td></tr>
+              <tr><th scope="row">Ravager Spawner</th><td class="num">0.31%</td></tr>
+              <tr><th scope="row">Evoker Spawner</th><td class="num">0.31%</td></tr>
+              <tr><th scope="row">Warden Spawner</th><td class="num">0.31%</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+
+        <section class="guide-sec" id="goodie" aria-labelledby="goodie-title">
+          <h2 id="goodie-title">Goodie bags</h2>
+          <p>Use a goodie bag to open it. Each bag gives several rolls, and every roll picks one reward on its own, so the same reward can come up twice. Bags come from crates and the dealers.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Bag</th><th scope="col">Rolls</th><th scope="col">Coins</th><th scope="col">Keys</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Common goodie bag</th><td>2</td><td>2,000 to 8,000 coins, about 10% per roll</td><td>1 Common key, about 5% per roll</td></tr>
+              <tr><th scope="row">Rare goodie bag</th><td>3</td><td>10,000 to 30,000 coins, about 12% per roll</td><td>2 Common keys, about 5%; 1 Epic key, about 5%</td></tr>
+              <tr><th scope="row">Mythic goodie bag</th><td>4</td><td>15,000 to 40,000 coins, about 8% per roll</td><td>2 Epic keys, about 8%; 1 Mythic key, about 7%</td></tr>
+            </tbody>
+          </table></div>
+          <p>The rest of each bag is ores and blocks, food, XP bottles, and enchanted gear: iron from the Common bag, diamond from the Rare bag and netherite from the Mythic bag. The Mythic bag can also give enchanted books, an elytra, a beacon, a Nether Star, a totem, a mace and a lifesteal heart.</p>
+        </section>
+
+        <aside class="help-box" aria-labelledby="help-title">
+          <div>
+            <h2 id="help-title">Curious about the gear?</h2>
+            <p>Gear, collectibles and fishing rods each have their own guide.</p>
+          </div>
+          <div class="help-box__actions">
+            <a class="mc-btn mc-btn--sm" href="gear.html">Gear</a>
+          </div>
+        </aside>
+
+        <nav class="pager" aria-label="More guides" data-pager></nav>
+
       </div>
-    </div>
-  </header>
-
-  <nav class="subnav" aria-label="On this page" data-toc data-subnav>
-    <div class="shell shell--guide subnav__track">
-      <a href="#crates">The crates</a>
-      <a href="#opening">Opening</a>
-      <a href="#keys">Getting keys</a>
-      <a href="#common">Common prizes</a>
-      <a href="#epic">Epic prizes</a>
-      <a href="#mythic">Mythic prizes</a>
-      <a href="#goodie">Goodie bags</a>
-    </div>
-  </nav>
-
-  <div class="shell shell--guide guide">
-
-    <aside class="tldr" data-pop aria-labelledby="tldr-title">
-      <h2 id="tldr-title">In short</h2>
-      <ul>
-        <li>There are three crates: <strong>Common, Epic and Mythic</strong>. Click one at spawn or run <button class="cmd" type="button" data-copy="/crates" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/crates</button>.</li>
-        <li>Each key can win <strong>nothing</strong>: 25% on Common, 18% on Epic, 10% on Mythic.</li>
-        <li>Press <strong>Claim</strong> to get your prize. Closing the menu does not lose it.</li>
-        <li>Keys come from playing, voting, <button class="cmd" type="button" data-copy="/daily" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/daily</button>, kits, dealers and more. Earned keys arrive <strong>75%</strong> of the time.</li>
-        <li>Use <strong>Key Conversion</strong> in <button class="cmd" type="button" data-copy="/crates" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/crates</button> to turn physical keys into digital ones.</li>
-      </ul>
-    </aside>
-
-    <section class="guide-sec" id="crates" aria-labelledby="crates-title">
-      <h2 id="crates-title">The three crates</h2>
-      <p>There are three crates, and each one needs its own key. The better the crate, the better the prizes.</p>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Crate</th><th scope="col">Key</th><th scope="col" class="num">Prizes</th><th scope="col" class="num">Chance of nothing</th><th scope="col" class="num">Biggest coin prize</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Common crate</th><td>Common key</td><td class="num">31</td><td class="num">25%</td><td class="num">400</td></tr>
-          <tr><th scope="row">Epic crate</th><td>Epic key</td><td class="num">44</td><td class="num">18%</td><td class="num">2,000</td></tr>
-          <tr><th scope="row">Mythic crate</th><td>Mythic key</td><td class="num">44</td><td class="num">10%</td><td class="num">12,000</td></tr>
-        </tbody>
-      </table></div>
-      <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Every key can come up empty</p><p>Each key has a flat chance of winning nothing, and the key is still used. The chances above are on top of that, and the prize tables below already include it.</p></div>
-    </section>
-
-    <section class="guide-sec" id="opening" aria-labelledby="opening-title">
-      <h2 id="opening-title">Opening a crate</h2>
-      <ol class="steps">
-        <li><strong>Get a key</strong>You need a key for that crate. The next section lists every way to get one.</li>
-        <li><strong>Find a crate</strong>Click a physical crate at spawn, or run <button class="cmd" type="button" data-copy="/crates" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/crates</button> to open one from anywhere. The odds are the same either way.</li>
-        <li><strong>Choose how many</strong>Open 1, 3 or 5 keys at once. One key plays the spinning reel; 3 or 5 show a results chest.</li>
-        <li><strong>Press Claim</strong>The prize is only given when you press <span class="mc">Claim</span>. If you close the menu it reopens, and if you disconnect during a spin it is waiting for you when you join again.</li>
-      </ol>
-      <ul class="bullets">
-        <li>There is a 5 second wait between opens.</li>
-        <li>Only one prize can wait to be claimed at a time, and only one player can open the same physical crate at once.</li>
-        <li>The rarest prizes play a special sound and are announced at spawn.</li>
-        <li>Hitting or clicking a crate without a key opens nothing.</li>
-      </ul>
-    </section>
-
-    <section class="guide-sec" id="keys" aria-labelledby="keys-title">
-      <h2 id="keys-title">Getting keys</h2>
-      <p>Keys are held either as items or as a digital balance. When you open a crate, digital keys are used first.</p>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Source</th><th scope="col">Keys</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Server keyall</th><td>Everyone online gets 1 Common key every 120 minutes, 1 Epic key every 300 minutes and 1 Mythic key every 720 minutes. The crates show when the next one is due.</td></tr>
-          <tr><th scope="row">Playing</th><td>1 Common key per 60 minutes you play, 1 Epic key per 150 minutes and 1 Mythic key per 480 minutes.</td></tr>
-          <tr><th scope="row">Voting</th><td>2 Common keys per site per day, plus streak bonuses. <a href="voting.html">Voting</a>.</td></tr>
-          <tr><th scope="row">Daily reward</th><td>A chance at a key every day, and keys at streak milestones. <a href="money.html#daily">Daily rewards</a>.</td></tr>
-          <tr><th scope="row">Starter kit</th><td>3 Common keys when you first join.</td></tr>
-          <tr><th scope="row">Discord Kit</th><td>2 Epic keys and 1 Mythic key, once. <a href="kits.html#discord">Kits</a>.</td></tr>
-          <tr><th scope="row">Store kits</th><td>Knight gives 3 Common; Warrior 5 Common and 2 Epic; Crusader 8 Common, 4 Epic and 2 Mythic. <a href="kits.html#store">Kits</a>.</td></tr>
-          <tr><th scope="row">Battlepass</th><td>Keys on some tiers. <a href="battlepass.html">Battlepass</a>.</td></tr>
-          <tr><th scope="row">Skills</th><td>2 Common keys at level 10, 1 Epic key at level 20 and 1 Mythic key at level 30, in every skill. <a href="skills.html#levels">Skills</a>.</td></tr>
-          <tr><th scope="row">Dealers</th><td>Common key for 2,500 coins, Epic key for 15 XP levels, Mythic key for 40 XP levels. Stock changes every hour. <a href="shop.html#dealers">Dealers</a>.</td></tr>
-          <tr><th scope="row">Spawn parkour</th><td>Reach the top for one of a Common key, an Epic key or an extra heart, once every 15 minutes.</td></tr>
-          <tr><th scope="row">Goodie bags</th><td>Some rolls give keys. See below.</td></tr>
-          <tr><th scope="row">Crates</th><td>An Epic key in the Common crate, a Mythic key in the Epic crate and 3 Mythic keys in the Mythic crate.</td></tr>
-          <tr><th scope="row">Fishing</th><td>The Abyssal Rod snags an Epic key on one catch in ten. <a href="fishing.html">Fishing</a>.</td></tr>
-        </tbody>
-      </table></div>
-      <h3>Only 75% of earned keys arrive</h3>
-      <p>Every key you earn from playing, voting, the daily reward and the Battlepass has a <strong>75% chance</strong> to arrive. Two vote keys count as 1.5, so you get 1 key half the time and 2 keys the other half. The server keyall is not affected, and neither are keys from skills, kits, dealers or crates.</p>
-      <h3>Key conversion</h3>
-      <p>Open <button class="cmd" type="button" data-copy="/crates" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/crates</button> and pick <span class="mc">Key Conversion</span> to turn all your physical keys for one crate, or for every crate, into digital keys. Keys never turn into coins.</p>
-    </section>
-
-    <section class="guide-sec" id="common" aria-labelledby="common-title">
-      <h2 id="common-title">Common crate prizes</h2>
-      <p>Nothing: <strong>25%</strong>. Prize names with a bracket are enchanted gear, and a God Apple is an enchanted golden apple.</p>
-      <div class="table-wrap table-wrap--long"><table class="table">
-        <thead><tr><th scope="col">Prize</th><th scope="col" class="num">Chance per key</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Nothing</th><td class="num">25%</td></tr>
-          <tr><th scope="row">90 coins</th><td class="num">4.30%</td></tr>
-          <tr><th scope="row">XP Bottles x32</th><td class="num">4.30%</td></tr>
-          <tr><th scope="row">Diamonds x8</th><td class="num">3.76%</td></tr>
-          <tr><th scope="row">Tidebreaker [Sharp II]</th><td class="num">3.76%</td></tr>
-          <tr><th scope="row">Prospector [Eff II]</th><td class="num">3.76%</td></tr>
-          <tr><th scope="row">+60 Battle Pass Points</th><td class="num">3.23%</td></tr>
-          <tr><th scope="row">Common Goodie Bag</th><td class="num">3.23%</td></tr>
-          <tr><th scope="row">Iron Blocks x8</th><td class="num">3.23%</td></tr>
-          <tr><th scope="row">Golden Apples x4</th><td class="num">3.23%</td></tr>
-          <tr><th scope="row">Golden Carrots x16</th><td class="num">3.23%</td></tr>
-          <tr><th scope="row">Ender Pearls x8</th><td class="num">3.23%</td></tr>
-          <tr><th scope="row">Shellshot [Power II]</th><td class="num">3.23%</td></tr>
-          <tr><th scope="row">175 coins</th><td class="num">2.69%</td></tr>
-          <tr><th scope="row">Gold Blocks x4</th><td class="num">2.69%</td></tr>
-          <tr><th scope="row">Reefsplitter [Sharp I]</th><td class="num">2.69%</td></tr>
-          <tr><th scope="row">Shellguard Helmet [Prot I]</th><td class="num">2.69%</td></tr>
-          <tr><th scope="row">Shellguard Chestplate [Prot I]</th><td class="num">2.69%</td></tr>
-          <tr><th scope="row">Shellguard Leggings [Prot I]</th><td class="num">2.69%</td></tr>
-          <tr><th scope="row">Shellguard Boots [Prot I]</th><td class="num">2.69%</td></tr>
-          <tr><th scope="row">Knockback Stick</th><td class="num">2.69%</td></tr>
-          <tr><th scope="row">+120 Battle Pass Points</th><td class="num">1.61%</td></tr>
-          <tr><th scope="row">Epic Key</th><td class="num">1.61%</td></tr>
-          <tr><th scope="row">Tide Rod</th><td class="num">1.61%</td></tr>
-          <tr><th scope="row">400 coins</th><td class="num">1.08%</td></tr>
-          <tr><th scope="row">God Apple</th><td class="num">1.08%</td></tr>
-          <tr><th scope="row">Heart</th><td class="num">1.08%</td></tr>
-          <tr><th scope="row">Lifesteal Book I</th><td class="num">1.08%</td></tr>
-          <tr><th scope="row">Coral Rod</th><td class="num">1.08%</td></tr>
-          <tr><th scope="row">Skeleton Spawner</th><td class="num">0.27%</td></tr>
-          <tr><th scope="row">Spider Spawner</th><td class="num">0.27%</td></tr>
-          <tr><th scope="row">Zombie Spawner</th><td class="num">0.27%</td></tr>
-        </tbody>
-      </table></div>
-    </section>
-
-    <section class="guide-sec" id="epic" aria-labelledby="epic-title">
-      <h2 id="epic-title">Epic crate prizes</h2>
-      <p>Nothing: <strong>18%</strong>. The Eye of the Knight is used in the boss fight; see <a href="events.html">Events</a>. The fishing rods are for the spawn pond; see <a href="fishing.html">Fishing</a>.</p>
-      <div class="table-wrap table-wrap--long"><table class="table">
-        <thead><tr><th scope="col">Prize</th><th scope="col" class="num">Chance per key</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Nothing</th><td class="num">18%</td></tr>
-          <tr><th scope="row">500 coins</th><td class="num">3.57%</td></tr>
-          <tr><th scope="row">+150 Battle Pass Points</th><td class="num">3.06%</td></tr>
-          <tr><th scope="row">Golden Apples x16</th><td class="num">3.06%</td></tr>
-          <tr><th scope="row">Ender Pearls x16</th><td class="num">3.06%</td></tr>
-          <tr><th scope="row">Stormfang [Sharp III]</th><td class="num">3.06%</td></tr>
-          <tr><th scope="row">Deepcutter [Eff III]</th><td class="num">3.06%</td></tr>
-          <tr><th scope="row">Stormcaller [Power III]</th><td class="num">3.06%</td></tr>
-          <tr><th scope="row">Rare Goodie Bag</th><td class="num">2.55%</td></tr>
-          <tr><th scope="row">Diamond Blocks x4</th><td class="num">2.55%</td></tr>
-          <tr><th scope="row">Netherite Scrap x3</th><td class="num">2.55%</td></tr>
-          <tr><th scope="row">God Apples x2</th><td class="num">2.55%</td></tr>
-          <tr><th scope="row">Tidecleaver [Sharp II]</th><td class="num">2.55%</td></tr>
-          <tr><th scope="row">Stormplate Helmet [Prot II]</th><td class="num">2.55%</td></tr>
-          <tr><th scope="row">Stormplate Chestplate [Prot II]</th><td class="num">2.55%</td></tr>
-          <tr><th scope="row">Stormplate Leggings [Prot II]</th><td class="num">2.55%</td></tr>
-          <tr><th scope="row">Stormplate Boots [Prot II]</th><td class="num">2.55%</td></tr>
-          <tr><th scope="row">1,000 coins</th><td class="num">2.04%</td></tr>
-          <tr><th scope="row">Totem of Undying</th><td class="num">2.04%</td></tr>
-          <tr><th scope="row">Riptide [Impaling III]</th><td class="num">2.04%</td></tr>
-          <tr><th scope="row">Crab Helmet</th><td class="num">2.04%</td></tr>
-          <tr><th scope="row">Crab Chestplate</th><td class="num">2.04%</td></tr>
-          <tr><th scope="row">Crab Leggings</th><td class="num">2.04%</td></tr>
-          <tr><th scope="row">Crab Boots</th><td class="num">2.04%</td></tr>
-          <tr><th scope="row">+300 Battle Pass Points</th><td class="num">1.53%</td></tr>
-          <tr><th scope="row">Ancient Debris x2</th><td class="num">1.53%</td></tr>
-          <tr><th scope="row">Netherite Upgrade Template</th><td class="num">1.53%</td></tr>
-          <tr><th scope="row">Shulker Box</th><td class="num">1.53%</td></tr>
-          <tr><th scope="row">Crab Sword</th><td class="num">1.53%</td></tr>
-          <tr><th scope="row">Crab Pickaxe</th><td class="num">1.53%</td></tr>
-          <tr><th scope="row">Crab Axe</th><td class="num">1.53%</td></tr>
-          <tr><th scope="row">Crab Shovel</th><td class="num">1.53%</td></tr>
-          <tr><th scope="row">Hearts x2</th><td class="num">1.53%</td></tr>
-          <tr><th scope="row">Gilded Rod</th><td class="num">1.53%</td></tr>
-          <tr><th scope="row">2,000 coins</th><td class="num">1.02%</td></tr>
-          <tr><th scope="row">Nether Star</th><td class="num">1.02%</td></tr>
-          <tr><th scope="row">Skyfall [Density III]</th><td class="num">1.02%</td></tr>
-          <tr><th scope="row">Lifesteal Book II</th><td class="num">1.02%</td></tr>
-          <tr><th scope="row">Mythic Key</th><td class="num">1.02%</td></tr>
-          <tr><th scope="row">Prismarine Rod</th><td class="num">1.02%</td></tr>
-          <tr><th scope="row">Eye of the Knight</th><td class="num">0.51%</td></tr>
-          <tr><th scope="row">Creeper Spawner</th><td class="num">0.25%</td></tr>
-          <tr><th scope="row">Blaze Spawner</th><td class="num">0.25%</td></tr>
-          <tr><th scope="row">Slime Spawner</th><td class="num">0.25%</td></tr>
-          <tr><th scope="row">Cave Spider Spawner</th><td class="num">0.25%</td></tr>
-        </tbody>
-      </table></div>
-    </section>
-
-    <section class="guide-sec" id="mythic" aria-labelledby="mythic-title">
-      <h2 id="mythic-title">Mythic crate prizes</h2>
-      <p>Nothing: <strong>10%</strong>. Gear marked Max has top level enchantments.</p>
-      <div class="table-wrap table-wrap--long"><table class="table">
-        <thead><tr><th scope="col">Prize</th><th scope="col" class="num">Chance per key</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Nothing</th><td class="num">10%</td></tr>
-          <tr><th scope="row">Netherite Ingots x3</th><td class="num">4.41%</td></tr>
-          <tr><th scope="row">2,500 coins</th><td class="num">3.78%</td></tr>
-          <tr><th scope="row">Rare Goodie Bags x2</th><td class="num">3.78%</td></tr>
-          <tr><th scope="row">Ancient Debris x4</th><td class="num">3.78%</td></tr>
-          <tr><th scope="row">Netherite Sword [Max]</th><td class="num">3.78%</td></tr>
-          <tr><th scope="row">Netherite Pickaxe [Max]</th><td class="num">3.78%</td></tr>
-          <tr><th scope="row">+500 Battle Pass Points</th><td class="num">3.15%</td></tr>
-          <tr><th scope="row">Netherite Axe [Max]</th><td class="num">3.15%</td></tr>
-          <tr><th scope="row">Netherite Helmet [Max]</th><td class="num">3.15%</td></tr>
-          <tr><th scope="row">Netherite Chestplate [Max]</th><td class="num">3.15%</td></tr>
-          <tr><th scope="row">Netherite Leggings [Max]</th><td class="num">3.15%</td></tr>
-          <tr><th scope="row">Netherite Boots [Max]</th><td class="num">3.15%</td></tr>
-          <tr><th scope="row">Mythic Goodie Bag</th><td class="num">2.52%</td></tr>
-          <tr><th scope="row">God Apples x16</th><td class="num">2.52%</td></tr>
-          <tr><th scope="row">God Mace [Max]</th><td class="num">2.52%</td></tr>
-          <tr><th scope="row">God Trident [Max]</th><td class="num">2.52%</td></tr>
-          <tr><th scope="row">God Bow [Max]</th><td class="num">2.52%</td></tr>
-          <tr><th scope="row">5,000 coins</th><td class="num">1.89%</td></tr>
-          <tr><th scope="row">Totems x8</th><td class="num">1.89%</td></tr>
-          <tr><th scope="row">Beacon</th><td class="num">1.89%</td></tr>
-          <tr><th scope="row">Elytra [Mending]</th><td class="num">1.89%</td></tr>
-          <tr><th scope="row">Nexus Sword</th><td class="num">1.89%</td></tr>
-          <tr><th scope="row">Nexus Helmet</th><td class="num">1.89%</td></tr>
-          <tr><th scope="row">Nexus Chestplate</th><td class="num">1.89%</td></tr>
-          <tr><th scope="row">Nexus Leggings</th><td class="num">1.89%</td></tr>
-          <tr><th scope="row">Nexus Boots</th><td class="num">1.89%</td></tr>
-          <tr><th scope="row">Eye of the Knight x2</th><td class="num">1.89%</td></tr>
-          <tr><th scope="row">Nexus Rod</th><td class="num">1.89%</td></tr>
-          <tr><th scope="row">+1000 Battle Pass Points</th><td class="num">1.26%</td></tr>
-          <tr><th scope="row">Netherite Block</th><td class="num">1.26%</td></tr>
-          <tr><th scope="row">Nether Stars x4</th><td class="num">1.26%</td></tr>
-          <tr><th scope="row">Nexus Pickaxe</th><td class="num">1.26%</td></tr>
-          <tr><th scope="row">Nexus Axe</th><td class="num">1.26%</td></tr>
-          <tr><th scope="row">Nexus Shovel</th><td class="num">1.26%</td></tr>
-          <tr><th scope="row">Hearts x5</th><td class="num">1.26%</td></tr>
-          <tr><th scope="row">Lifesteal Book III</th><td class="num">1.26%</td></tr>
-          <tr><th scope="row">Abyssal Rod</th><td class="num">1.26%</td></tr>
-          <tr><th scope="row">12,000 coins</th><td class="num">0.63%</td></tr>
-          <tr><th scope="row">Mythic Keys x3</th><td class="num">0.63%</td></tr>
-          <tr><th scope="row">Crab King's Rod</th><td class="num">0.63%</td></tr>
-          <tr><th scope="row">Wither Skeleton Spawner</th><td class="num">0.31%</td></tr>
-          <tr><th scope="row">Ravager Spawner</th><td class="num">0.31%</td></tr>
-          <tr><th scope="row">Evoker Spawner</th><td class="num">0.31%</td></tr>
-          <tr><th scope="row">Warden Spawner</th><td class="num">0.31%</td></tr>
-        </tbody>
-      </table></div>
-    </section>
-
-    <section class="guide-sec" id="goodie" aria-labelledby="goodie-title">
-      <h2 id="goodie-title">Goodie bags</h2>
-      <p>Use a goodie bag to open it. Each bag gives several rolls, and every roll picks one reward on its own, so the same reward can come up twice. Bags come from crates and the dealers.</p>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Bag</th><th scope="col">Rolls</th><th scope="col">Coins</th><th scope="col">Keys</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Common goodie bag</th><td>2</td><td>2,000 to 8,000 coins, about 10% per roll</td><td>1 Common key, about 5% per roll</td></tr>
-          <tr><th scope="row">Rare goodie bag</th><td>3</td><td>10,000 to 30,000 coins, about 12% per roll</td><td>2 Common keys, about 5%; 1 Epic key, about 5%</td></tr>
-          <tr><th scope="row">Mythic goodie bag</th><td>4</td><td>15,000 to 40,000 coins, about 8% per roll</td><td>2 Epic keys, about 8%; 1 Mythic key, about 7%</td></tr>
-        </tbody>
-      </table></div>
-      <p>The rest of each bag is ores and blocks, food, XP bottles, and enchanted gear: iron from the Common bag, diamond from the Rare bag and netherite from the Mythic bag. The Mythic bag can also give enchanted books, an elytra, a beacon, a Nether Star, a totem, a mace and a lifesteal heart.</p>
-    </section>
-
-    <aside class="help-box" aria-labelledby="help-title">
-      <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/crab_chestplate.png" alt="" /></span>
-      <div>
-        <h2 id="help-title">Curious about the gear?</h2>
-        <p>Gear, collectibles and fishing rods each have their own guide.</p>
-      </div>
-      <div class="help-box__actions">
-        <a class="mc-btn mc-btn--sm" href="gear.html">Gear</a>
-      </div>
-    </aside>
-
-    <nav class="pager" aria-label="More guides" data-pager></nav>
-
+    </article>
   </div>
 </main>
 

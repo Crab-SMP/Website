@@ -81,159 +81,183 @@
 
 <main id="main">
 
-  <header class="guide-hero">
-    <div class="guide-hero__bg" aria-hidden="true"></div>
-    <div class="shell shell--guide">
-      <nav class="crumbs" aria-label="Breadcrumb" data-enter>
-        <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Survival</span>
-      </nav>
-      <div class="guide-hero__head" data-enter>
-        <span class="icon-slot icon-slot--lg"><img class="glyph glyph--3" src="../media/icons/glyph/globe.png" alt="" /></span>
-        <div>
+  <div class="shell shell--wide docs">
+    <aside class="docs__side">
+      <nav class="wiki-nav" aria-label="All guides" data-wiki-nav></nav>
+    </aside>
+    <article class="docs__main">
+      <header class="guide-head" data-enter>
+        <div class="guide-head__bar">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Survival</span>
+          </nav>
+          <button class="search-key" type="button" data-search><i class="i i-search" aria-hidden="true"></i><span>Search</span><kbd class="kbd">/</kbd></button>
+        </div>
+        <div class="guide-head__title">
+          <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/globe.png" alt="" /></span>
           <h1>The world</h1>
-          <p class="lead">How big it is, where you can build, and what the server tidies up for you.</p>
         </div>
-      </div>
-    </div>
-  </header>
+        <p class="lead">How big it is, where you can build, and what the server tidies up for you.</p>
+      </header>
+      <nav class="subnav" aria-label="On this page" data-toc data-subnav>
+        <p class="subnav__title" aria-hidden="true">On this page</p>
+        <div class="subnav__track">
+          <a href="#border">World border</a>
+          <a href="#dimensions">Nether and End</a>
+          <a href="#protection">No land claims</a>
+          <a href="#no-build">No build zones</a>
+          <a href="#lag-clear">Lag clear</a>
+          <a href="#sleeping">Sleeping</a>
+          <a href="#mobs">Mob stacking</a>
+          <a href="#limits">Limits</a>
+          <a href="#spawn-away">Spawn is far away</a>
+        </div>
+      </nav>
+      <div class="guide">
 
-  <nav class="subnav" aria-label="On this page" data-toc data-subnav>
-    <div class="shell shell--guide subnav__track">
-      <a href="#border">World border</a>
-      <a href="#dimensions">Nether and End</a>
-      <a href="#protection">No land claims</a>
-      <a href="#no-build">No build zones</a>
-      <a href="#lag-clear">Lag clear</a>
-      <a href="#sleeping">Sleeping</a>
-      <a href="#mobs">Mob stacking</a>
-      <a href="#spawn-away">Spawn is far away</a>
-    </div>
-  </nav>
-
-  <div class="shell shell--guide guide">
-
-    <aside class="tldr" data-pop aria-labelledby="tldr-title">
-      <h2 id="tldr-title">In short</h2>
-      <ul>
-        <li>The Overworld border is <strong>15,000 blocks</strong> from the centre in each direction.</li>
-        <li><strong>Nothing outside spawn and the arenas is protected.</strong> There are no land claims, so hide your base and keep valuables in a vault.</li>
-        <li>You cannot build within <strong>1,000 blocks</strong> of spawn or the arenas, or within <strong>250 blocks</strong> of Freeplay.</li>
-        <li>Every <strong>20 minutes</strong> the server clears dropped items, XP orbs and some mobs. Pick up what you need first.</li>
-        <li>Night is skipped when <strong>3 players</strong> are asleep.</li>
-      </ul>
-    </aside>
-
-    <section class="guide-sec" id="border" aria-labelledby="border-title">
-      <h2 id="border-title">World border</h2>
-      <p>Each dimension has a square border centred on 0, 0. The numbers below are how far the border is from the centre along each axis.</p>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th scope="col">Dimension</th><th scope="col" class="num">Border</th><th scope="col">Size</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Overworld</th><td class="num">15,000</td><td>A 30,000 by 30,000 square</td></tr>
-            <tr><th scope="row">Nether</th><td class="num">1,875</td><td>The Overworld border divided by 8</td></tr>
-            <tr><th scope="row">The End</th><td class="num">10,000</td><td>A 20,000 by 20,000 square</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <ol class="steps">
-        <li><strong>100 blocks out</strong>You get a warning: "You are approaching the world border!"</li>
-        <li><strong>50 blocks out</strong>Red particles show where the edge is.</li>
-        <li><strong>At the border</strong>You are pushed back 5 blocks inside, and staff are told.</li>
-      </ol>
-      <p>You cannot set a home on or past the border, and neither can a faction. Staff can change the border sizes, so these are the current values.</p>
-    </section>
-
-    <section class="guide-sec" id="dimensions" aria-labelledby="dimensions-title">
-      <h2 id="dimensions-title">Nether and End</h2>
-      <p>Both are ordinary survival dimensions with no extra rules beyond the border. You can walk in through a portal, or jump straight in with <span class="mc">/wild</span>, which asks which dimension you want.</p>
-      <div class="note note--tip"><img class="glyph glyph--1" src="../media/icons/glyph/warps.png" alt="" /><p class="note__label">Tip</p><p>The Nether border is much smaller than the Overworld one, so travel there covers less ground. A random Nether teleport lands you 250 to 1,800 blocks out on each axis.</p></div>
-      <p>There is a safe hub in the Nether where PvP is off and no mobs spawn. See <a href="spawn.html#places">Spawn map</a> for the other safe places.</p>
-    </section>
-
-    <section class="guide-sec" id="protection" aria-labelledby="protection-title">
-      <h2 id="protection-title">No land claims</h2>
-      <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Nothing out there is protected</p><p>CrabSMP has no land claims. Factions do not claim land either. Anyone who finds your base can break into it and take what is inside.</p></div>
-      <p>Only spawn, the arenas and the Nether hub are protected. Everywhere else is fair game, so plan for it:</p>
-      <ul class="bullets">
-        <li>Build far from spawn and from the paths other players take. Random teleports scatter people across the whole map.</li>
-        <li>Keep your best items in a vault or your ender chest instead of a chest at home. Without CrabExtra, <span class="mc">/echest</span> works at spawn only.</li>
-        <li>Do not carry more than you are happy to lose in a fight. Every death costs a heart. See <a href="lifesteal.html">Lifesteal</a>.</li>
-        <li>Play with a faction. Faction members cannot hurt each other. See <a href="factions.html">Factions</a>.</li>
-        <li>Do not tell strangers where you live. Set a <a href="teleports.html#homes">home</a> so you can get back without a map.</li>
-      </ul>
-      <p>Hacked clients and duping get you banned. If you think someone is cheating, use <span class="mc">/report</span>.</p>
-    </section>
-
-    <section class="guide-sec" id="no-build" aria-labelledby="no-build-title">
-      <h2 id="no-build-title">No build zones</h2>
-      <p>Near some places you cannot break blocks, place blocks, use buckets or light fires. The message tells you how many blocks further out to go.</p>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th scope="col">Around</th><th scope="col" class="num">No build radius</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Spawn</th><td class="num">1,000 blocks</td></tr>
-            <tr><th scope="row">PvP Arena</th><td class="num">1,000 blocks</td></tr>
-            <tr><th scope="row">Duel arena</th><td class="num">1,000 blocks</td></tr>
-            <tr><th scope="row">Freeplay and the KOTH hill</th><td class="num">250 blocks</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p>You also cannot set a home inside any of these zones. Spawn and the arenas are about 100,000 blocks from the centre of the world, so you will not meet these zones while you are out exploring.</p>
-    </section>
-
-    <section class="guide-sec" id="lag-clear" aria-labelledby="lag-clear-title">
-      <h2 id="lag-clear-title">Lag clear</h2>
-      <p>Every <strong>20 minutes</strong> the server clears out clutter so it stays smooth. You get a warning at 30, 15 and 5 seconds.</p>
-      <div class="split">
-        <div>
-          <p>It removes, in all three dimensions:</p>
-          <ul class="bullets">
-            <li>Dropped items, including dropped Heart items</li>
-            <li>XP orbs, arrows and tridents</li>
-            <li>Hostile mobs that have no name tag</li>
-            <li>Some farm animals: bats, chickens, cows, mooshrooms, pigs, polar bears and sheep</li>
+        <aside class="tldr" data-pop aria-labelledby="tldr-title">
+          <h2 id="tldr-title">In short</h2>
+          <ul>
+            <li>The Overworld border is <strong>15,000 blocks</strong> from the centre in each direction.</li>
+            <li><strong>Nothing outside spawn and the arenas is protected.</strong> There are no land claims, so hide your base and keep valuables in a vault.</li>
+            <li>You cannot build within <strong>1,000 blocks</strong> of spawn or the arenas, or within <strong>250 blocks</strong> of Freeplay.</li>
+            <li>Every <strong>20 minutes</strong> the server clears dropped items, XP orbs and some mobs. Pick up what you need first.</li>
+            <li>Night is skipped when <strong>3 players</strong> are asleep.</li>
+            <li>A chunk holds at most <strong>16</strong> boats and minecarts, and a huge TNT chain is stopped part way.</li>
           </ul>
-        </div>
-        <dl class="facts">
-          <dt>How often</dt><dd>Every <b>20 minutes</b></dd>
-          <dt>Warnings</dt><dd><b>30</b>, <b>15</b> and <b>5</b> seconds</dd>
-          <dt>Extra clears</dt><dd>If the server gets overloaded with mobs or items</dd>
-        </dl>
+        </aside>
+
+        <section class="guide-sec" id="border" aria-labelledby="border-title">
+          <h2 id="border-title">World border</h2>
+          <p>Each dimension has a square border centred on 0, 0. The numbers below are how far the border is from the centre along each axis.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th scope="col">Dimension</th><th scope="col" class="num">Border</th><th scope="col">Size</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Overworld</th><td class="num">15,000</td><td>A 30,000 by 30,000 square</td></tr>
+                <tr><th scope="row">Nether</th><td class="num">1,875</td><td>The Overworld border divided by 8</td></tr>
+                <tr><th scope="row">The End</th><td class="num">10,000</td><td>A 20,000 by 20,000 square</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ol class="steps">
+            <li><strong>100 blocks out</strong>You get a warning: "You are approaching the world border!"</li>
+            <li><strong>50 blocks out</strong>Red particles show where the edge is.</li>
+            <li><strong>At the border</strong>You are pushed back 5 blocks inside, and staff are told.</li>
+          </ol>
+          <p>You cannot set a home on or past the border, and neither can a faction. Staff can change the border sizes, so these are the current values.</p>
+        </section>
+
+        <section class="guide-sec" id="dimensions" aria-labelledby="dimensions-title">
+          <h2 id="dimensions-title">Nether and End</h2>
+          <p>Both are ordinary survival dimensions with no extra rules beyond the border. You can walk in through a portal, or jump straight in with <span class="mc">/wild</span>, which asks which dimension you want.</p>
+          <div class="note note--tip"><img class="glyph glyph--1" src="../media/icons/glyph/warps.png" alt="" /><p class="note__label">Tip</p><p>The Nether border is much smaller than the Overworld one, so travel there covers less ground. A random Nether teleport lands you 250 to 1,800 blocks out on each axis.</p></div>
+          <p>There is a safe hub in the Nether where PvP is off and no mobs spawn. See <a href="spawn.html#places">Spawn map</a> for the other safe places.</p>
+        </section>
+
+        <section class="guide-sec" id="protection" aria-labelledby="protection-title">
+          <h2 id="protection-title">No land claims</h2>
+          <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Nothing out there is protected</p><p>CrabSMP has no land claims. Factions do not claim land either. Anyone who finds your base can break into it and take what is inside.</p></div>
+          <p>Only spawn, the arenas and the Nether hub are protected. Everywhere else is fair game, so plan for it:</p>
+          <ul class="bullets">
+            <li>Build far from spawn and from the paths other players take. Random teleports scatter people across the whole map.</li>
+            <li>Keep your best items in a vault or your ender chest instead of a chest at home. Without CrabExtra, <span class="mc">/echest</span> works at spawn only.</li>
+            <li>Do not carry more than you are happy to lose in a fight. Every death costs a heart. See <a href="lifesteal.html">Lifesteal</a>.</li>
+            <li>Play with a faction. Faction members cannot hurt each other. See <a href="factions.html">Factions</a>.</li>
+            <li>Do not tell strangers where you live. Set a <a href="teleports.html#homes">home</a> so you can get back without a map.</li>
+          </ul>
+          <p>Hacked clients and duping get you banned. If you think someone is cheating, use <span class="mc">/report</span>.</p>
+        </section>
+
+        <section class="guide-sec" id="no-build" aria-labelledby="no-build-title">
+          <h2 id="no-build-title">No build zones</h2>
+          <p>Near some places you cannot break blocks, place blocks, use buckets or light fires. The message tells you how many blocks further out to go.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th scope="col">Around</th><th scope="col" class="num">No build radius</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Spawn</th><td class="num">1,000 blocks</td></tr>
+                <tr><th scope="row">PvP Arena</th><td class="num">1,000 blocks</td></tr>
+                <tr><th scope="row">Duel arena</th><td class="num">1,000 blocks</td></tr>
+                <tr><th scope="row">Freeplay and the KOTH hill</th><td class="num">250 blocks</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>You also cannot set a home inside any of these zones. Spawn and the arenas are about 100,000 blocks from the centre of the world, so you will not meet these zones while you are out exploring.</p>
+        </section>
+
+        <section class="guide-sec" id="lag-clear" aria-labelledby="lag-clear-title">
+          <h2 id="lag-clear-title">Lag clear</h2>
+          <p>Every <strong>20 minutes</strong> the server clears out clutter so it stays smooth. You get a warning at 30, 15 and 5 seconds.</p>
+          <div class="split">
+            <div>
+              <p>It removes, in all three dimensions:</p>
+              <ul class="bullets">
+                <li>Dropped items, including dropped Heart items</li>
+                <li>XP orbs, arrows and tridents</li>
+                <li>Hostile mobs that have no name tag</li>
+                <li>Some farm animals: bats, chickens, cows, mooshrooms, pigs, polar bears and sheep</li>
+              </ul>
+            </div>
+            <dl class="facts">
+              <dt>How often</dt><dd>Every <b>20 minutes</b></dd>
+              <dt>Warnings</dt><dd><b>30</b>, <b>15</b> and <b>5</b> seconds</dd>
+              <dt>Extra clears</dt><dd>If the server gets overloaded with mobs or items</dd>
+            </dl>
+          </div>
+          <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Do not leave loot on the ground</p><p>Anything dropped is gone at the next clear. Pick up your items when you see the warning. Farm animals can be cleared too, so do not rely on a large herd standing around.</p></div>
+        </section>
+
+        <section class="guide-sec" id="sleeping" aria-labelledby="sleeping-title">
+          <h2 id="sleeping-title">Sleeping</h2>
+          <p>You do not need everyone in bed. Night is skipped as soon as <strong>3 players</strong> in the Overworld are asleep. If fewer than 3 players are online, everyone online has to sleep.</p>
+        </section>
+
+        <section class="guide-sec" id="mobs" aria-labelledby="mobs-title">
+          <h2 id="mobs-title">Mob stacking</h2>
+          <p>Mobs of the same type in one chunk are merged into stacks of up to <strong>20</strong>. Killing a stack drops the items of every mob in it, but only one mob's worth of XP. Named mobs, tamed pets, villagers, wandering traders and golems are never stacked.</p>
+        </section>
+
+        <section class="guide-sec" id="limits" aria-labelledby="limits-title">
+          <h2 id="limits-title">Limits</h2>
+          <p>A few caps stop one spot from slowing the server down for everyone.</p>
+          <div class="split">
+            <ul class="bullets">
+              <li><strong>Boats and minecarts.</strong> A chunk holds at most 16. Placing another is refused, and a new empty one over the cap is removed; a minecart drops back as an item. Ones with items inside are never removed.</li>
+              <li><strong>TNT chains.</strong> If more than 16 TNT blocks or TNT minecarts go off within 5 seconds in the same small area, the next explosions stop lighting more TNT. Past 48 they are cancelled, and players nearby are told the chain was stopped.</li>
+              <li><strong>Mobs.</strong> New mobs stop spawning in a chunk that already has 30. Villagers, golems, pets, horses and bosses do not count.</li>
+              <li><strong>Projectiles.</strong> A chunk holds at most 200 flying arrows, snowballs, eggs, thrown potions, XP bottles, small fireballs and wind charges.</li>
+            </ul>
+            <dl class="facts">
+              <dt>Boats and minecarts</dt><dd><b>16</b> per chunk</dd>
+              <dt>TNT chain</dt><dd>Stopped after <b>16</b></dd>
+              <dt>Mobs</dt><dd><b>30</b> per chunk</dd>
+              <dt>Projectiles</dt><dd><b>200</b> per chunk</dd>
+            </dl>
+          </div>
+        </section>
+
+        <section class="guide-sec" id="spawn-away" aria-labelledby="spawn-away-title">
+          <h2 id="spawn-away-title">Spawn is far away</h2>
+          <p>Spawn is about 100,000 blocks from the centre of the world, well past the border, so you cannot walk back to it from your base. Use <span class="mc">/spawn</span> or the MENU item, then Warps. If you walk to within 400 blocks of the centre of the Overworld, you are sent to spawn.</p>
+          <p>Because you cannot return on foot, set a <a href="teleports.html#homes">home</a> before you go to spawn. Rejoining the server also puts you at spawn by default, and the <span class="mc">/wild</span> menu is the quickest way back out.</p>
+          <div class="note note--info"><img class="glyph glyph--1" src="../media/icons/glyph/compass.png" alt="" /><p class="note__label">See also</p><p><a href="spawn.html">Spawn map</a> lists everything at spawn and the other places you can warp to.</p></div>
+        </section>
+
+        <aside class="help-box" aria-labelledby="help-title">
+          <div>
+            <h2 id="help-title">Still stuck?</h2>
+            <p>Ask in the Discord and someone will point you the right way.</p>
+          </div>
+          <div class="help-box__actions">
+            <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+        </aside>
+
+        <nav class="pager" aria-label="More guides" data-pager></nav>
+
       </div>
-      <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Do not leave loot on the ground</p><p>Anything dropped is gone at the next clear. Pick up your items when you see the warning. Farm animals can be cleared too, so do not rely on a large herd standing around.</p></div>
-    </section>
-
-    <section class="guide-sec" id="sleeping" aria-labelledby="sleeping-title">
-      <h2 id="sleeping-title">Sleeping</h2>
-      <p>You do not need everyone in bed. Night is skipped as soon as <strong>3 players</strong> in the Overworld are asleep. If fewer than 3 players are online, everyone online has to sleep.</p>
-    </section>
-
-    <section class="guide-sec" id="mobs" aria-labelledby="mobs-title">
-      <h2 id="mobs-title">Mob stacking</h2>
-      <p>Mobs of the same type in one chunk are merged into stacks of up to <strong>20</strong>. Killing a stack drops the items of every mob in it, but only one mob's worth of XP. Named mobs, tamed pets, villagers, wandering traders and golems are never stacked.</p>
-    </section>
-
-    <section class="guide-sec" id="spawn-away" aria-labelledby="spawn-away-title">
-      <h2 id="spawn-away-title">Spawn is far away</h2>
-      <p>Spawn is about 100,000 blocks from the centre of the world, well past the border, so you cannot walk back to it from your base. Use <span class="mc">/spawn</span> or the MENU item, then Warps. If you walk to within 400 blocks of the centre of the Overworld, you are sent to spawn.</p>
-      <p>Because you cannot return on foot, set a <a href="teleports.html#homes">home</a> before you go to spawn. Rejoining the server also puts you at spawn by default, and the <span class="mc">/wild</span> menu is the quickest way back out.</p>
-      <div class="note note--info"><img class="glyph glyph--1" src="../media/icons/glyph/compass.png" alt="" /><p class="note__label">See also</p><p><a href="spawn.html">Spawn map</a> lists everything at spawn and the other places you can warp to.</p></div>
-    </section>
-
-    <aside class="help-box" aria-labelledby="help-title">
-      <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/discord.png" alt="" /></span>
-      <div>
-        <h2 id="help-title">Still stuck?</h2>
-        <p>Ask in the Discord and someone will point you the right way.</p>
-      </div>
-      <div class="help-box__actions">
-        <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </div>
-    </aside>
-
-    <nav class="pager" aria-label="More guides" data-pager></nav>
-
+    </article>
   </div>
 </main>
 

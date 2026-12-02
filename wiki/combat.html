@@ -83,165 +83,237 @@
 
 <main id="main">
 
-  <header class="guide-hero">
-    <div class="guide-hero__bg" aria-hidden="true"></div>
-    <div class="shell shell--guide">
-      <nav class="crumbs" aria-label="Breadcrumb" data-enter>
-        <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Survival</span>
-      </nav>
-      <div class="guide-hero__head" data-enter>
-        <span class="icon-slot icon-slot--lg"><img class="glyph glyph--3" src="../media/icons/glyph/sword.png" alt="" /></span>
-        <div>
+  <div class="shell shell--wide docs">
+    <aside class="docs__side">
+      <nav class="wiki-nav" aria-label="All guides" data-wiki-nav></nav>
+    </aside>
+    <article class="docs__main">
+      <header class="guide-head" data-enter>
+        <div class="guide-head__bar">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Survival</span>
+          </nav>
+          <button class="search-key" type="button" data-search><i class="i i-search" aria-hidden="true"></i><span>Search</span><kbd class="kbd">/</kbd></button>
+        </div>
+        <div class="guide-head__title">
+          <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/sword.png" alt="" /></span>
           <h1>Combat and safe zones</h1>
-          <p class="lead">Where you can fight, where you cannot, and what a fight does to you.</p>
         </div>
-      </div>
-    </div>
-  </header>
-
-  <nav class="subnav" aria-label="On this page" data-toc data-subnav>
-    <div class="shell shell--guide subnav__track">
-      <a href="#safe">Safe zones and graces</a>
-      <a href="#pvp">Where PvP is on</a>
-      <a href="#tag">Combat tag</a>
-      <a href="#logging">Combat logging</a>
-      <a href="#deaths">After a kill</a>
-      <a href="#items">Item rules</a>
-      <a href="#pearls">Ender pearls</a>
-      <a href="#factions">Factions</a>
-    </div>
-  </nav>
-
-  <div class="shell shell--guide guide">
-
-    <aside class="tldr" data-pop aria-labelledby="tldr-title">
-      <h2 id="tldr-title">In short</h2>
-      <ul>
-        <li>Spawn is safe. Almost everywhere else is <strong>PvP</strong>, including the wild and Freeplay.</li>
-        <li>Hitting a player tags you both for <strong>20 seconds</strong>. You cannot teleport or open the menu while tagged.</li>
-        <li>Logging out while tagged <strong>drops some of your items</strong>.</li>
-        <li>A player kill in the overworld refills your health. Every player kill moves coins and drops the loser's head.</li>
-        <li>Combat is plain Bedrock combat, except that wind charges launch you higher. Faction members cannot hurt each other.</li>
-      </ul>
-    </aside>
-
-    <section class="guide-sec" id="safe" aria-labelledby="safe-title">
-      <h2 id="safe-title">Safe zones and graces</h2>
-      <p>You cannot be hurt in the places below. Graces are short windows where you cannot take damage.</p>
-      <div class="table-wrap"><table class="table">
-        <caption class="visually-hidden">Safe zones and graces</caption>
-        <thead><tr><th scope="col">Where or when</th><th scope="col">What happens</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Spawn, within 400 blocks</th><td>All damage is off.</td></tr>
-          <tr><th scope="row">Nether hub</th><td>PvP is off.</td></tr>
-          <tr><th scope="row">Freeplay safe circle, 15 blocks around the Freeplay warp</th><td>You cannot hurt anyone and nobody can hurt you.</td></tr>
-          <tr><th scope="row">First join</th><td><b>5 minutes</b> of protection. It survives logging out.</td></tr>
-          <tr><th scope="row">Rejoining in the overworld outside spawn</th><td><b>15 seconds</b> of protection.</td></tr>
-          <tr><th scope="row">After a teleport lands</th><td><b>1 second</b> of protection.</td></tr>
-          <tr><th scope="row">Arriving at the PvP Arena</th><td><b>5 seconds</b> where you cannot be hurt but can attack.</td></tr>
-          <tr><th scope="row">After a duel</th><td>A few seconds where nobody can fight.</td></tr>
-        </tbody>
-      </table></div>
-    </section>
-
-    <section class="guide-sec" id="pvp" aria-labelledby="pvp-title">
-      <h2 id="pvp-title">Where PvP is on</h2>
-      <p>PvP is on everywhere that is not listed above. That includes the wild, Freeplay outside its safe circle, the King of the Hill area and the PvP Arena. Bring only gear you can afford to lose.</p>
-      <p>Hitting a player inside spawn opens their profile, with buttons to ask for a duel or start a trade. To fight someone properly, see <a href="duels.html">duels</a>.</p>
-    </section>
-
-    <section class="guide-sec" id="tag" aria-labelledby="tag-title">
-      <h2 id="tag-title">Combat tag</h2>
-      <div class="split">
-        <div>
-          <p>When you hit another player, with a weapon or a projectile, you are both tagged. Every hit refreshes the timer. You see "You are now in combat" when it starts and "You are no longer in combat" when it ends.</p>
-          <p>It does not apply inside spawn, in the AFK zone or in a duel.</p>
+        <p class="lead">Where you can fight, where you cannot, and what a fight does to you.</p>
+      </header>
+      <nav class="subnav" aria-label="On this page" data-toc data-subnav>
+        <p class="subnav__title" aria-hidden="true">On this page</p>
+        <div class="subnav__track">
+          <a href="#safe">Safe zones and graces</a>
+          <a href="#pvp">Where PvP is on</a>
+          <a href="#java">Java combat</a>
+          <a href="#offhand">Off hand</a>
+          <a href="#tag">Combat tag</a>
+          <a href="#logging">Combat logging</a>
+          <a href="#deaths">After a kill</a>
+          <a href="#items">Item rules</a>
+          <a href="#pearls">Ender pearls</a>
+          <a href="#factions">Factions</a>
         </div>
-        <dl class="facts">
-          <dt>Length</dt><dd><b>20 seconds</b></dd>
-          <dt>Refreshed</dt><dd>On every hit</dd>
-        </dl>
+      </nav>
+      <div class="guide">
+
+        <aside class="tldr" data-pop aria-labelledby="tldr-title">
+          <h2 id="tldr-title">In short</h2>
+          <ul>
+            <li>Spawn is safe. Almost everywhere else is <strong>PvP</strong>, including the wild and Freeplay.</li>
+            <li>Hitting a player tags you both for <strong>20 seconds</strong>. You cannot teleport or open the menu while tagged.</li>
+            <li>Logging out while tagged <strong>drops some of your items</strong>.</li>
+            <li>A player kill in the overworld refills your health. Every player kill moves coins and drops the loser's head.</li>
+            <li>Combat follows <strong>Java Edition rules</strong>: every weapon recharges after a swing, shields block, and you have an off hand.</li>
+            <li>Wind charges launch you higher than normal. Faction members cannot hurt each other.</li>
+          </ul>
+        </aside>
+
+        <section class="guide-sec" id="safe" aria-labelledby="safe-title">
+          <h2 id="safe-title">Safe zones and graces</h2>
+          <p>You cannot be hurt in the places below. Graces are short windows where you cannot take damage.</p>
+          <div class="table-wrap"><table class="table">
+            <caption class="visually-hidden">Safe zones and graces</caption>
+            <thead><tr><th scope="col">Where or when</th><th scope="col">What happens</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Spawn, within 400 blocks</th><td>All damage is off.</td></tr>
+              <tr><th scope="row">Nether hub</th><td>PvP is off.</td></tr>
+              <tr><th scope="row">Freeplay safe circle, 15 blocks around the Freeplay warp</th><td>You cannot hurt anyone and nobody can hurt you.</td></tr>
+              <tr><th scope="row">First join</th><td><b>5 minutes</b> of protection. It survives logging out.</td></tr>
+              <tr><th scope="row">Rejoining in the overworld outside spawn</th><td><b>15 seconds</b> of protection.</td></tr>
+              <tr><th scope="row">After a teleport lands</th><td><b>1 second</b> of protection.</td></tr>
+              <tr><th scope="row">Arriving at the PvP Arena</th><td><b>5 seconds</b> where you cannot be hurt but can attack.</td></tr>
+              <tr><th scope="row">After a duel</th><td>A few seconds where nobody can fight.</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+
+        <section class="guide-sec" id="pvp" aria-labelledby="pvp-title">
+          <h2 id="pvp-title">Where PvP is on</h2>
+          <p>PvP is on everywhere that is not listed above. That includes the wild, Freeplay outside its safe circle, the King of the Hill area and the PvP Arena. Bring only gear you can afford to lose.</p>
+          <p>Hitting a player inside spawn opens their profile, with buttons to ask for a duel or start a trade. To fight someone properly, see <a href="duels.html">duels</a>.</p>
+        </section>
+
+        <section class="guide-sec" id="java" aria-labelledby="java-title">
+          <h2 id="java-title">Java combat</h2>
+          <p>Fights on CrabSMP use Java Edition rules instead of Bedrock's. Swords, axes, shields and maces turn into their Java versions when they reach your inventory, and keep their name, enchantments and wear.</p>
+          <h3>Attack cooldown</h3>
+          <p>After every swing your weapon has to recharge. A bar under your crosshair shows it filling; swing when it is full for full damage.</p>
+          <div class="table-wrap"><table class="table">
+            <caption class="visually-hidden">Weapon damage and recharge time</caption>
+            <thead><tr><th scope="col">Weapon</th><th scope="col" class="num">Damage</th><th scope="col" class="num">Recharge</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Wooden or golden sword</th><td class="num">4</td><td class="num">0.6 seconds</td></tr>
+              <tr><th scope="row">Stone or copper sword</th><td class="num">5</td><td class="num">0.6 seconds</td></tr>
+              <tr><th scope="row">Iron sword</th><td class="num">6</td><td class="num">0.6 seconds</td></tr>
+              <tr><th scope="row">Diamond sword</th><td class="num">7</td><td class="num">0.6 seconds</td></tr>
+              <tr><th scope="row">Netherite sword</th><td class="num">8</td><td class="num">0.6 seconds</td></tr>
+              <tr><th scope="row">Wooden or copper axe</th><td class="num">7</td><td class="num">1.25 seconds</td></tr>
+              <tr><th scope="row">Stone axe</th><td class="num">9</td><td class="num">1.25 seconds</td></tr>
+              <tr><th scope="row">Iron axe</th><td class="num">9</td><td class="num">1.1 seconds</td></tr>
+              <tr><th scope="row">Golden axe</th><td class="num">7</td><td class="num">1 second</td></tr>
+              <tr><th scope="row">Diamond axe</th><td class="num">9</td><td class="num">1 second</td></tr>
+              <tr><th scope="row">Netherite axe</th><td class="num">10</td><td class="num">1 second</td></tr>
+              <tr><th scope="row">Trident</th><td class="num">8</td><td class="num">0.9 seconds</td></tr>
+              <tr><th scope="row">Mace</th><td class="num">5</td><td class="num">1.65 seconds</td></tr>
+            </tbody>
+          </table></div>
+          <p>Damage is in health points: 2 points is one heart. Haste makes the recharge 10% shorter per level, and Mining Fatigue makes it longer.</p>
+          <ul class="bullets">
+            <li>A swing at less than 65% charge does no damage. From 30% it still knocks the target back.</li>
+            <li>Swinging again and again below 30% weakens you for a moment, so spam clicking does nothing.</li>
+            <li>Hitting the same target again within half a second does nothing and restarts your recharge.</li>
+          </ul>
+          <h3>Hit types</h3>
+          <ul class="bullets">
+            <li><b>Critical hit:</b> jump and hit on the way down for half as much damage again.</li>
+            <li><b>Sprint hit:</b> hit while sprinting to knock the target far back. Stop sprinting to earn the next one.</li>
+            <li><b>Sweep:</b> a full sword hit, when you are not sprinting or falling, also hurts whatever stands next to the target for half the damage.</li>
+          </ul>
+          <h3>Shields</h3>
+          <p>With a shield in your off hand, hold use while you have a sword, axe or mace in your hand to raise it. It blocks hits from in front of you, but not a hit from well above or below. An axe hit breaks a raised shield for 5 seconds. Turn on <button class="cmd" type="button" data-copy="/javapvp sneakshield on" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/javapvp sneakshield on</button> to raise it by sneaking instead.</p>
+          <h3>The mace</h3>
+          <p>A mace hit needs at least 60% charge. Fall 1.5 blocks or more and then hit to slam: the damage grows with the height you fell, and everything within 5 blocks is thrown outward. Wind Burst also launches you back up, and the fall before a slam does not hurt you.</p>
+          <h3>Healing</h3>
+          <p>While you have saturation, or your hunger bar is above 9, you heal one health point every half second.</p>
+          <div class="note note--tip"><img class="glyph glyph--1" src="../media/icons/glyph/sword.png" alt="" /><p class="note__label">Pick the right weapon</p><p>Swords recharge fast and sweep. Axes hit harder, recharge slowly and break shields, so keep one for an opponent who blocks.</p></div>
+        </section>
+
+        <section class="guide-sec" id="offhand" aria-labelledby="offhand-title">
+          <h2 id="offhand-title">Off hand</h2>
+          <p>Sneak twice, or type <button class="cmd" type="button" data-copy="/swap" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/swap</button>, to swap the item in your hand with your off hand. <button class="cmd" type="button" data-copy="/javapvp swap" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/javapvp swap</button> changes what does it: <span class="mc">double</span> (sneak twice), <span class="mc">five</span> (sneak five times), <span class="mc">emote</span>, or <span class="mc">off</span> to use only <button class="cmd" type="button" data-copy="/swap" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/swap</button>. The slot beside your hotbar shows what you hold there; hide it with <span class="mc">Offhand HUD</span> in <span class="mc">/settings</span>.</p>
+          <p>These can go in your off hand: a shield, a totem, food, a mace, a trident, ender pearls, snowballs, eggs, XP bottles, wind charges, buckets, cobwebs and TNT minecarts. To use one from there, hold a sword, axe or mace, or a Crab or Nexus tool, in your main hand.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">In your off hand</th><th scope="col">What using it does</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Food</th><td>Hold use to eat.</td></tr>
+              <tr><th scope="row">Pearls, snowballs, eggs, XP bottles, wind charges</th><td>Throws one. Pearls and wind charges wait 1 second between throws.</td></tr>
+              <tr><th scope="row">Water or lava bucket</th><td>Pours next to the block you aim at, up to 7 blocks away, or 18 while you are falling. Water cannot be poured in the Nether.</td></tr>
+              <tr><th scope="row">Empty bucket</th><td>Scoops up the source block you aim at.</td></tr>
+              <tr><th scope="row">Cobweb</th><td>Places it next to the block you aim at.</td></tr>
+              <tr><th scope="row">Trident</th><td>Hold use for half a second and let go to throw it. Loyalty brings it back, and only you can pick it up. With Riptide, in water or rain, it launches you instead. It cannot be thrown from the off hand during a duel.</td></tr>
+            </tbody>
+          </table></div>
+          <p>Off hand items follow the same rules as your main hand, so anything blocked in spawn or the arenas is blocked from the off hand too. Using a totem from your main hand moves it to your off hand; turn that off with <button class="cmd" type="button" data-copy="/javapvp totem off" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/javapvp totem off</button>.</p>
+        </section>
+
+        <section class="guide-sec" id="tag" aria-labelledby="tag-title">
+          <h2 id="tag-title">Combat tag</h2>
+          <div class="split">
+            <div>
+              <p>When you hit another player, with a weapon or a projectile, you are both tagged. Every hit refreshes the timer. You see "You are now in combat" when it starts and "You are no longer in combat" when it ends.</p>
+              <p>It does not apply inside spawn, in the AFK zone or in a duel.</p>
+            </div>
+            <dl class="facts">
+              <dt>Length</dt><dd><b>20 seconds</b></dd>
+              <dt>Refreshed</dt><dd>On every hit</dd>
+            </dl>
+          </div>
+          <h3>What it blocks</h3>
+          <ul class="bullets">
+            <li>Every teleport: homes, spawn, warps, the wild, TPA, /back and faction homes. A countdown already running is stopped.</li>
+            <li>Opening the menu item.</li>
+            <li>Joining the ranked duel queue.</li>
+            <li>Riding on players or being stacked on them.</li>
+          </ul>
+        </section>
+
+        <section class="guide-sec" id="logging" aria-labelledby="logging-title">
+          <h2 id="logging-title">Combat logging</h2>
+          <p>Leaving the game while tagged drops part of your inventory where you stood.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Rule</th><th scope="col">Value</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Items dropped</th><td><b>35%</b> of your droppable stacks</td></tr>
+              <tr><th scope="row">Minimum</th><td>1 stack</td></tr>
+              <tr><th scope="row">Maximum</th><td>6 stacks</td></tr>
+              <tr><th scope="row">Hearts lost</th><td>None</td></tr>
+            </tbody>
+          </table></div>
+          <p>Armour, items that are kept on death and locked slots are safe. The server announces who combat logged, and the dropped items are removed from your inventory when you rejoin.</p>
+          <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Do not log out in a fight</p><p>Anyone nearby can pick up what drops, and staff are alerted. Wait for the tag to end first.</p></div>
+        </section>
+
+        <section class="guide-sec" id="deaths" aria-labelledby="deaths-title">
+          <h2 id="deaths-title">After a kill</h2>
+          <h3>Siphon</h3>
+          <p>When you kill a player in the overworld, your health is refilled to full a moment later, and you see "You have been healed to full health for killing a player!". It works anywhere in the overworld, but not in duels, the Nether or the End.</p>
+          <h3>Death tax</h3>
+          <p>When a player kills another player and the victim has at least <span class="money">50 coins</span>, the killer takes <b>2%</b> of the victim's balance, up to <span class="money">2,500 coins</span>. A further <b>1%</b> is burned and goes to nobody.</p>
+          <h3>Player heads</h3>
+          <p>Every death outside a duel drops that player's head. Its description shows the time, the place and who or what killed them.</p>
+          <h3>Hearts</h3>
+          <p>Deaths cost a heart and kills win one. See <a href="lifesteal.html">Lifesteal and hearts</a>.</p>
+          <h3>Bounties</h3>
+          <p>You can put coins on a player's head, and whoever kills them claims it. See <a href="trading.html#bounties">bounties</a>.</p>
+        </section>
+
+        <section class="guide-sec" id="items" aria-labelledby="items-title">
+          <h2 id="items-title">Item rules</h2>
+          <ul class="bullets">
+            <li><b>Bundles</b> and <b>locator maps</b> are removed from the server.</li>
+            <li><b>Wind charges</b> are capped at 128 carried at once. Extras are taken.</li>
+            <li><b>End crystals</b>, <b>respawn anchors</b> and <b>maces</b> are allowed. An end crystal explodes as soon as it is placed, except in The End.</li>
+            <li>A <b>Riptide</b> trident can launch you once every 2 seconds, except in a duel.</li>
+            <li>A totem gives you half a second of Resistance after it saves you.</li>
+            <li>When a stronger effect replaces a weaker one of the same kind, the weaker one comes back once the stronger one runs out.</li>
+            <li>Explosions do not break blocks in the PvP Arena or the duel arena. Too much TNT going off in one place at once is stopped; see <a href="world.html#limits">The world</a>.</li>
+          </ul>
+          <h3>Wind charges</h3>
+          <p>When your wind charge bursts on a block within about 2 blocks of you, it launches you further than it does in normal Bedrock.</p>
+          <ul class="bullets">
+            <li>Throw one at your feet while looking steeply down and you are launched straight up.</li>
+            <li>Throw one while looking ahead and you dash forward and a little up. The faster you are already moving, the further the dash goes, so you can chain them.</li>
+            <li>Other players within about 2 blocks of the burst are pushed away from it and lifted.</li>
+          </ul>
+        </section>
+
+        <section class="guide-sec" id="pearls" aria-labelledby="pearls-title">
+          <h2 id="pearls-title">Ender pearls in arenas</h2>
+          <p>A thrown pearl carries your own speed, so a pearl thrown while running or jumping flies further. Switch to a wind charge within a quarter of a second of throwing a pearl and the wind charge fires after it.</p>
+          <p>In the PvP Arena and the duel arena, a pearl thrown at a wall within 3 blocks is cancelled. If a pearl would land you inside blocks or outside the arena, you are sent back to where you threw it. In an active duel, pearls are switched off.</p>
+        </section>
+
+        <section class="guide-sec" id="factions" aria-labelledby="factions-title">
+          <h2 id="factions-title">Factions</h2>
+          <p>Members of the same <a href="factions.html">faction</a> cannot hurt each other, ever.</p>
+        </section>
+
+        <aside class="help-box" aria-labelledby="help-title">
+          <div>
+            <h2 id="help-title">Cheaters</h2>
+            <p>Hacked clients and duping get you banned. If you see someone cheating, use /report or tell staff in the Discord.</p>
+          </div>
+          <div class="help-box__actions">
+            <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+        </aside>
+
+        <nav class="pager" aria-label="More guides" data-pager></nav>
+
       </div>
-      <h3>What it blocks</h3>
-      <ul class="bullets">
-        <li>Every teleport: homes, spawn, warps, the wild, TPA, /back and faction homes. A countdown already running is stopped.</li>
-        <li>Opening the menu item.</li>
-        <li>Joining the ranked duel queue.</li>
-        <li>Riding on players or being stacked on them.</li>
-      </ul>
-    </section>
-
-    <section class="guide-sec" id="logging" aria-labelledby="logging-title">
-      <h2 id="logging-title">Combat logging</h2>
-      <p>Leaving the game while tagged drops part of your inventory where you stood.</p>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Rule</th><th scope="col">Value</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Items dropped</th><td><b>35%</b> of your droppable stacks</td></tr>
-          <tr><th scope="row">Minimum</th><td>1 stack</td></tr>
-          <tr><th scope="row">Maximum</th><td>6 stacks</td></tr>
-          <tr><th scope="row">Hearts lost</th><td>None</td></tr>
-        </tbody>
-      </table></div>
-      <p>Armour, items that are kept on death and locked slots are safe. The server announces who combat logged, and the dropped items are removed from your inventory when you rejoin.</p>
-      <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Do not log out in a fight</p><p>Anyone nearby can pick up what drops, and staff are alerted. Wait for the tag to end first.</p></div>
-    </section>
-
-    <section class="guide-sec" id="deaths" aria-labelledby="deaths-title">
-      <h2 id="deaths-title">After a kill</h2>
-      <h3>Siphon</h3>
-      <p>When you kill a player in the overworld, your health is refilled to full a moment later, and you see "Siphon restored your health". It works anywhere in the overworld, but not in duels, the Nether or the End.</p>
-      <h3>Death tax</h3>
-      <p>When a player kills another player and the victim has at least <span class="money">50 coins</span>, the killer takes <b>2%</b> of the victim's balance, up to <span class="money">2,500 coins</span>. A further <b>1%</b> is burned and goes to nobody.</p>
-      <h3>Player heads</h3>
-      <p>Every death outside a duel drops that player's head. Its description shows the time, the place and who or what killed them.</p>
-      <h3>Hearts</h3>
-      <p>Deaths cost a heart and kills win one. See <a href="lifesteal.html">Lifesteal and hearts</a>.</p>
-      <h3>Bounties</h3>
-      <p>You can put coins on a player's head, and whoever kills them claims it. See <a href="trading.html#bounties">bounties</a>.</p>
-    </section>
-
-    <section class="guide-sec" id="items" aria-labelledby="items-title">
-      <h2 id="items-title">Item rules</h2>
-      <ul class="bullets">
-        <li><b>Bundles</b> and <b>locator maps</b> are removed from the server.</li>
-        <li><b>Wind charges</b> are capped at 128 carried at once. Extras are taken.</li>
-        <li><b>End crystals</b>, <b>respawn anchors</b> and <b>maces</b> are allowed.</li>
-        <li>Explosions do not break blocks in the PvP Arena or the duel arena.</li>
-      </ul>
-      <h3>Wind charges</h3>
-      <p>When your wind charge bursts on a block within about 2 blocks of you, it launches you further than it does in normal Bedrock.</p>
-      <ul class="bullets">
-        <li>Throw one at your feet while looking steeply down and you are launched straight up.</li>
-        <li>Throw one while looking ahead and you dash forward and a little up. The faster you are already moving, the further the dash goes, so you can chain them.</li>
-        <li>Other players within about 2 blocks of the burst are pushed away from it and lifted.</li>
-      </ul>
-      <p>Apart from Siphon and wind charges, combat is plain Bedrock combat, with normal Bedrock attacks and knockback.</p>
-    </section>
-
-    <section class="guide-sec" id="pearls" aria-labelledby="pearls-title">
-      <h2 id="pearls-title">Ender pearls in arenas</h2>
-      <p>In the PvP Arena and the duel arena, a pearl thrown at a wall within 3 blocks is cancelled. If a pearl would land you inside blocks or outside the arena, you are sent back to where you threw it. In an active duel, pearls are switched off.</p>
-    </section>
-
-    <section class="guide-sec" id="factions" aria-labelledby="factions-title">
-      <h2 id="factions-title">Factions</h2>
-      <p>Members of the same <a href="factions.html">faction</a> cannot hurt each other, ever.</p>
-    </section>
-
-    <aside class="help-box" aria-labelledby="help-title">
-      <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/shield.png" alt="" /></span>
-      <div>
-        <h2 id="help-title">Cheaters</h2>
-        <p>Hacked clients and duping get you banned. If you see someone cheating, use /report or tell staff in the Discord.</p>
-      </div>
-      <div class="help-box__actions">
-        <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </div>
-    </aside>
-
-    <nav class="pager" aria-label="More guides" data-pager></nav>
-
+    </article>
   </div>
 </main>
 

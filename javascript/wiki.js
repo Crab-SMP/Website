@@ -3,33 +3,33 @@
 
   var GUIDES = [
     { t: 'Getting started', u: 'getting-started.html', c: 'New players', i: 'gift', d: 'Join, your first ten minutes and what to do next.', k: 'new join first starter kit wild rtp how to play beginner' },
-    { t: 'Spawn map', u: 'spawn.html', c: 'New players', i: 'compass', d: 'Every NPC, warp and spot at spawn on one map.', k: 'map hub npc warps arena pond spawn jukebox music mailbox' },
-    { t: 'Commands', u: 'commands.html', c: 'New players', i: 'chat', d: 'Every command you can type, and what it does.', k: 'commands list help slash worth chatgames' },
-    { t: 'Rules and fair play', u: 'rules.html', c: 'New players', i: 'warning', d: 'What gets you warned, muted or banned.', k: 'rules ban mute hacking duping alts afk' },
+    { t: 'Spawn map', u: 'spawn.html', c: 'New players', i: 'compass', d: 'Every NPC, warp and spot at spawn on one map.', k: 'map hub npc warps arena pond spawn jukebox music mailbox afk low end' },
+    { t: 'Commands', u: 'commands.html', c: 'New players', i: 'chat', d: 'Every command you can type, and what it does.', k: 'commands list help slash worth chatgames tpa tpaccept tpdeny pay mail mailbox quests playtime song swap javapvp afk pvp freeplay' },
+    { t: 'Rules and fair play', u: 'rules.html', c: 'New players', i: 'warning', d: 'What gets you warned, muted or banned.', k: 'rules ban mute hacking duping alts afk translate translation language automod chat' },
     { t: 'Lifesteal and hearts', u: 'lifesteal.html', c: 'Survival', i: 'lifesteal_heart', d: 'Hearts, the 30 heart cap, dying out and revives.', k: 'hearts revive soul withdraw eliminated spectator lives' },
-    { t: 'Combat and safe zones', u: 'combat.html', c: 'Survival', i: 'sword', d: 'Where PvP is on, combat tags and combat logging.', k: 'pvp combat log tag safe zone spawn protection death tax siphon wind charge' },
-    { t: 'Homes and teleports', u: 'teleports.html', c: 'Survival', i: 'tpa', d: 'Homes, TPA, warps, /wild and /back.', k: 'home sethome tpa warp wild rtp back spawn teleport' },
-    { t: 'The world', u: 'world.html', c: 'Survival', i: 'globe', d: 'World border, the Nether, the End and build limits.', k: 'border nether end dimension build zone' },
-    { t: 'Coins and earning', u: 'money.html', c: 'Money', i: 'money', d: 'How coins work and the best ways to earn them.', k: 'money coins balance pay earn baltop' },
-    { t: 'Shop and selling', u: 'shop.html', c: 'Money', i: 'shop', d: 'Buy and sell prices for everything in /shop.', k: 'shop sell prices buy autosell worth enchantments sell value' },
-    { t: 'Trading and bounties', u: 'trading.html', c: 'Money', i: 'coins_transfer', d: 'Trades, auctions, sending coins and bounties.', k: 'trade auction ah pay bounty' },
-    { t: 'Crates and keys', u: 'crates.html', c: 'Money', i: 'key_common', d: 'Every crate, how to get keys and what is inside.', k: 'crate keys common epic mythic loot odds goodie bag' },
+    { t: 'Combat and safe zones', u: 'combat.html', c: 'Survival', i: 'sword', d: 'Java combat, the off hand, PvP zones, combat tags and logging.', k: 'pvp combat log tag safe zone spawn protection death tax siphon wind charge java cooldown offhand off hand swap shield mace crit sweep sprint pearl riptide' },
+    { t: 'Homes and teleports', u: 'teleports.html', c: 'Survival', i: 'tpa', d: 'Homes, /tpa, warps, /wild and /back.', k: 'home sethome tpa warp wild rtp back spawn teleport tpaccept tpdeny afk idle' },
+    { t: 'The world', u: 'world.html', c: 'Survival', i: 'globe', d: 'World border, the Nether, the End, build limits and caps.', k: 'border nether end dimension build zone limits boats minecarts tnt chain mob cap projectiles lag clear' },
+    { t: 'Coins and earning', u: 'money.html', c: 'Money', i: 'money', d: 'How coins work and the best ways to earn them.', k: 'money coins balance pay earn baltop cashout afk playtime mailbox' },
+    { t: 'Shop and selling', u: 'shop.html', c: 'Money', i: 'shop', d: 'Buy and sell prices for everything in /shop.', k: 'shop sell prices buy autosell worth enchantments sell value potions' },
+    { t: 'Trading and bounties', u: 'trading.html', c: 'Money', i: 'coins_transfer', d: 'Paying players, the mailbox, trades, auctions and bounties.', k: 'trade auction ah pay bounty mail mailbox send coins orders' },
+    { t: 'Crates and keys', u: 'crates.html', c: 'Money', i: 'key_common', d: 'Every crate, how to get keys and what is inside.', k: 'crate keys common epic mythic loot odds goodie bag jackpot claim' },
     { t: 'Spawners', u: 'spawners.html', c: 'Money', i: 'spawner', d: 'Smart spawners, stacking, locks and champions.', k: 'spawner stack mob drops xp champion lock bonus' },
     { t: 'Kits', u: 'kits.html', c: 'Money', i: 'closed_chest', d: 'The starter kit, the Discord Kit and the store kits.', k: 'kit starter discord store cooldown' },
     { t: 'Skills', u: 'skills.html', c: 'Progression', i: 'pickaxe', d: 'Five skills to level 30, their perks and the pet crab.', k: 'skills mining woodcutting farming combat fishing xp perk pet crab leaderboard keys' },
     { t: 'Battle pass and quests', u: 'battlepass.html', c: 'Progression', i: 'pass_star', d: '100 tiers a season and the daily quests that fill them.', k: 'battlepass bp quests daily premium tiers points season' },
-    { t: 'Fishing', u: 'fishing.html', c: 'Progression', i: 'fish', d: 'The seven rods and what the spawn pond gives.', k: 'fishing rods pond loot legendary' },
-    { t: 'Crab and Nexus gear', u: 'gear.html', c: 'Progression', i: 'crab_chestplate', d: 'Custom armour and tools, their abilities and drops.', k: 'crab nexus gear armour sword pickaxe 3x3 lightning' },
-    { t: 'Cosmetics', u: 'cosmetics.html', c: 'Progression', i: 'elytra', d: 'Wings, halos, capes, pets, voids and emotes.', k: 'cosmetics wings halo cape pet void emotes bundles' },
+    { t: 'Fishing', u: 'fishing.html', c: 'Progression', i: 'fish', d: 'The seven rods and what the spawn pond gives.', k: 'fishing rods pond loot legendary crab king nexus rod' },
+    { t: 'Crab and Nexus gear', u: 'gear.html', c: 'Progression', i: 'crab_chestplate', d: 'Custom armour and tools, their abilities and drops.', k: 'crab nexus gear armour sword pickaxe 3x3 lightning cooldown' },
+    { t: 'Cosmetics', u: 'cosmetics.html', c: 'Progression', i: 'elytra', d: 'Wings, halos, capes, pets, voids, emotes and songs.', k: 'cosmetics wings halo cape pet void emotes bundles songs song music' },
     { t: 'Plushies, heads and the podium', u: 'collectibles.html', c: 'Progression', i: 'daily_rewards', d: 'Plushies, player heads and the top three statues.', k: 'plushies heads podium leaderboard statue' },
     { t: 'Factions', u: 'factions.html', c: 'PvP and teams', i: 'clan', d: 'Make a faction, share a bank and go to war.', k: 'faction team clan bank war wager members' },
-    { t: 'Duels', u: 'duels.html', c: 'PvP and teams', i: 'duel', d: 'Duels, kits, betting, ranked and custom kits.', k: 'duel ranked elo kits bet shards custom kit arena' },
+    { t: 'Duels', u: 'duels.html', c: 'PvP and teams', i: 'duel', d: 'Duels, kits, betting, ranked and custom kits.', k: 'duel ranked elo kits bet shards custom kit arena java pvp' },
     { t: 'Events', u: 'events.html', c: 'PvP and teams', i: 'crown_gold', d: 'King of the Hill, the Fallen Knight, chat games and loot drops.', k: 'koth king of the hill boss fallen knight loot drop event chat games chatgames trivia' },
-    { t: 'Ranks and the store', u: 'ranks.html', c: 'The server', i: 'rank_crabdemon', d: 'What each rank gives and how purchases arrive.', k: 'ranks store crabplus crabextra crabdemon buy tebex purchase' },
+    { t: 'Ranks and the store', u: 'ranks.html', c: 'The server', i: 'rank_crabdemon', d: 'What each rank gives and how purchases arrive.', k: 'ranks store crabplus crabextra crabdemon buy tebex purchase song songs cashout teleport countdown' },
     { t: 'Voting', u: 'voting.html', c: 'The server', i: 'star', d: 'Where to vote and what each vote pays.', k: 'vote voting rewards sites' },
-    { t: 'Discord', u: 'discord.html', c: 'The server', i: 'discord', d: 'Link your account and what linking gives you.', k: 'discord link account verify leaderboards top players' },
-    { t: 'Getting help', u: 'help.html', c: 'The server', i: 'help', d: 'Reports, appeals, bugs and talking to staff.', k: 'help support report appeal ticket staff bug data request' },
-    { t: 'History of CrabSMP', u: 'history.html', c: 'The server', i: 'clock', d: 'From one Realm in 2022 to the server today.', k: 'history realm nexus ozz smoothie' }
+    { t: 'Discord', u: 'discord.html', c: 'The server', i: 'discord', d: 'Link your account and what linking gives you.', k: 'discord link account verify leaderboards top players translation translate language bump invite' },
+    { t: 'Getting help', u: 'help.html', c: 'The server', i: 'help', d: 'Reports, appeals, bugs and talking to staff.', k: 'help support report appeal ticket staff bug data request low end mode lag' },
+    { t: 'History of CrabSMP', u: 'history.html', c: 'The server', i: 'clock', d: 'From one Realm in 2022 to the server today.', k: 'history realm nexus ozz smoothie artemis crab-engine version' }
   ];
 
   var reduceMotion = window.matchMedia &&
@@ -71,13 +71,15 @@
     }).map(function (r) { return r.g; });
   }
 
-  function slot(icon) {
-    var s = el('span', 'icon-slot icon-slot--sm icon-slot--dark');
-    var img = el('img', 'glyph glyph--1');
+  function glyph(icon, cls) {
+    var img = el('img', cls);
     img.src = '../media/icons/glyph/' + icon + '.png';
     img.alt = '';
-    s.appendChild(img);
-    return s;
+    return img;
+  }
+
+  function currentFile() {
+    return location.pathname.split('/').pop() || 'index.html';
   }
 
   function initSearch() {
@@ -90,7 +92,7 @@
     glass.setAttribute('aria-hidden', 'true');
     var input = el('input');
     input.type = 'search';
-    input.placeholder = 'Search guides, commands, items';
+    input.placeholder = 'Search the guides';
     input.setAttribute('role', 'combobox');
     input.setAttribute('aria-expanded', 'true');
     input.setAttribute('aria-controls', 'search-list');
@@ -133,7 +135,7 @@
         a.href = g.u;
         a.id = 'search-opt-' + i;
         a.setAttribute('role', 'option');
-        a.appendChild(slot(g.i));
+        a.appendChild(glyph(g.i, 'glyph'));
         a.appendChild(el('strong', '', g.t));
         a.appendChild(el('span', '', g.d));
         a.appendChild(el('em', '', g.c));
@@ -266,7 +268,7 @@
 
     function place() {
       var on = $('a[aria-current]', track);
-      if (!on) { mark.style.opacity = '0'; return; }
+      if (!on || getComputedStyle(track).flexDirection === 'column') { mark.style.opacity = '0'; return; }
       var x = on.offsetLeft + (on === links[0] ? 0 : 14);
       var w = on.offsetWidth - (on === links[0] ? 14 : 28);
       mark.style.opacity = '1';
@@ -284,10 +286,46 @@
     place();
   }
 
+  function initWikiNav() {
+    var nav = $('[data-wiki-nav]');
+    if (!nav) return;
+    var file = currentFile();
+    var home = el('a', 'wiki-nav__home');
+    home.href = 'index.html';
+    home.appendChild(glyph('book', 'glyph glyph--1'));
+    home.appendChild(document.createTextNode('Wiki home'));
+    nav.appendChild(home);
+    var list = null;
+    var group = '';
+    var here = null;
+    GUIDES.forEach(function (g) {
+      if (g.c !== group) {
+        group = g.c;
+        nav.appendChild(el('h2', '', group));
+        list = el('ul');
+        nav.appendChild(list);
+      }
+      var a = el('a');
+      a.href = g.u;
+      a.appendChild(glyph(g.i, 'glyph glyph--1'));
+      a.appendChild(document.createTextNode(g.t));
+      if (g.u === file) {
+        a.setAttribute('aria-current', 'page');
+        here = a;
+      }
+      var li = el('li');
+      li.appendChild(a);
+      list.appendChild(li);
+    });
+    if (here && nav.clientHeight) {
+      nav.scrollTop = here.offsetTop - nav.clientHeight / 2;
+    }
+  }
+
   function initPager() {
     var box = $('[data-pager]');
     if (!box || !GUIDES.length) return;
-    var file = location.pathname.split('/').pop() || 'index.html';
+    var file = currentFile();
     var at = -1;
     GUIDES.forEach(function (g, i) { if (g.u === file) at = i; });
     if (at === -1) return;
@@ -314,6 +352,7 @@
     initFinder();
     initTableFilters();
     initDeal();
+    initWikiNav();
     initSubnav();
     initPager();
   }

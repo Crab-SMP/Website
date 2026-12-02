@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>CrabSMP Wiki | Homes and teleports</title>
-  <meta name="description" content="Teleport rules on CrabSMP: spawn, the wild, homes and slot prices, TPA from the menu, /back and the warps menu." />
+  <meta name="description" content="Teleport rules on CrabSMP: spawn, the wild, homes and slot prices, /tpa requests, /back and the warps menu." />
   <meta name="author" content="CrabSMP" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#100f12" />
@@ -83,175 +83,185 @@
 
 <main id="main">
 
-  <header class="guide-hero">
-    <div class="guide-hero__bg" aria-hidden="true"></div>
-    <div class="shell shell--guide">
-      <nav class="crumbs" aria-label="Breadcrumb" data-enter>
-        <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Survival</span>
-      </nav>
-      <div class="guide-hero__head" data-enter>
-        <span class="icon-slot icon-slot--lg"><img class="glyph glyph--3" src="../media/icons/glyph/tpa.png" alt="" /></span>
-        <div>
+  <div class="shell shell--wide docs">
+    <aside class="docs__side">
+      <nav class="wiki-nav" aria-label="All guides" data-wiki-nav></nav>
+    </aside>
+    <article class="docs__main">
+      <header class="guide-head" data-enter>
+        <div class="guide-head__bar">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>Survival</span>
+          </nav>
+          <button class="search-key" type="button" data-search><i class="i i-search" aria-hidden="true"></i><span>Search</span><kbd class="kbd">/</kbd></button>
+        </div>
+        <div class="guide-head__title">
+          <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/tpa.png" alt="" /></span>
           <h1>Homes and teleports</h1>
-          <p class="lead">Get around the world: spawn, the wild, homes, TPA and warps.</p>
         </div>
-      </div>
-    </div>
-  </header>
+        <p class="lead">Get around the world: spawn, the wild, homes, TPA and warps.</p>
+      </header>
+      <nav class="subnav" aria-label="On this page" data-toc data-subnav>
+        <p class="subnav__title" aria-hidden="true">On this page</p>
+        <div class="subnav__track">
+          <a href="#rules">Rules</a>
+          <a href="#spawn">Spawn</a>
+          <a href="#wild">The wild</a>
+          <a href="#homes">Homes</a>
+          <a href="#tpa">TPA</a>
+          <a href="#back">Back</a>
+          <a href="#warps">Warps menu</a>
+        </div>
+      </nav>
+      <div class="guide">
 
-  <nav class="subnav" aria-label="On this page" data-toc data-subnav>
-    <div class="shell shell--guide subnav__track">
-      <a href="#rules">Rules</a>
-      <a href="#spawn">Spawn</a>
-      <a href="#wild">The wild</a>
-      <a href="#homes">Homes</a>
-      <a href="#tpa">TPA</a>
-      <a href="#back">Back</a>
-      <a href="#warps">Warps menu</a>
-    </div>
-  </nav>
-
-  <div class="shell shell--guide guide">
-
-    <aside class="tldr" data-pop aria-labelledby="tldr-title">
-      <h2 id="tldr-title">In short</h2>
-      <ul>
-        <li>Every teleport takes <strong>3 seconds</strong>, costs nothing and is cancelled if you move. <a href="ranks.html">Ranked players</a> teleport straight away.</li>
-        <li>You cannot teleport while in combat.</li>
-        <li><button class="cmd" type="button" data-copy="/spawn" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/spawn</button> takes you to spawn; <button class="cmd" type="button" data-copy="/wild" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/wild</button> sends you to a random spot in any dimension.</li>
-        <li>Everyone gets <strong>1 home</strong> and can buy up to 4 more. Crab ranks get many more.</li>
-        <li>There is no /tpa command. Send requests from the menu.</li>
-        <li><button class="cmd" type="button" data-copy="/back" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/back</button> needs CrabExtra or CrabDemon.</li>
-      </ul>
-    </aside>
-
-    <section class="guide-sec" id="rules" aria-labelledby="rules-title">
-      <h2 id="rules-title">Rules for every teleport</h2>
-      <div class="split">
-        <div>
-          <p>Homes, spawn, warps, the wild, TPA and /back all follow the same rules. A black fade covers the jump.</p>
-          <ul class="bullets">
-            <li>Moving during the countdown cancels it. CrabPlus, CrabExtra and CrabDemon skip the countdown.</li>
-            <li>It is blocked while you are in combat, checked at the start and every second after, and during a duel.</li>
-            <li>After you land, you cannot be hurt for 1 second, or 3 seconds after a random teleport.</li>
+        <aside class="tldr" data-pop aria-labelledby="tldr-title">
+          <h2 id="tldr-title">In short</h2>
+          <ul>
+            <li>Every teleport takes <strong>3 seconds</strong>, costs nothing and is cancelled if you move. <a href="ranks.html">Ranked players</a> teleport straight away.</li>
+            <li>You cannot teleport while in combat.</li>
+            <li><button class="cmd" type="button" data-copy="/spawn" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/spawn</button> takes you to spawn; <button class="cmd" type="button" data-copy="/wild" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/wild</button> sends you to a random spot in any dimension.</li>
+            <li>Everyone gets <strong>1 home</strong> and can buy up to 4 more. Crab ranks get many more.</li>
+            <li><button class="cmd" type="button" data-copy="/tpa" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/tpa</button> asks to teleport to a player. Requests are also in the menu.</li>
+            <li><button class="cmd" type="button" data-copy="/back" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/back</button> needs CrabExtra or CrabDemon.</li>
+            <li>Idle for <strong>10 minutes</strong> outside spawn and you are moved to the AFK Zone.</li>
           </ul>
-        </div>
-        <dl class="facts">
-          <dt>Countdown</dt><dd><b>3 seconds</b>, none with a rank</dd>
-          <dt>Cost</dt><dd>Free</dd>
-          <dt>Landing protection</dt><dd><b>1 second</b>, <b>3</b> after <span class="mc">/wild</span></dd>
-        </dl>
+        </aside>
+
+        <section class="guide-sec" id="rules" aria-labelledby="rules-title">
+          <h2 id="rules-title">Rules for every teleport</h2>
+          <div class="split">
+            <div>
+              <p>Homes, spawn, warps, the wild, TPA and /back all follow the same rules. A black fade covers the jump.</p>
+              <ul class="bullets">
+                <li>Moving during the countdown cancels it. CrabPlus, CrabExtra and CrabDemon skip the countdown.</li>
+                <li>It is blocked while you are in combat, checked at the start and every second after, and during a duel.</li>
+                <li>After you land, you cannot be hurt for 1 second, or 3 seconds after a random teleport.</li>
+              </ul>
+            </div>
+            <dl class="facts">
+              <dt>Countdown</dt><dd><b>3 seconds</b>, none with a rank</dd>
+              <dt>Cost</dt><dd>Free</dd>
+              <dt>Landing protection</dt><dd><b>1 second</b>, <b>3</b> after <span class="mc">/wild</span></dd>
+            </dl>
+          </div>
+        </section>
+
+        <section class="guide-sec" id="spawn" aria-labelledby="spawn-title">
+          <h2 id="spawn-title">Spawn</h2>
+          <p>Use <button class="cmd" type="button" data-copy="/spawn" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/spawn</button> or <button class="cmd" type="button" data-copy="/hub" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/hub</button> to go to spawn. It is free and has no cooldown.</p>
+          <p>The Server Spawn button in the warps menu asks you to confirm first. Set a home before you go if you want to come back, because staff will not teleport you back to where you were.</p>
+        </section>
+
+        <section class="guide-sec" id="wild" aria-labelledby="wild-title">
+          <h2 id="wild-title">The wild</h2>
+          <p><button class="cmd" type="button" data-copy="/wild" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/wild</button> and <button class="cmd" type="button" data-copy="/rtp" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/rtp</button> open the same menu: Overworld, Nether or The End, each with a live player count.</p>
+          <div class="table-wrap"><table class="table">
+            <caption class="visually-hidden">Random teleport ranges</caption>
+            <thead><tr><th scope="col">Dimension</th><th scope="col">Distance from the centre, each direction</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Overworld</th><td>500 to 14,900 blocks</td></tr>
+              <tr><th scope="row">Nether</th><td>250 to 1,800 blocks</td></tr>
+              <tr><th scope="row">The End</th><td>1,000 to 8,000 blocks</td></tr>
+            </tbody>
+          </table></div>
+          <p>The server finds safe ground before it moves you, so you land straight on it.</p>
+          <ul class="bullets">
+            <li><b>Overworld:</b> solid ground with two blocks of space above you, never in water or lava, or on leaves or blocks that hurt.</li>
+            <li><b>Nether:</b> solid ground with room to stand, never next to lava.</li>
+            <li><b>The End:</b> solid ground, never over the void.</li>
+          </ul>
+          <p>If no safe spot turns up, you stay where you are and your cooldown is not used, so try again in a moment. In the Nether you are taken to the Nether hub instead.</p>
+          <h3>Cooldown</h3>
+          <p>Without a rank you wait <b>120 seconds</b> between random teleports, and the wait resets when you log out. <a href="ranks.html">CrabPlus, CrabExtra and CrabDemon</a> have no cooldown.</p>
+        </section>
+
+        <section class="guide-sec" id="homes" aria-labelledby="homes-title">
+          <h2 id="homes-title">Homes</h2>
+          <p>Set a home with <button class="cmd" type="button" data-copy="/sethome" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/sethome</button>, go to one with <button class="cmd" type="button" data-copy="/home" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/home</button>, and remove one with <button class="cmd" type="button" data-copy="/delhome" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/delhome</button>. Run any of them without a name, or use <button class="cmd" type="button" data-copy="/homes" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/homes</button>, to open the homes menu.</p>
+          <p>Names cannot contain spaces and must be unique.</p>
+          <div class="table-wrap"><table class="table">
+            <caption class="visually-hidden">Homes by rank</caption>
+            <thead><tr><th scope="col">Rank</th><th scope="col" class="num">Free homes</th><th scope="col" class="num">Buyable slots</th><th scope="col" class="num">Most you can have</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Member</th><td class="num">1</td><td class="num">4</td><td class="num">5</td></tr>
+              <tr><th scope="row"><span class="item"><img src="../media/icons/glyph/rank_crabplus.png" alt="" />CrabPlus</span></th><td class="num">11</td><td class="num">4</td><td class="num">15</td></tr>
+              <tr><th scope="row"><span class="item"><img src="../media/icons/glyph/rank_crabextra.png" alt="" />CrabExtra</span></th><td class="num">11</td><td class="num">4</td><td class="num">15</td></tr>
+              <tr><th scope="row"><span class="item"><img src="../media/icons/glyph/rank_crabdemon.png" alt="" />CrabDemon</span></th><td class="num">26</td><td class="num">4</td><td class="num">30</td></tr>
+            </tbody>
+          </table></div>
+          <h3>Extra slots</h3>
+          <p>Buy extra slots from the homes menu, in this order.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Slot</th><th scope="col" class="num">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">First</th><td class="num"><span class="money">1,000 coins</span></td></tr>
+              <tr><th scope="row">Second</th><td class="num"><span class="money">2,000 coins</span></td></tr>
+              <tr><th scope="row">Third</th><td class="num"><span class="money">3,000 coins</span></td></tr>
+              <tr><th scope="row">Fourth</th><td class="num"><span class="money">4,000 coins</span></td></tr>
+            </tbody>
+          </table></div>
+          <h3>Where you cannot set a home</h3>
+          <ul class="bullets">
+            <li>Within 250 blocks of Freeplay.</li>
+            <li>Inside the no build area: 1,000 blocks around spawn, the PvP Arena and the duel arena.</li>
+            <li>On or past the world border.</li>
+          </ul>
+          <div class="note note--tip"><img class="glyph glyph--1" src="../media/icons/glyph/compass.png" alt="" /><p class="note__label">Before a fight</p><p>Home teleports are blocked in combat, so set a home before you head somewhere dangerous.</p></div>
+        </section>
+
+        <section class="guide-sec" id="tpa" aria-labelledby="tpa-title">
+          <h2 id="tpa-title">TPA</h2>
+          <p>Type <button class="cmd" type="button" data-copy="/tpa" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/tpa</button> with a player's name to ask to teleport to them, or on its own to pick from a list of everyone online. You can only teleport to a player, not bring them to you.</p>
+          <p>The player who was asked answers with <button class="cmd" type="button" data-copy="/tpaccept" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/tpaccept</button> or <button class="cmd" type="button" data-copy="/tpdeny" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/tpdeny</button>. On their own these answer the newest request; add a name to answer that player's.</p>
+          <h3>From the menu</h3>
+          <p>Open the menu and choose Teleport.</p>
+          <ol class="steps">
+            <li><strong>Send</strong>Pick a player to ask.</li>
+            <li><strong>View</strong>Accept or deny requests sent to you.</li>
+            <li><strong>Cancel</strong>Withdraw a request you sent.</li>
+          </ol>
+          <p>Requests expire after 5 minutes, and you can have one pending request to each player at a time. When it is accepted, the sender teleports after the 3 second countdown, or straight away with a rank. It is blocked if either of you is in combat.</p>
+          <p>In your settings you can turn on auto accept for TPA requests, and switch the notifications and sound effects on or off.</p>
+        </section>
+
+        <section class="guide-sec" id="back" aria-labelledby="back-title">
+          <h2 id="back-title">Back</h2>
+          <p><button class="cmd" type="button" data-copy="/back" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/back</button> takes you to where you last died, or where you last used a faction home teleport. It needs the <a href="ranks.html">CrabExtra</a> or CrabDemon rank.</p>
+          <p>The saved point is lost when you log out. Using /back swaps the point, so using it twice takes you back again.</p>
+          <h3>Moved for being idle</h3>
+          <p>If you do not move, look around or chat for <b>10 minutes</b>, you are taken to the AFK Zone. You get a warning a minute before, and doing any of those stops it. It never happens at spawn, in combat, in a duel or in creative mode.</p>
+          <p>After an idle move, anyone can use <button class="cmd" type="button" data-copy="/back" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/back</button> once to return to where they were, with or without a rank.</p>
+        </section>
+
+        <section class="guide-sec" id="warps" aria-labelledby="warps-title">
+          <h2 id="warps-title">Warps menu</h2>
+          <p>Open it with <button class="cmd" type="button" data-copy="/warps" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/warps</button> or <button class="cmd" type="button" data-copy="/warpmenu" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/warpmenu</button>. Each button shows how many players are there. <button class="cmd" type="button" data-copy="/afk" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/afk</button>, <button class="cmd" type="button" data-copy="/pvp" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/pvp</button> and <button class="cmd" type="button" data-copy="/freeplay" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/freeplay</button> go straight to the matching button.</p>
+          <ul class="bullets">
+            <li><b>Server Spawn:</b> asks you to confirm first.</li>
+            <li><b>Your Homes:</b> opens your homes.</li>
+            <li><b>The Wild:</b> picks a dimension for a random teleport.</li>
+            <li><b>Freeplay and KOTH:</b> PvP is on there, so bring gear you are willing to lose.</li>
+            <li><b>PvP Area:</b> the arena or one against one duels.</li>
+            <li><b>AFK Zone:</b> asks you to confirm.</li>
+          </ul>
+        </section>
+
+        <aside class="help-box" aria-labelledby="help-title">
+          <div>
+            <h2 id="help-title">Lost or stuck?</h2>
+            <p>Ask staff in the Discord, or read how combat affects teleporting.</p>
+          </div>
+          <div class="help-box__actions">
+            <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
+            <a class="mc-btn mc-btn--sm" href="combat.html">Combat and safe zones</a>
+          </div>
+        </aside>
+
+        <nav class="pager" aria-label="More guides" data-pager></nav>
+
       </div>
-    </section>
-
-    <section class="guide-sec" id="spawn" aria-labelledby="spawn-title">
-      <h2 id="spawn-title">Spawn</h2>
-      <p>Use <button class="cmd" type="button" data-copy="/spawn" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/spawn</button> or <button class="cmd" type="button" data-copy="/hub" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/hub</button> to go to spawn. It is free and has no cooldown. It saves your /back point.</p>
-      <p>The Server Spawn button in the warps menu asks you to confirm first. Set a home before you go if you want to come back, because staff will not teleport you back to where you were.</p>
-    </section>
-
-    <section class="guide-sec" id="wild" aria-labelledby="wild-title">
-      <h2 id="wild-title">The wild</h2>
-      <p><button class="cmd" type="button" data-copy="/wild" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/wild</button> and <button class="cmd" type="button" data-copy="/rtp" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/rtp</button> open the same menu: Overworld, Nether or The End, each with a live player count.</p>
-      <div class="table-wrap"><table class="table">
-        <caption class="visually-hidden">Random teleport ranges</caption>
-        <thead><tr><th scope="col">Dimension</th><th scope="col">Distance from the centre, each direction</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Overworld</th><td>500 to 14,900 blocks</td></tr>
-          <tr><th scope="row">Nether</th><td>250 to 1,800 blocks</td></tr>
-          <tr><th scope="row">The End</th><td>1,000 to 8,000 blocks</td></tr>
-        </tbody>
-      </table></div>
-      <p>The server finds safe ground before it moves you, so you land straight on it.</p>
-      <ul class="bullets">
-        <li><b>Overworld:</b> solid ground with two blocks of space above you, never in water or lava, or on leaves or blocks that hurt.</li>
-        <li><b>Nether:</b> solid ground with room to stand, never next to lava.</li>
-        <li><b>The End:</b> solid ground, never over the void.</li>
-      </ul>
-      <p>If no safe spot turns up, you stay where you are and your cooldown is not used, so try again in a moment. In the Nether you are taken to the Nether hub instead.</p>
-      <h3>Cooldown</h3>
-      <p>Without a rank you wait <b>120 seconds</b> between random teleports, and the wait resets when you log out. <a href="ranks.html">CrabPlus, CrabExtra and CrabDemon</a> have no cooldown.</p>
-    </section>
-
-    <section class="guide-sec" id="homes" aria-labelledby="homes-title">
-      <h2 id="homes-title">Homes</h2>
-      <p>Set a home with <button class="cmd" type="button" data-copy="/sethome" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/sethome</button>, go to one with <button class="cmd" type="button" data-copy="/home" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/home</button>, and remove one with <button class="cmd" type="button" data-copy="/delhome" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/delhome</button>. Run any of them without a name, or use <button class="cmd" type="button" data-copy="/homes" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/homes</button>, to open the homes menu.</p>
-      <p>Names cannot contain spaces and must be unique.</p>
-      <div class="table-wrap"><table class="table">
-        <caption class="visually-hidden">Homes by rank</caption>
-        <thead><tr><th scope="col">Rank</th><th scope="col" class="num">Free homes</th><th scope="col" class="num">Buyable slots</th><th scope="col" class="num">Most you can have</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Member</th><td class="num">1</td><td class="num">4</td><td class="num">5</td></tr>
-          <tr><th scope="row"><span class="item"><img src="../media/icons/glyph/rank_crabplus.png" alt="" />CrabPlus</span></th><td class="num">11</td><td class="num">4</td><td class="num">15</td></tr>
-          <tr><th scope="row"><span class="item"><img src="../media/icons/glyph/rank_crabextra.png" alt="" />CrabExtra</span></th><td class="num">11</td><td class="num">4</td><td class="num">15</td></tr>
-          <tr><th scope="row"><span class="item"><img src="../media/icons/glyph/rank_crabdemon.png" alt="" />CrabDemon</span></th><td class="num">26</td><td class="num">4</td><td class="num">30</td></tr>
-        </tbody>
-      </table></div>
-      <h3>Extra slots</h3>
-      <p>Buy extra slots from the homes menu, in this order.</p>
-      <div class="table-wrap"><table class="table">
-        <thead><tr><th scope="col">Slot</th><th scope="col" class="num">Price</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">First</th><td class="num"><span class="money">1,000 coins</span></td></tr>
-          <tr><th scope="row">Second</th><td class="num"><span class="money">2,000 coins</span></td></tr>
-          <tr><th scope="row">Third</th><td class="num"><span class="money">3,000 coins</span></td></tr>
-          <tr><th scope="row">Fourth</th><td class="num"><span class="money">4,000 coins</span></td></tr>
-        </tbody>
-      </table></div>
-      <h3>Where you cannot set a home</h3>
-      <ul class="bullets">
-        <li>Within 250 blocks of Freeplay.</li>
-        <li>Inside the no build area: 1,000 blocks around spawn, the PvP Arena and the duel arena.</li>
-        <li>On or past the world border.</li>
-      </ul>
-      <div class="note note--tip"><img class="glyph glyph--1" src="../media/icons/glyph/compass.png" alt="" /><p class="note__label">Before a fight</p><p>Home teleports are blocked in combat, so set a home before you head somewhere dangerous.</p></div>
-    </section>
-
-    <section class="guide-sec" id="tpa" aria-labelledby="tpa-title">
-      <h2 id="tpa-title">TPA</h2>
-      <p>There is no /tpa command. Teleport requests are sent from the menu: open the menu and choose Teleport.</p>
-      <ol class="steps">
-        <li><strong>Send</strong>Pick a player to ask. You can only teleport to them, not bring them to you.</li>
-        <li><strong>View</strong>Accept or deny requests sent to you.</li>
-        <li><strong>Cancel</strong>Withdraw a request you sent.</li>
-      </ol>
-      <p>Requests expire after 5 minutes, and a player can have one pending request at a time. When it is accepted, the sender teleports after the 3 second countdown, or straight away with a rank. It is blocked if either of you is in combat.</p>
-      <p>In your settings you can turn on auto accept for TPA requests, and switch the notifications and sound effects on or off.</p>
-    </section>
-
-    <section class="guide-sec" id="back" aria-labelledby="back-title">
-      <h2 id="back-title">Back</h2>
-      <p><button class="cmd" type="button" data-copy="/back" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/back</button> takes you to where you last died, or where you last used a home, spawn or faction home teleport. It needs the <a href="ranks.html">CrabExtra</a> or CrabDemon rank.</p>
-      <p>The saved point is lost when you log out. Using /back swaps the point, so using it twice takes you back again.</p>
-    </section>
-
-    <section class="guide-sec" id="warps" aria-labelledby="warps-title">
-      <h2 id="warps-title">Warps menu</h2>
-      <p>Open it with <button class="cmd" type="button" data-copy="/warps" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/warps</button> or <button class="cmd" type="button" data-copy="/warpmenu" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/warpmenu</button>. Each button shows how many players are there.</p>
-      <ul class="bullets">
-        <li><b>Server Spawn:</b> asks you to confirm first.</li>
-        <li><b>Your Homes:</b> opens your homes.</li>
-        <li><b>The Wild:</b> picks a dimension for a random teleport.</li>
-        <li><b>Freeplay and KOTH:</b> PvP is on there, so bring gear you are willing to lose.</li>
-        <li><b>PvP Area:</b> the arena or one against one duels.</li>
-        <li><b>AFK Zone:</b> asks you to confirm.</li>
-      </ul>
-    </section>
-
-    <aside class="help-box" aria-labelledby="help-title">
-      <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/compass.png" alt="" /></span>
-      <div>
-        <h2 id="help-title">Lost or stuck?</h2>
-        <p>Ask staff in the Discord, or read how combat affects teleporting.</p>
-      </div>
-      <div class="help-box__actions">
-        <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
-        <a class="mc-btn mc-btn--sm" href="combat.html">Combat and safe zones</a>
-      </div>
-    </aside>
-
-    <nav class="pager" aria-label="More guides" data-pager></nav>
-
+    </article>
   </div>
 </main>
 

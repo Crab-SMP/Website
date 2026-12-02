@@ -83,148 +83,157 @@
 
 <main id="main">
 
-  <header class="guide-hero">
-    <div class="guide-hero__bg" aria-hidden="true"></div>
-    <div class="shell shell--guide">
-      <nav class="crumbs" aria-label="Breadcrumb" data-enter>
-        <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>The server</span>
-      </nav>
-      <div class="guide-hero__head" data-enter>
-        <span class="icon-slot icon-slot--lg"><img class="glyph glyph--3" src="../media/icons/glyph/clock.png" alt="" /></span>
-        <div>
+  <div class="shell shell--wide docs">
+    <aside class="docs__side">
+      <nav class="wiki-nav" aria-label="All guides" data-wiki-nav></nav>
+    </aside>
+    <article class="docs__main">
+      <header class="guide-head" data-enter>
+        <div class="guide-head__bar">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>The server</span>
+          </nav>
+          <button class="search-key" type="button" data-search><i class="i i-search" aria-hidden="true"></i><span>Search</span><kbd class="kbd">/</kbd></button>
+        </div>
+        <div class="guide-head__title">
+          <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/clock.png" alt="" /></span>
           <h1>History of CrabSMP</h1>
-          <p class="lead">From one Realm in 2022 to the server you play on today.</p>
         </div>
-      </div>
-    </div>
-  </header>
-
-  <nav class="subnav" aria-label="On this page" data-toc data-subnav>
-    <div class="shell shell--guide subnav__track">
-      <a href="#timeline">Timeline</a>
-      <a href="#realms">The Realm years</a>
-      <a href="#breaks">Breaks and returns</a>
-      <a href="#nexus">Nexus and back</a>
-      <a href="#owner">Who runs it</a>
-    </div>
-  </nav>
-
-  <div class="shell shell--guide guide">
-
-    <aside class="tldr" data-pop aria-labelledby="tldr-title">
-      <h2 id="tldr-title">In short</h2>
-      <ul>
-        <li>CrabSMP started in <strong>2022</strong> as a single Minecraft Realm.</li>
-        <li>It grew into <strong>two Realms</strong> that year: one lifesteal, one classic.</li>
-        <li>It closed twice, in <strong>August 2022</strong> and <strong>February 2023</strong>, and came back each time.</li>
-        <li>It has run without a break since <strong>July 2024</strong>, and went by <strong>Nexus</strong> for a few months in early 2026.</li>
-        <li>It is run by <strong>Ozz</strong>, known as Smoothie back in 2022.</li>
-      </ul>
-    </aside>
-
-    <section class="guide-sec" id="timeline" aria-labelledby="timeline-title">
-      <h2 id="timeline-title">Timeline</h2>
-      <ol class="timeline">
-        <li>
-          <time>2022</time>
-          <h3>One Realm</h3>
-          <p>CrabSMP opens as a single Minecraft Realm.</p>
-        </li>
-        <li>
-          <time>2022</time>
-          <h3>Two Realms</h3>
-          <p>As more players join, the server splits into a lifesteal Realm and a classic Realm.</p>
-        </li>
-        <li class="is-off">
-          <time datetime="2022-08">August 2022</time>
-          <h3>First closure</h3>
-          <p>CrabSMP is discontinued.</p>
-        </li>
-        <li>
-          <time datetime="2022-10">October 2022</time>
-          <h3>Back again</h3>
-          <p>CrabSMP returns after two months away.</p>
-        </li>
-        <li class="is-off">
-          <time datetime="2023-02">February 2023</time>
-          <h3>Second closure</h3>
-          <p>CrabSMP is discontinued for a second time.</p>
-        </li>
-        <li class="is-on">
-          <time datetime="2024-07">July 2024</time>
-          <h3>The return that stuck</h3>
-          <p>CrabSMP starts up again and has been online ever since.</p>
-        </li>
-        <li>
-          <time datetime="2026-01">Early 2026</time>
-          <h3>Nexus</h3>
-          <p>The server moves to its own custom engine and runs for a few months under the name Nexus.</p>
-        </li>
-        <li class="is-on">
-          <time datetime="2026-04">April 2026</time>
-          <h3>Crab again</h3>
-          <p>The name goes back to CrabSMP, and it has stayed that way: a Bedrock lifesteal server at <span class="mc">play.crabsmp.net</span>.</p>
-        </li>
-      </ol>
-    </section>
-
-    <section class="guide-sec" id="realms" aria-labelledby="realms-title">
-      <h2 id="realms-title">The Realm years</h2>
-      <p>CrabSMP began as one Minecraft Realm in 2022. Over that year the community grew enough to need a second, and the server became two Realms, each with its own way to play.</p>
-      <div class="tiles">
-        <div class="tile tile--red">
-          <img class="glyph" src="../media/icons/glyph/lifesteal_heart.png" alt="" />
-          <strong>Lifesteal Realm</strong>
-          <span>Kill a player to take a heart, die and lose one. The idea the server is built on today.</span>
+        <p class="lead">From one Realm in 2022 to the server you play on today.</p>
+      </header>
+      <nav class="subnav" aria-label="On this page" data-toc data-subnav>
+        <p class="subnav__title" aria-hidden="true">On this page</p>
+        <div class="subnav__track">
+          <a href="#timeline">Timeline</a>
+          <a href="#realms">The Realm years</a>
+          <a href="#breaks">Breaks and returns</a>
+          <a href="#nexus">Nexus and back</a>
+          <a href="#owner">Who runs it</a>
         </div>
-        <div class="tile tile--green">
-          <img class="glyph" src="../media/icons/glyph/logs.png" alt="" />
-          <strong>Classic Realm</strong>
-          <span>Vanilla CrabSMP with no lifesteal: survival with friends, nothing changed.</span>
-        </div>
+      </nav>
+      <div class="guide">
+
+        <aside class="tldr" data-pop aria-labelledby="tldr-title">
+          <h2 id="tldr-title">In short</h2>
+          <ul>
+            <li>CrabSMP started in <strong>2022</strong> as a single Minecraft Realm.</li>
+            <li>It grew into <strong>two Realms</strong> that year: one lifesteal, one classic.</li>
+            <li>It closed twice, in <strong>August 2022</strong> and <strong>February 2023</strong>, and came back each time.</li>
+            <li>It has run without a break since <strong>July 2024</strong>, and went by <strong>Nexus</strong> for a few months in early 2026.</li>
+            <li>Its engine reached version 8, named <strong>Artemis</strong>, in November 2026.</li>
+            <li>It is run by <strong>Ozz</strong>, known as Smoothie back in 2022.</li>
+          </ul>
+        </aside>
+
+        <section class="guide-sec" id="timeline" aria-labelledby="timeline-title">
+          <h2 id="timeline-title">Timeline</h2>
+          <ol class="timeline">
+            <li>
+              <time>2022</time>
+              <h3>One Realm</h3>
+              <p>CrabSMP opens as a single Minecraft Realm.</p>
+            </li>
+            <li>
+              <time>2022</time>
+              <h3>Two Realms</h3>
+              <p>As more players join, the server splits into a lifesteal Realm and a classic Realm.</p>
+            </li>
+            <li class="is-off">
+              <time datetime="2022-08">August 2022</time>
+              <h3>First closure</h3>
+              <p>CrabSMP is discontinued.</p>
+            </li>
+            <li>
+              <time datetime="2022-10">October 2022</time>
+              <h3>Back again</h3>
+              <p>CrabSMP returns after two months away.</p>
+            </li>
+            <li class="is-off">
+              <time datetime="2023-02">February 2023</time>
+              <h3>Second closure</h3>
+              <p>CrabSMP is discontinued for a second time.</p>
+            </li>
+            <li class="is-on">
+              <time datetime="2024-07">July 2024</time>
+              <h3>The return that stuck</h3>
+              <p>CrabSMP starts up again and has been online ever since.</p>
+            </li>
+            <li>
+              <time datetime="2026-01">Early 2026</time>
+              <h3>Nexus</h3>
+              <p>The server moves to its own custom engine and runs for a few months under the name Nexus.</p>
+            </li>
+            <li class="is-on">
+              <time datetime="2026-04">April 2026</time>
+              <h3>Crab again</h3>
+              <p>The name goes back to CrabSMP, and it has stayed that way: a Bedrock lifesteal server at <span class="mc">play.crabsmp.net</span>. The engine underneath becomes Crab-Engine.</p>
+            </li>
+            <li>
+              <time datetime="2026-11-29">November 2026</time>
+              <h3>Crab-Engine Artemis</h3>
+              <p>Version 8 of Crab-Engine is released under the name Artemis.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="guide-sec" id="realms" aria-labelledby="realms-title">
+          <h2 id="realms-title">The Realm years</h2>
+          <p>CrabSMP began as one Minecraft Realm in 2022. Over that year the community grew enough to need a second, and the server became two Realms, each with its own way to play.</p>
+          <div class="tiles">
+            <div class="tile tile--red">
+              <img class="glyph" src="../media/icons/glyph/lifesteal_heart.png" alt="" />
+              <strong>Lifesteal Realm</strong>
+              <span>Kill a player to take a heart, die and lose one. The idea the server is built on today.</span>
+            </div>
+            <div class="tile tile--green">
+              <img class="glyph" src="../media/icons/glyph/logs.png" alt="" />
+              <strong>Classic Realm</strong>
+              <span>Vanilla CrabSMP with no lifesteal: survival with friends, nothing changed.</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="guide-sec" id="breaks" aria-labelledby="breaks-title">
+          <h2 id="breaks-title">Breaks and returns</h2>
+          <p>CrabSMP has stopped and started more than once. It was discontinued in August 2022 and brought back in October 2022. That run lasted until February 2023, when it was discontinued again.</p>
+          <p>It started back up in July 2024, and it has been up ever since.</p>
+        </section>
+
+        <section class="guide-sec" id="nexus" aria-labelledby="nexus-title">
+          <h2 id="nexus-title">Nexus and back</h2>
+          <p>At the start of 2026 the server moved onto its own custom engine, and for a few months it went by the name Nexus. In April 2026 it changed back to CrabSMP. If you hear older players talk about Nexus, they mean this server.</p>
+          <p>You can still spot the old name in game: the top tier of custom gear is <strong>Nexus</strong> gear, one step above <strong>Crab</strong> gear.</p>
+        </section>
+
+        <section class="guide-sec" id="owner" aria-labelledby="owner-title">
+          <h2 id="owner-title">Who runs it</h2>
+          <div class="split">
+            <div>
+              <p>CrabSMP is run by Jacob, who goes by <strong>Ozz</strong> online. Back in 2022 the name was Smoothie; it changed to Ozz in 2023 and has stayed that way since. Ozz has run CrabSMP through every version of it, from the first Realm to today.</p>
+            </div>
+            <dl class="facts">
+              <dt>Owner</dt><dd><b>Ozz</b> (Jacob)</dd>
+              <dt>Known as</dt><dd>Smoothie in 2022, Ozz since 2023</dd>
+              <dt>Started</dt><dd>2022, as one Realm</dd>
+              <dt>Online since</dt><dd>July 2024</dd>
+            </dl>
+          </div>
+        </section>
+
+        <aside class="help-box" aria-labelledby="help-title">
+          <div>
+            <h2 id="help-title">Were you there?</h2>
+            <p>If you played on the old Realms, come and say hello in the Discord.</p>
+          </div>
+          <div class="help-box__actions">
+            <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+        </aside>
+
+        <nav class="pager" aria-label="More guides" data-pager></nav>
+
       </div>
-    </section>
-
-    <section class="guide-sec" id="breaks" aria-labelledby="breaks-title">
-      <h2 id="breaks-title">Breaks and returns</h2>
-      <p>CrabSMP has stopped and started more than once. It was discontinued in August 2022 and brought back in October 2022. That run lasted until February 2023, when it was discontinued again.</p>
-      <p>It started back up in July 2024, and it has been up ever since.</p>
-    </section>
-
-    <section class="guide-sec" id="nexus" aria-labelledby="nexus-title">
-      <h2 id="nexus-title">Nexus and back</h2>
-      <p>At the start of 2026 the server moved onto its own custom engine, and for a few months it went by the name Nexus. In April 2026 it changed back to CrabSMP. If you hear older players talk about Nexus, they mean this server.</p>
-      <p>You can still spot the old name in game: the top tier of custom gear is <strong>Nexus</strong> gear, one step above <strong>Crab</strong> gear.</p>
-    </section>
-
-    <section class="guide-sec" id="owner" aria-labelledby="owner-title">
-      <h2 id="owner-title">Who runs it</h2>
-      <div class="split">
-        <div>
-          <p>CrabSMP is run by Jacob, who goes by <strong>Ozz</strong> online. Back in 2022 the name was Smoothie; it changed to Ozz in 2023 and has stayed that way since. Ozz has run CrabSMP through every version of it, from the first Realm to today.</p>
-        </div>
-        <dl class="facts">
-          <dt>Owner</dt><dd><b>Ozz</b> (Jacob)</dd>
-          <dt>Known as</dt><dd>Smoothie in 2022, Ozz since 2023</dd>
-          <dt>Started</dt><dd>2022, as one Realm</dd>
-          <dt>Online since</dt><dd>July 2024</dd>
-        </dl>
-      </div>
-    </section>
-
-    <aside class="help-box" aria-labelledby="help-title">
-      <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/discord.png" alt="" /></span>
-      <div>
-        <h2 id="help-title">Were you there?</h2>
-        <p>If you played on the old Realms, come and say hello in the Discord.</p>
-      </div>
-      <div class="help-box__actions">
-        <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </div>
-    </aside>
-
-    <nav class="pager" aria-label="More guides" data-pager></nav>
-
+    </article>
   </div>
 </main>
 
