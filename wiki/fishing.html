@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>CrabSMP Wiki | Fishing</title>
-  <meta name="description" content="How fishing works on CrabSMP: the seven custom rods, shop prices, where rods come from, loot tables with chances, legendary catches and XP." />
+  <meta name="description" content="How fishing works on CrabSMP: 32 custom fish and what eating them does, the seven rods, the tide, fighting a fish, the Fishmonger, Sunken Treasure and special plushies." />
   <meta name="author" content="CrabSMP" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#100f12" />
@@ -16,7 +16,7 @@
   <meta property="og:site_name" content="CrabSMP" />
   <meta property="og:locale" content="en_GB" />
   <meta property="og:title" content="Fishing | CrabSMP Wiki" />
-  <meta property="og:description" content="The seven custom rods, their loot tables and chances, and where to get them." />
+  <meta property="og:description" content="32 custom fish to catch, eat and sell, the seven rods, the tide and the Fishmonger." />
   <meta property="og:url" content="https://crabsmp.net/wiki/fishing" />
   <meta property="og:image" content="https://crabsmp.net/media/og.jpg" />
 
@@ -99,17 +99,21 @@
           <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/fish.png" alt="" /></span>
           <h1>Fishing</h1>
         </div>
-        <p class="lead">Seven custom rods, four loot tables and a pond at spawn.</p>
+        <p class="lead">Thirty-two fish to catch, eat and sell, seven rods, and a pond at spawn.</p>
       </header>
       <nav class="subnav" aria-label="On this page" data-toc data-subnav>
         <p class="subnav__title" aria-hidden="true">On this page</p>
         <div class="subnav__track">
-          <a href="#rules">How custom fishing works</a>
+          <a href="#rules">How fishing works</a>
+          <a href="#fish">The fish</a>
           <a href="#rods">The seven rods</a>
           <a href="#get-rods">Where rods come from</a>
-          <a href="#loot">Loot tables</a>
-          <a href="#legendary">Legendary catches</a>
-          <a href="#rewards">Skill XP and battle pass points</a>
+          <a href="#tide">The tide</a>
+          <a href="#fight">Fighting a fish</a>
+          <a href="#fishmonger">The Fishmonger</a>
+          <a href="#loot">Sunken Treasure</a>
+          <a href="#plushies">Gold and Rainbow plushies</a>
+          <a href="#rewards">Skill XP</a>
         </div>
       </nav>
       <div class="guide">
@@ -117,44 +121,167 @@
         <aside class="tldr" data-pop aria-labelledby="tldr-title">
           <h2 id="tldr-title">In short</h2>
           <ul>
-            <li>Custom loot only works in the <strong>spawn pond</strong> and only with one of the <strong>seven named rods</strong>.</li>
-            <li><strong>25%</strong> of casts reel in nothing. The Coral Rod cuts that to <strong>10%</strong>.</li>
-            <li>Rods cost <strong>40,000 to 950,000 coins</strong> in the shop, or you can win them from crates and the battle pass.</li>
-            <li>Better rods use better loot tables: Tide, Gilded, Nexus and Crab King. The best prizes, such as Crab and Nexus gear, are <strong>rare catches</strong>.</li>
-            <li>Every catch gives <strong>15 Fishing XP</strong>, or <strong>100</strong> for a legendary one.</li>
+            <li>Fish the <strong>spawn pond</strong> with one of the <strong>seven named rods</strong> to catch <strong>32 custom fish</strong> in six rarities.</li>
+            <li>Every fish can be <strong>eaten</strong> for its effect, <strong>sold</strong> to the Fishmonger, traded, or handed in for a daily order.</li>
+            <li>Rare and better fish have to be <strong>fought</strong>: look up and down to keep the line's tension in the green.</li>
+            <li>The <strong>tide</strong> changes every 20 minutes and decides which fish bite best.</li>
+            <li>After <strong>600 casts</strong> in a day the good fish get rarer, and rarer again after 1,200.</li>
+            <li>The old loot is still there as <strong>Sunken Treasure</strong>, and the best rod can hook a <strong>Gold or Rainbow plushie</strong>.</li>
           </ul>
         </aside>
 
         <section class="guide-sec" id="rules" aria-labelledby="rules-title">
-          <h2 id="rules-title">How custom fishing works</h2>
-          <p>The seven custom rods only give their loot in the <b>spawn pond</b>, which is any water inside the spawn area. Fish anywhere else and the rod behaves like a normal enchanted fishing rod. A plain vanilla rod in the pond also fishes normally and gets no custom loot.</p>
-          <p>Your catch shows up in chat. Legendary catches are announced to everyone at spawn and in the Discord.</p>
+          <h2 id="rules-title">How fishing works</h2>
+          <p>The seven custom rods only catch custom fish in the <b>spawn pond</b>, which is any water inside the spawn area. Fish anywhere else and the rod behaves like a normal enchanted fishing rod. A plain vanilla rod in the pond also fishes normally.</p>
+          <p>Open the fishing menu with <button class="cmd" type="button" data-copy="/fishing" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/fishing</button> or talk to the <b>Fishmonger</b> at the pond. It sells your fish and shows the tide, your journal, the daily orders, the records and the derby.</p>
           <ul class="bullets">
-            <li>Every cast has a <b>25% chance to reel in nothing</b>. An empty reel gives no loot, no perk, no skill XP and no points. The Coral Rod cuts this to 10%, and the Fishing skill perk Steady Line cuts it by a fifth more: 20%, or 8% with the Coral Rod.</li>
+            <li>Every cast has a <b>25% chance to reel in nothing</b>. The Coral Rod cuts this to 10%, and the Fishing skill perk Steady Line cuts it by a fifth more: 20%, or 8% with the Coral Rod.</li>
+            <li>A catch is one fish. Common and Uncommon fish go straight to you. A Rare or better fish starts a <a href="#fight">fight</a>.</li>
+            <li>Your catch shows up in chat with its weight. Legendary fish are announced at spawn and in the Discord, and the Mythic to the whole server.</li>
+            <li>After <b>600 casts</b> in a day, Rare and better fish, treasure and plushies are 60% as likely. After <b>1,200 casts</b> they are 30% as likely. The count resets at midnight UTC and the fishing menu shows where you are.</li>
             <li>Rods lose durability like any tool. Unbreaking helps, and the Nexus, Abyssal and Crab King's rods also have Mending.</li>
             <li>You can rename a rod at an anvil without losing its perk.</li>
-            <li>Items and keys you catch go straight into your inventory as items. If it is full, they go to your mailbox instead; open it with <button class="cmd" type="button" data-copy="/mail" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/mail</button>. A few things cannot be mailed, such as the Soggy Boot and shulker boxes, and drop at your feet.</li>
+            <li>If your inventory is full, a catch goes to your mailbox instead; open it with <button class="cmd" type="button" data-copy="/mail" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/mail</button>.</li>
+          </ul>
+        </section>
+
+        <section class="guide-sec" id="fish" aria-labelledby="fish-title">
+          <h2 id="fish-title">The fish</h2>
+          <p>Hover over a fish to see what eating it does. Common fish are just food. Uncommon fish help you get around and level up. Rare and better fish are for fights, apart from the Golden Koi.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Rarity</th><th>Fish</th><th>Fishmonger pays</th><th>Fishing XP</th><th>Needs a fight</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Common</th><td>10</td><td><span class="money">40 coins</span></td><td>10</td><td>No</td></tr>
+              <tr><th scope="row">Uncommon</th><td>8</td><td><span class="money">150 coins</span></td><td>15</td><td>No</td></tr>
+              <tr><th scope="row">Rare</th><td>6</td><td><span class="money">1,000 coins</span></td><td>30</td><td>Yes</td></tr>
+              <tr><th scope="row">Epic</th><td>4</td><td><span class="money">6,000 coins</span></td><td>60</td><td>Yes</td></tr>
+              <tr><th scope="row">Legendary</th><td>3</td><td><span class="money">40,000 coins</span></td><td>150</td><td>Yes</td></tr>
+              <tr><th scope="row">Mythic</th><td>1</td><td><span class="money">250,000 coins</span></td><td>500</td><td>Yes</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Common fish</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Fish</th><th>Best tide</th><th>Eating it</th><th>Weight</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Pond Minnow</th><td>Any</td><td>Food only</td><td>0.02 to 0.15 kg</td></tr>
+              <tr><th scope="row">Silver Dace</th><td>Calm</td><td>Food only</td><td>0.1 to 0.6 kg</td></tr>
+              <tr><th scope="row">Reed Perch</th><td>Calm</td><td>Food only</td><td>0.2 to 1.8 kg</td></tr>
+              <tr><th scope="row">Striped Bream</th><td>Warm</td><td>Food only</td><td>0.3 to 2.5 kg</td></tr>
+              <tr><th scope="row">Sunny Roach</th><td>Warm</td><td>Food only</td><td>0.1 to 1.2 kg</td></tr>
+              <tr><th scope="row">Frost Smelt</th><td>Cold</td><td>Food only</td><td>0.05 to 0.3 kg</td></tr>
+              <tr><th scope="row">Pebble Goby</th><td>Cold</td><td>Food only</td><td>0.02 to 0.2 kg</td></tr>
+              <tr><th scope="row">Mud Loach</th><td>Murk</td><td>Food only</td><td>0.05 to 0.4 kg</td></tr>
+              <tr><th scope="row">Moon Tetra</th><td>Moon</td><td>Food only</td><td>0.01 to 0.1 kg</td></tr>
+              <tr><th scope="row">Shore Shrimp</th><td>Storm</td><td>Food only</td><td>0.01 to 0.08 kg</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Uncommon fish</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Fish</th><th>Best tide</th><th>Eating it</th><th>Weight</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Lantern Fish</th><td>Moon</td><td>Night Vision for 8 minutes</td><td>0.05 to 0.5 kg</td></tr>
+              <tr><th scope="row">Glider Ray</th><td>Storm</td><td>Slow Falling for 60 seconds</td><td>2 to 18 kg</td></tr>
+              <tr><th scope="row">Wise Koi</th><td>Calm</td><td>A quarter more skill XP for 10 minutes</td><td>1 to 9 kg</td></tr>
+              <tr><th scope="row">Swift Sardine</th><td>Warm</td><td>Speed I for 3 minutes, lost in combat</td><td>0.05 to 0.3 kg</td></tr>
+              <tr><th scope="row">Gill Guppy</th><td>Murk</td><td>Water Breathing for 8 minutes</td><td>0.01 to 0.06 kg</td></tr>
+              <tr><th scope="row">Hearty Trout</th><td>Cold</td><td>Fills hunger and saturation</td><td>0.5 to 6 kg</td></tr>
+              <tr><th scope="row">Ember Snapper</th><td>Warm</td><td>Fire Resistance for 5 minutes</td><td>1 to 10 kg</td></tr>
+              <tr><th scope="row">Chum Herring</th><td>Calm</td><td>Your next 10 casts cannot come up empty</td><td>0.2 to 1 kg</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Rare fish</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Fish</th><th>Best tide</th><th>Eating it</th><th>Weight</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Brawler Bass</th><td>Warm</td><td>Strength I for 12 seconds</td><td>1 to 8 kg</td></tr>
+              <tr><th scope="row">Mender Mackerel</th><td>Calm</td><td>Heals 4 hearts at once</td><td>0.4 to 3 kg</td></tr>
+              <tr><th scope="row">Ironscale Pike</th><td>Cold</td><td>Resistance I for 12 seconds</td><td>2 to 16 kg</td></tr>
+              <tr><th scope="row">Dartfish</th><td>Storm</td><td>Speed II for 10 seconds, clears Slowness</td><td>0.3 to 2 kg</td></tr>
+              <tr><th scope="row">Burst Puffer</th><td>Murk</td><td>Throws enemies within 4 blocks away from you</td><td>0.5 to 4 kg</td></tr>
+              <tr><th scope="row">Hookjaw Gar</th><td>Moon</td><td>Your next hit yanks the target 3 blocks to you</td><td>3 to 25 kg</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Epic fish</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Fish</th><th>Best tide</th><th>Eating it</th><th>Weight</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Siphon Eel</th><td>Moon</td><td>For 10 seconds your hits heal a quarter of their damage</td><td>1 to 12 kg</td></tr>
+              <tr><th scope="row">Tidecaller Tuna</th><td>Storm</td><td>Clears bad effects, Regeneration II for 8 seconds</td><td>20 to 180 kg</td></tr>
+              <tr><th scope="row">Storm Marlin</th><td>Storm</td><td>Your next hit deals 2 extra hearts and slows</td><td>40 to 300 kg</td></tr>
+              <tr><th scope="row">Shellback Hermit</th><td>Cold</td><td>4 Absorption hearts for 20 seconds</td><td>0.1 to 1.5 kg</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Legendary fish</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Fish</th><th>Best tide</th><th>Eating it</th><th>Weight</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Heartthief Angler</th><td>Moon</td><td>Your next hit steals 2 hearts for 30 seconds</td><td>5 to 40 kg</td></tr>
+              <tr><th scope="row">Leviathan Fry</th><td>Murk</td><td>Slows and weakens enemies within 5 blocks</td><td>30 to 220 kg</td></tr>
+              <tr><th scope="row">Golden Koi</th><td>Warm</td><td>Rare and better fish bite more often for 10 minutes</td><td>2 to 14 kg</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Mythic fish</h3>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Fish</th><th>Best tide</th><th>Eating it</th><th>Weight</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Kingscale Coelacanth</th><td>Any</td><td>Full heal, then Strength, Resistance and Regeneration</td><td>60 to 400 kg</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Combat fish</h3>
+          <ul class="bullets">
+            <li>Every Rare and better combat fish shares one <b>60 second cooldown</b>, so you cannot chain them. The Kingscale Coelacanth also has a 5 minute cooldown of its own.</li>
+            <li>Combat fish do nothing in a <b>ranked duel</b>. They work everywhere else you can fight.</li>
+            <li>A fish that hits other players skips anyone a normal hit could not reach: players at spawn, in a grace period, with PvP off, or in your faction.</li>
+            <li>The Hookjaw Gar, Storm Marlin and Heartthief Angler arm your <b>next hit within 10 seconds</b>. The Heartthief only works on players, takes 2 hearts through armour but never the last half heart, and gives you 2 bonus hearts for 30 seconds. It does not change anyone's lifesteal hearts.</li>
+            <li>The Siphon Eel heals up to 4 hearts in total, from hits on players only.</li>
+            <li>The Swift Sardine's Speed ends the moment you hit a player or are hit by one.</li>
           </ul>
         </section>
 
         <section class="guide-sec" id="rods" aria-labelledby="rods-title">
           <h2 id="rods-title">The seven rods</h2>
-          <p>Each rod uses one of four loot tables. Coral, Prismarine and Abyssal are side steps: they use the same table as the rod before them but swap the perk.</p>
+          <p>A better rod reaches rarer fish. Coral, Prismarine and Abyssal are side steps: they reach the same fish as the rod before them but swap the perk.</p>
           <div class="table-wrap">
             <table class="table">
-              <thead><tr><th>Rod</th><th>Perk</th><th>Loot table</th><th>Shop price</th></tr></thead>
+              <thead><tr><th>Rod</th><th>Perk</th><th>Rarest fish</th><th>Shop price</th></tr></thead>
               <tbody>
-              <tr><th scope="row">Tide Rod</th><td>Steady Hands: a beginner rod with a touch of Lure</td><td>Tide</td><td><span class="money">40,000 coins</span></td></tr>
-              <tr><th scope="row">Coral Rod</th><td>Sure Hook: empty casts drop from 25% to 10%</td><td>Tide</td><td><span class="money">55,000 coins</span></td></tr>
-              <tr><th scope="row">Gilded Rod</th><td>Midas Tug: 30 to 100 bonus coins on every catch, with a 12% chance the bonus is tripled</td><td>Gilded</td><td><span class="money">180,000 coins</span></td></tr>
-              <tr><th scope="row">Prismarine Rod</th><td>Deep Wisdom: 30 to 70 XP on every catch</td><td>Gilded</td><td><span class="money">180,000 coins</span></td></tr>
-              <tr><th scope="row">Nexus Rod</th><td>Void Pull: 20% of catches hook a second reward</td><td>Nexus</td><td><span class="money">500,000 coins</span></td></tr>
-              <tr><th scope="row">Abyssal Rod</th><td>Keyhook: 10% of catches also give an Epic Key</td><td>Nexus</td><td><span class="money">550,000 coins</span></td></tr>
-              <tr><th scope="row">Crab King's Rod</th><td>Shell Luck: rare catches come up twice as often, on 0.6% of catches</td><td>Crab King</td><td><span class="money">950,000 coins</span></td></tr>
+              <tr><th scope="row">Tide Rod</th><td>Steady Hands: a beginner rod with a touch of Lure</td><td>Rare</td><td><span class="money">40,000 coins</span></td></tr>
+              <tr><th scope="row">Coral Rod</th><td>Sure Hook: empty casts drop from 25% to 10%</td><td>Rare</td><td><span class="money">55,000 coins</span></td></tr>
+              <tr><th scope="row">Gilded Rod</th><td>Midas Tug: 30 to 100 bonus coins on every catch, with a 12% chance the bonus is tripled</td><td>Epic</td><td><span class="money">180,000 coins</span></td></tr>
+              <tr><th scope="row">Prismarine Rod</th><td>Deep Wisdom: 30 to 70 XP on every catch, and a quarter more Fishing skill XP</td><td>Epic</td><td><span class="money">180,000 coins</span></td></tr>
+              <tr><th scope="row">Nexus Rod</th><td>Void Pull: 20% of catches hook a second fish</td><td>Legendary</td><td><span class="money">500,000 coins</span></td></tr>
+              <tr><th scope="row">Abyssal Rod</th><td>Keyhook: Sunken Treasure comes up twice as often</td><td>Legendary</td><td><span class="money">550,000 coins</span></td></tr>
+              <tr><th scope="row">Crab King's Rod</th><td>Shell Luck: the best odds on every fish, and the only rod that hooks the Mythic</td><td>Mythic</td><td><span class="money">950,000 coins</span></td></tr>
               </tbody>
             </table>
           </div>
-          <p>Fishing skill perks work alongside rod perks: Double Hook stacks with Void Pull, Steady Line with Sure Hook and Lucky Lure with Shell Luck. Haggler raises coin catches but not the Midas Tug bonus. See <a href="skills.html#perks">Skills</a>.</p>
+          <p>These are the chances for each fish you catch, before any perk. The Fishing skill perk Lucky Lure makes Rare and better fish 25% more likely.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Rods</th><th>Common</th><th>Uncommon</th><th>Rare</th><th>Epic</th><th>Legendary</th><th>Mythic</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Tide, Coral</th><td>81%</td><td>17%</td><td>2.4%</td><td>None</td><td>None</td><td>None</td></tr>
+              <tr><th scope="row">Gilded, Prismarine</th><td>71%</td><td>23%</td><td>4.8%</td><td>0.8%</td><td>None</td><td>None</td></tr>
+              <tr><th scope="row">Nexus, Abyssal</th><td>64%</td><td>27%</td><td>6.8%</td><td>1.8%</td><td>0.2%</td><td>None</td></tr>
+              <tr><th scope="row">Crab King's</th><td>61%</td><td>28%</td><td>8%</td><td>2.4%</td><td>0.5%</td><td>0.04%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Fishing skill perks work alongside rod perks: Double Hook stacks with Void Pull, Steady Line with Sure Hook and Lucky Lure with Shell Luck. See <a href="skills.html#perks">Skills</a>.</p>
         </section>
 
         <section class="guide-sec" id="get-rods" aria-labelledby="get-rods-title">
@@ -175,11 +302,86 @@
           <p>See <a href="crates.html">Crates</a> and <a href="battlepass.html">Battle pass and quests</a>.</p>
         </section>
 
+        <section class="guide-sec" id="tide" aria-labelledby="tide-title">
+          <h2 id="tide-title">The tide</h2>
+          <p>The pond has six tides: Calm, Warm, Cold, Murk, Moon, Storm. They change every <b>20 minutes</b> in that order, the same for everyone, and the cycle starts again on every even hour UTC. Each fish has a best tide and bites <b>4 times as often</b> during it. No fish is ever locked out.</p>
+          <p>The <b>King Tide</b> runs for 10 minutes every 6 hours, at 00:00, 06:00, 12:00 and 18:00 UTC. While it lasts, Legendary and Mythic fish bite twice as often. It is announced in game and in the Discord 5 minutes ahead.</p>
+          <p>The Fishmonger's name tag and the fishing menu show the tide now, the next two, and how long until the King Tide.</p>
+        </section>
+
+        <section class="guide-sec" id="fight" aria-labelledby="fight-title">
+          <h2 id="fight-title">Fighting a fish</h2>
+          <p>A Rare or better fish, a Sunken Treasure, a Sunken Relic and a special plushie all have to be landed. A bar at the top of the screen shows the tension on your line.</p>
+          <ul class="bullets">
+            <li><b>Look up</b> to tighten the line and <b>look down</b> to give slack. The fish pulls both ways in sudden bursts.</li>
+            <li>Keep the bar <b>green</b> to reel in. Red means too tight, so look down. Yellow means too slack, so look up.</li>
+            <li>Leave it at either end for too long and the line snaps or the fish slips off. Put the rod away and it gets free.</li>
+            <li>Rarer fish pull harder and take longer: a few seconds for a Rare fish, longer for the Mythic. A better rod gives you a wider green zone.</li>
+            <li>Lose the fight and you keep one common fish. Casting again while you are still fighting loses the new catch.</li>
+          </ul>
+        </section>
+
+        <section class="guide-sec" id="fishmonger" aria-labelledby="fishmonger-title">
+          <h2 id="fishmonger-title">The Fishmonger</h2>
+          <h3>Selling</h3>
+          <p>Fish are sold only to the Fishmonger. <button class="cmd" type="button" data-copy="/sellall" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/sellall</button> and auto sell never touch them, so you cannot sell a rare fish by accident. Common and Uncommon fish start chosen for sale and everything rarer starts kept; click a fish to switch it. The Fishing skill perk Haggler raises the price by 10%, then 20%. You can also list fish on the <a href="shop.html">auction house</a> or trade them.</p>
+          <h3>Fishing Journal</h3>
+          <p>The journal lists every fish with how many you have caught, your heaviest, its best tide and what it does. A fish is a dark shape until you catch it. Each fish earns up to three stars, and the second and third pay coins once.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Rarity</th><th>Catches for each star</th><th>Second star</th><th>Third star</th><th>Catch every fish of the rarity</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Common</th><td>1, 25, 100</td><td><span class="money">500 coins</span></td><td><span class="money">2,000 coins</span></td><td>2 Common Keys</td></tr>
+              <tr><th scope="row">Uncommon</th><td>1, 25, 100</td><td><span class="money">1,500 coins</span></td><td><span class="money">6,000 coins</span></td><td>1 Epic Key</td></tr>
+              <tr><th scope="row">Rare</th><td>1, 25, 100</td><td><span class="money">5,000 coins</span></td><td><span class="money">20,000 coins</span></td><td>2 Epic Keys</td></tr>
+              <tr><th scope="row">Epic</th><td>1, 25, 100</td><td><span class="money">15,000 coins</span></td><td><span class="money">60,000 coins</span></td><td>1 Mythic Key</td></tr>
+              <tr><th scope="row">Legendary</th><td>1, 5, 15</td><td><span class="money">40,000 coins</span></td><td><span class="money">150,000 coins</span></td><td>2 Mythic Keys</td></tr>
+              <tr><th scope="row">Mythic</th><td>1, 5, 15</td><td><span class="money">100,000 coins</span></td><td><span class="money">400,000 coins</span></td><td>3 Mythic Keys</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Your first catch of any fish pays five times its usual Fishing XP. Finish the whole journal for a Mythic Goodie Bag.</p>
+          <h3>Daily orders</h3>
+          <p>Three orders a day, the same for everyone, reset at midnight UTC. Hand in the fish at the Fishmonger. Fill all three for a Common Key on top.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Bring</th><th>Coins</th><th>Battle pass points</th><th>Fishing XP</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">8 to 16 of one Common fish</th><td><span class="money">2,000 coins</span></td><td>20</td><td>100</td></tr>
+              <tr><th scope="row">3 to 6 of one Uncommon fish</th><td><span class="money">5,000 coins</span></td><td>40</td><td>200</td></tr>
+              <tr><th scope="row">1 Rare or better fish, any kind</th><td><span class="money">12,000 coins</span></td><td>80</td><td>400</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Records and the derby</h3>
+          <p>Every fish you catch has a weight. The Fishmonger keeps the heaviest of each fish ever landed and who caught it; beat a record on an Epic or better fish and it is announced.</p>
+          <p>A <b>Fishing Derby</b> starts every 3 hours, on the hour at 00:00, 03:00, 06:00 UTC and so on, and lasts 15 minutes. The heaviest fish of the named rarity (Common, Uncommon or Rare) wins. It needs at least 3 anglers to pay out.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Place</th><th>Coins</th><th>Keys</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">First</th><td><span class="money">25,000 coins</span></td><td>1 Epic Key</td></tr>
+              <tr><th scope="row">Second</th><td><span class="money">10,000 coins</span></td><td>2 Common Keys</td></tr>
+              <tr><th scope="row">Third</th><td><span class="money">5,000 coins</span></td><td>1 Common Key</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
         <section class="guide-sec" id="loot" aria-labelledby="loot-title">
-          <h2 id="loot-title">Loot tables</h2>
-          <p>Chances are the share of catches that are not empty. Multiply by 0.75 to get the chance per cast, or by 0.9 with the Coral Rod. Amounts are shown before the name. Coin catches pay up to 40% more with the Fishing skill perk Haggler.</p>
-          <p>The Nexus and Crab King tables also have <b>rare catches</b>. Every catch first has a small chance to be a rare one: <b>0.15%</b> on the Nexus and Abyssal rods and <b>0.6%</b> with the Crab King's Rod. A rare catch is then one of the rare prizes, picked by weight. The Fishing skill perk Lucky Lure makes rare catches 25% more likely.</p>
-          <h3>Tide table (Tide and Coral rods)</h3>
+          <h2 id="loot-title">Sunken Treasure</h2>
+          <p>The loot the rods gave before the fishing update is still in the pond. About <b>1 catch in 100</b> also brings up a Sunken Treasure, or 1 in 50 with the Abyssal Rod. Win a short fight and you get <b>one prize from your rod's treasure table</b> below. The chances are the share of treasures that hold each prize, with amounts shown before the name.</p>
+          <p>A <b>Sunken Relic</b> is rarer and holds the best gear. It comes up on <b>0.15%</b> of catches with the Nexus and Abyssal rods and <b>0.6%</b> with the Crab King's Rod, and takes a harder fight.</p>
+          <div class="table-wrap">
+            <table class="table">
+              <thead><tr><th>Rods</th><th>A Sunken Relic holds one of</th></tr></thead>
+              <tbody>
+              <tr><th scope="row">Nexus, Abyssal</th><td>Nexus Sword, Nexus Pickaxe, Elytra</td></tr>
+              <tr><th scope="row">Crab King's</th><td>Crab Sword, Crab Pickaxe, Crab Chestplate, Crab Helmet, Nexus Sword, Nexus Chestplate, Lifesteal Heart, two God Books, Beacon, Elytra, Nether Star, Trident</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Tide treasure (Tide and Coral rods)</h3>
           <div class="table-wrap">
             <table class="table">
               <thead><tr><th>Catch</th><th>Chance</th></tr></thead>
@@ -213,8 +415,7 @@
               </tbody>
             </table>
           </div>
-          <p>No legendary catches on this table.</p>
-          <h3>Gilded table (Gilded and Prismarine rods)</h3>
+          <h3>Gilded treasure (Gilded and Prismarine rods)</h3>
           <div class="table-wrap">
             <table class="table">
               <thead><tr><th>Catch</th><th>Chance</th></tr></thead>
@@ -241,8 +442,7 @@
               </tbody>
             </table>
           </div>
-          <p>No legendary catches on this table.</p>
-          <h3>Nexus table (Nexus and Abyssal rods)</h3>
+          <h3>Nexus treasure (Nexus and Abyssal rods)</h3>
           <div class="table-wrap">
             <table class="table">
               <thead><tr><th>Catch</th><th>Chance</th></tr></thead>
@@ -268,14 +468,10 @@
               <tr><th scope="row">Mythic Key</th><td class="num">2.2%</td></tr>
               <tr><th scope="row">Rare Goodie Bag</th><td class="num">4.5%</td></tr>
               <tr><th scope="row">Mythic Goodie Bag</th><td class="num">1.1%</td></tr>
-              <tr><th scope="row">Nexus Sword (rare)</th><td class="num">0.06%</td></tr>
-              <tr><th scope="row">Nexus Pickaxe (rare)</th><td class="num">0.06%</td></tr>
-              <tr><th scope="row"><strong>Elytra (rare, legendary)</strong></th><td class="num">0.03%</td></tr>
               </tbody>
             </table>
           </div>
-          <h3>Crab King table (Crab King's Rod)</h3>
-          <p>These chances already include Shell Luck.</p>
+          <h3>Crab King treasure (Crab King's Rod)</h3>
           <div class="table-wrap">
             <table class="table">
               <thead><tr><th>Catch</th><th>Chance</th></tr></thead>
@@ -291,53 +487,50 @@
               <tr><th scope="row"><strong>Netherite Block (legendary)</strong></th><td class="num">4.7%</td></tr>
               <tr><th scope="row">3 God Apples</th><td class="num">6.3%</td></tr>
               <tr><th scope="row">2 Totems of Undying</th><td class="num">4.7%</td></tr>
-              <tr><th scope="row">Lifesteal Heart (rare)</th><td class="num">0.06%</td></tr>
-              <tr><th scope="row">God Book: Sharpness V, Fire Aspect II, Unbreaking III, Mending (rare)</th><td class="num">0.06%</td></tr>
-              <tr><th scope="row">God Book: Protection IV, Unbreaking III, Mending (rare)</th><td class="num">0.06%</td></tr>
-              <tr><th scope="row">Crab Sword (rare)</th><td class="num">0.04%</td></tr>
-              <tr><th scope="row">Crab Pickaxe (rare)</th><td class="num">0.04%</td></tr>
-              <tr><th scope="row">Crab Chestplate (rare)</th><td class="num">0.04%</td></tr>
-              <tr><th scope="row">Crab Helmet (rare)</th><td class="num">0.04%</td></tr>
-              <tr><th scope="row">Nexus Sword (rare)</th><td class="num">0.04%</td></tr>
-              <tr><th scope="row">Nexus Chestplate (rare)</th><td class="num">0.04%</td></tr>
-              <tr><th scope="row"><strong>Beacon (rare, legendary)</strong></th><td class="num">0.04%</td></tr>
-              <tr><th scope="row"><strong>Elytra (rare, legendary)</strong></th><td class="num">0.04%</td></tr>
-              <tr><th scope="row"><strong>Nether Star (rare, legendary)</strong></th><td class="num">0.04%</td></tr>
-              <tr><th scope="row"><strong>Trident (rare, legendary)</strong></th><td class="num">0.02%</td></tr>
               </tbody>
             </table>
           </div>
         </section>
 
-        <section class="guide-sec" id="legendary" aria-labelledby="legendary-title">
-          <h2 id="legendary-title">Legendary catches</h2>
-          <p>Legendary catches are the big ones: they are announced to everyone at spawn. The Tide and Gilded tables have none. The Nexus table has one and the Crab King table has six. All of them are rare catches except the Crab King's top coin catch and the Netherite Block.</p>
+        <section class="guide-sec" id="plushies" aria-labelledby="plushies-title">
+          <h2 id="plushies-title">Gold and Rainbow plushies</h2>
+          <p>Very rarely a catch hooks a <b>Gold</b> or <b>Rainbow</b> version of one of the 91 <a href="collectibles.html">plushies</a>. It is the hardest fight in the pond. Each one is numbered, carries the name of whoever caught it, and is announced to the whole server.</p>
           <div class="table-wrap">
             <table class="table">
-              <thead><tr><th>Table</th><th>Legendary catches</th></tr></thead>
+              <thead><tr><th>Rods</th><th>Gold</th><th>Rainbow</th></tr></thead>
               <tbody>
-              <tr><th scope="row">Nexus</th><td>Elytra</td></tr>
-              <tr><th scope="row">Crab King</th><td>3,400 to 7,500 coins, Netherite Block, Beacon, Elytra, Nether Star, Trident</td></tr>
+              <tr><th scope="row">Crab King's</th><td>1 in 10,000</td><td>1 in 50,000</td></tr>
+              <tr><th scope="row">Nexus, Abyssal</th><td>1 in 20,000</td><td>1 in 100,000</td></tr>
+              <tr><th scope="row">Gilded, Prismarine</th><td>1 in 40,000</td><td>1 in 200,000</td></tr>
+              <tr><th scope="row">Tide, Coral</th><td>1 in 80,000</td><td>1 in 400,000</td></tr>
               </tbody>
             </table>
           </div>
+          <ul class="bullets">
+            <li>The chances are per catch and drop with the rest once your waters are tired.</li>
+            <li>It looks like the normal plushie in your inventory, with a gold or rainbow name. Place it to see the finish.</li>
+            <li>A placed one cannot be pushed by a piston, burnt, blown up or washed away. Break it and you get the same numbered plushie back.</li>
+            <li>They are for show only. You can trade them or list them on the auction house.</li>
+          </ul>
         </section>
 
         <section class="guide-sec" id="rewards" aria-labelledby="rewards-title">
-          <h2 id="rewards-title">Skill XP and battle pass points</h2>
+          <h2 id="rewards-title">Skill XP</h2>
           <div class="split">
             <div>
-              <p>Every catch that is not empty gives <b>Fishing skill XP</b>: 15 for a normal catch and 100 for a legendary one. Battle pass points come from the points entries on the loot tables, so a lucky catch can push your pass forward.</p>
-              <p>The Fishing skill's Double Hook reaches a 15% chance at level 30 to hook an extra reward from the same table, and Triple Hook at level 30 makes that two extra rewards. Its other perks cut empty reels, raise coin catches and make rare catches more likely.</p>
+              <p>Every fish you keep gives <b>Fishing skill XP</b> by its rarity. The Prismarine Rod gives a quarter more, your first catch of a fish gives five times as much, and daily orders pay XP too. An empty cast and a lost fight give none for the fish that got away.</p>
+              <p>The Fishing skill's Double Hook reaches a 15% chance at level 30 to hook an extra fish, and Triple Hook at level 30 makes that two extra fish. Its other perks cut empty reels, raise the Fishmonger's prices and make Rare and better fish more likely.</p>
             </div>
             <dl class="facts">
-              <dt>Normal catch</dt><dd><b>15</b> Fishing XP</dd>
-              <dt>Legendary catch</dt><dd><b>100</b> Fishing XP</dd>
-              <dt>Empty cast</dt><dd>No XP</dd>
-              <dt>Points range</dt><dd><b>4 to 125</b> by table</dd>
+              <dt>Common fish</dt><dd><b>10</b> Fishing XP</dd>
+              <dt>Uncommon fish</dt><dd><b>15</b> Fishing XP</dd>
+              <dt>Rare fish</dt><dd><b>30</b> Fishing XP</dd>
+              <dt>Epic fish</dt><dd><b>60</b> Fishing XP</dd>
+              <dt>Legendary fish</dt><dd><b>150</b> Fishing XP</dd>
+              <dt>Mythic fish</dt><dd><b>500</b> Fishing XP</dd>
             </dl>
           </div>
-          <p>The points ranges are 4 to 12 (Tide and Coral), 12 to 34 (Gilded and Prismarine), 25 to 60 (Nexus and Abyssal) and 50 to 125 (Crab King's). Read about <a href="skills.html">Skills</a> and the <a href="battlepass.html">battle pass</a>.</p>
+          <p>Battle pass points come from daily orders and from Sunken Treasure. Read about <a href="skills.html">Skills</a> and the <a href="battlepass.html">battle pass</a>.</p>
         </section>
 
         <aside class="help-box" aria-labelledby="help-title">

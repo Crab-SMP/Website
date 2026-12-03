@@ -18,7 +18,7 @@
     { t: 'Kits', u: 'kits.html', c: 'Money', i: 'closed_chest', d: 'The starter kit, the Discord Kit and the store kits.', k: 'kit starter discord store cooldown' },
     { t: 'Skills', u: 'skills.html', c: 'Progression', i: 'pickaxe', d: 'Five skills to level 30, their perks and the pet crab.', k: 'skills mining woodcutting farming combat fishing xp perk pet crab leaderboard keys' },
     { t: 'Battle pass and quests', u: 'battlepass.html', c: 'Progression', i: 'pass_star', d: '100 tiers a season and the daily quests that fill them.', k: 'battlepass bp quests daily premium tiers points season' },
-    { t: 'Fishing', u: 'fishing.html', c: 'Progression', i: 'fish', d: 'The seven rods and what the spawn pond gives.', k: 'fishing rods pond loot legendary crab king nexus rod' },
+    { t: 'Fishing', u: 'fishing.html', c: 'Progression', i: 'fish', d: '32 fish and their powers, the rods, the tide and the Fishmonger.', k: 'fishing fish rods pond tide fight fishmonger journal orders derby treasure plushie legendary crab king nexus rod' },
     { t: 'Crab and Nexus gear', u: 'gear.html', c: 'Progression', i: 'crab_chestplate', d: 'Custom armour and tools, their abilities and drops.', k: 'crab nexus gear armour sword pickaxe 3x3 lightning cooldown' },
     { t: 'Cosmetics', u: 'cosmetics.html', c: 'Progression', i: 'elytra', d: 'Wings, halos, capes, pets, voids, emotes and songs.', k: 'cosmetics wings halo cape pet void emotes bundles songs song music' },
     { t: 'Plushies, heads and the podium', u: 'collectibles.html', c: 'Progression', i: 'daily_rewards', d: 'Plushies, player heads and the top three statues.', k: 'plushies heads podium leaderboard statue' },
