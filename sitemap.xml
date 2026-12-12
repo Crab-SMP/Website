@@ -139,6 +139,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://crabsmp.net/wiki/achievements</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://crabsmp.net/wiki/battlepass</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>

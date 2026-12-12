@@ -17,6 +17,7 @@
     { t: 'Spawners', u: 'spawners.html', c: 'Money', i: 'spawner', d: 'Smart spawners, stacking, locks and champions.', k: 'spawner stack mob drops xp champion lock bonus' },
     { t: 'Kits', u: 'kits.html', c: 'Money', i: 'closed_chest', d: 'The starter kit, the Discord Kit and the store kits.', k: 'kit starter discord store cooldown' },
     { t: 'Skills', u: 'skills.html', c: 'Progression', i: 'pickaxe', d: 'Five skills to level 30, their perks and the pet crab.', k: 'skills mining woodcutting farming combat fishing xp perk pet crab leaderboard keys' },
+    { t: 'Achievements', u: 'achievements.html', c: 'Progression', i: 'star', d: '47 goals across the server and what every tier pays.', k: 'achievements goals tiers rewards points popup leaderboard keys coins unlock progress' },
     { t: 'Battle pass and quests', u: 'battlepass.html', c: 'Progression', i: 'pass_star', d: '100 tiers a season and the daily quests that fill them.', k: 'battlepass bp quests daily premium tiers points season' },
     { t: 'Fishing', u: 'fishing.html', c: 'Progression', i: 'fish', d: '32 fish and their powers, the rods, the tide and the Fishmonger.', k: 'fishing fish rods pond tide fight fishmonger journal orders derby treasure plushie legendary crab king nexus rod' },
     { t: 'Gear and armour sets', u: 'gear.html', c: 'Progression', i: 'crab_chestplate', d: 'Five armour sets and their powers, custom tools and forging.', k: 'crab nexus ocean magma phantom gear armour set armourer forge fragment tide pearl ember core phantom wisp sword pickaxe 3x3 lightning cooldown' },
