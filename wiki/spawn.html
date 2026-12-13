@@ -104,6 +104,7 @@
         <div class="subnav__track">
           <a href="#map">The map</a>
           <a href="#around">Getting around</a>
+          <a href="#parkour">Parkour</a>
           <a href="#money">Money</a>
           <a href="#rewards">Rewards</a>
           <a href="#pvp">PvP</a>
@@ -122,6 +123,7 @@
             <li>Click or hit an NPC to open its menu. Everything an NPC does is also in the MENU item.</li>
             <li>You can fly with a Crab rank and double jump without one, but only at spawn.</li>
             <li>Hitting a player at spawn opens their profile instead of hurting them.</li>
+            <li>The parkour is a <strong>timed run</strong> with a checkpoint and a reward <strong>once a day</strong>. Step on its start pad to begin.</li>
             <li>Get back any time with <span class="mc">/spawn</span>, and out to other places with <span class="mc">/warps</span>.</li>
           </ul>
         </aside>
@@ -143,11 +145,41 @@
                 <tr><th scope="row">Wilderness NPC</th><td>Takes you out to explore: a random teleport, or Freeplay and KOTH. The name tag shows how many players are there.</td></tr>
                 <tr><th scope="row">Guide NPC</th><td>The server handbook: how to start, safety, factions, the economy, warps, rules and socials.</td></tr>
                 <tr><th scope="row">Lecterns</th><td>Use one to open the How to Play tutorial.</td></tr>
-                <tr><th scope="row">Parkour</th><td>Reach the top for a random reward: a Common key, an Epic key or +1 max heart. You can claim it once every 15 minutes.</td></tr>
+                <tr><th scope="row">Parkour</th><td>A timed run to the top of spawn with a checkpoint, a best times board and a reward once a day. See <a href="#parkour">Parkour</a> below.</td></tr>
                 <tr><th scope="row">AFK zone</th><td>Stand in it and you earn coins every 10 seconds. You cannot be put in combat there. A player who is idle for 10 minutes outside spawn is moved here; see <a href="teleports.html#back">Teleports and homes</a>.</td></tr>
                 <tr><th scope="row">Fishing pond</th><td>Fish with custom rods. See <a href="fishing.html">Fishing</a>.</td></tr>
               </tbody>
             </table>
+          </div>
+        </section>
+
+        <section class="guide-sec" id="parkour" aria-labelledby="parkour-title">
+          <h2 id="parkour-title">Parkour</h2>
+          <p>The parkour is a timed run from a start pad, through one checkpoint, to the finish at the top of spawn. A floating label above the pad shows the server record.</p>
+          <ol class="steps">
+            <li><strong>Step on the start pad</strong>A menu asks if you would like to start, and shows your best time, the server record and whether your reward is ready. Press <span class="mc">Start</span>.</li>
+            <li><strong>Step off to start the clock</strong>The timer only starts when you leave the pad. It counts on a card at the top right of your screen.</li>
+            <li><strong>Reach the checkpoint</strong>Chat tells you your time so far and how it compares with your best run. The finish does not count unless you pass the checkpoint first.</li>
+            <li><strong>Reach the finish</strong>Your time is saved, you are paid if your reward is ready, and you are sent back to spawn a few seconds later.</li>
+          </ol>
+          <div class="split">
+            <div>
+              <p>If you fall, a menu asks if you want to restart. <span class="mc">Restart</span> takes you back to the pad with a new timer. Once you have reached the checkpoint you can also pick <span class="mc">Back to Checkpoint</span>, which keeps your timer running. <span class="mc">Leave Parkour</span> ends the run, and closing the menu lets you carry on from where you landed.</p>
+              <p>Walking back onto the pad resets your timer. Type <button class="cmd" type="button" data-copy="/parkour" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/parkour</button> at any time to go to the start, restart, leave a run or see the ten fastest times. A new server record is announced to everyone.</p>
+            </div>
+            <dl class="facts">
+              <dt>Reward</dt><dd>Once every <b>24</b> hours</dd>
+              <dt>Coins</dt><dd><span class="money">7,500 coins</span></dd>
+              <dt>Key</dt><dd><b>1</b> Epic key</dd>
+              <dt>Battle pass points</dt><dd><b>60</b></dd>
+              <dt>Bonus Heart</dt><dd><b>1 in 5</b> chance</dd>
+              <dt>Top times</dt><dd>The fastest <b>10</b> players</dd>
+            </dl>
+          </div>
+          <div class="note note--info">
+            <img class="glyph glyph--1" src="../media/icons/glyph/sparkles.png" alt="" />
+            <p class="note__label">A fair run</p>
+            <p>During a run <span class="mc">/fly</span>, double jump, giant mode and wind charges are switched off, and Speed, Jump Boost, Levitation and Slow Falling are removed. Flying, teleporting away or leaving spawn ends the run. Finishing again before your reward is ready pays nothing, but it still counts for your best time and for the Freerunner <a href="achievements.html">achievement</a>.</p>
           </div>
         </section>
 
@@ -240,7 +272,7 @@
             <ul class="bullets">
               <li><strong>No damage.</strong> All damage to players is cancelled within 400 blocks of the spawn point.</li>
               <li><strong>No building.</strong> You cannot break or place blocks within 1,000 blocks. See <a href="world.html#no-build">The world</a>.</li>
-              <li><strong>Flight and double jump.</strong> Jump twice to double jump. With a Crab rank, <span class="mc">/fly</span> turns flight on. Both work only at spawn.</li>
+              <li><strong>Flight and double jump.</strong> Jump twice to double jump. With a Crab rank, <span class="mc">/fly</span> turns flight on. Both work only at spawn, and neither works during a parkour run.</li>
               <li><strong>Full hunger.</strong> Inside the spawn area your food is kept full and fire is put out.</li>
               <li><strong>No monsters.</strong> Hostile mobs do not spawn in the spawn area, the PvP Arena or the Nether hub.</li>
               <li><strong>Limits.</strong> Ender pearls and chorus fruit do not work in the spawn area, and you cannot glide with an elytra.</li>
@@ -249,7 +281,7 @@
             <dl class="facts">
               <dt>No damage</dt><dd>Within <b>400</b> blocks</dd>
               <dt>No building</dt><dd>Within <b>1,000</b> blocks</dd>
-              <dt>Parkour reward</dt><dd>Every <b>15</b> minutes</dd>
+              <dt>Parkour reward</dt><dd>Every <b>24</b> hours</dd>
               <dt>Loot drops</dt><dd>Every <b>15</b> minutes</dd>
               <dt>AFK coins</dt><dd>Every <b>10</b> seconds</dd>
             </dl>

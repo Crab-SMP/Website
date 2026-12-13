@@ -3,7 +3,7 @@
 
   var GUIDES = [
     { t: 'Getting started', u: 'getting-started.html', c: 'New players', i: 'gift', d: 'Join, your first ten minutes and what to do next.', k: 'new join first starter kit wild rtp how to play beginner' },
-    { t: 'Spawn map', u: 'spawn.html', c: 'New players', i: 'compass', d: 'Every NPC, warp and spot at spawn on one map.', k: 'map hub npc warps arena pond spawn jukebox music mailbox afk low end' },
+    { t: 'Spawn map', u: 'spawn.html', c: 'New players', i: 'compass', d: 'Every NPC, warp and spot at spawn on one map.', k: 'map hub npc warps arena pond spawn jukebox music mailbox afk low end parkour timer checkpoint' },
     { t: 'Commands', u: 'commands.html', c: 'New players', i: 'chat', d: 'Every command you can type, and what it does.', k: 'commands list help slash worth chatgames tpa tpaccept tpdeny pay mail mailbox quests playtime song swap javapvp afk pvp freeplay' },
     { t: 'Rules and fair play', u: 'rules.html', c: 'New players', i: 'warning', d: 'What gets you warned, muted or banned.', k: 'rules ban mute hacking duping alts afk translate translation language automod chat' },
     { t: 'Lifesteal and hearts', u: 'lifesteal.html', c: 'Survival', i: 'lifesteal_heart', d: 'Hearts, the 30 heart cap, dying out and revives.', k: 'hearts revive soul withdraw eliminated spectator lives' },
@@ -17,7 +17,7 @@
     { t: 'Spawners', u: 'spawners.html', c: 'Money', i: 'spawner', d: 'Smart spawners, stacking, locks and champions.', k: 'spawner stack mob drops xp champion lock bonus' },
     { t: 'Kits', u: 'kits.html', c: 'Money', i: 'closed_chest', d: 'The starter kit, the Discord Kit and the store kits.', k: 'kit starter discord store cooldown' },
     { t: 'Skills', u: 'skills.html', c: 'Progression', i: 'pickaxe', d: 'Five skills to level 30, their perks and the pet crab.', k: 'skills mining woodcutting farming combat fishing xp perk pet crab leaderboard keys' },
-    { t: 'Achievements', u: 'achievements.html', c: 'Progression', i: 'star', d: '47 goals across the server and what every tier pays.', k: 'achievements goals tiers rewards points popup leaderboard keys coins unlock progress' },
+    { t: 'Achievements', u: 'achievements.html', c: 'Progression', i: 'star', d: '48 goals across the server and what every tier pays.', k: 'achievements goals tiers rewards points popup leaderboard keys coins unlock progress' },
     { t: 'Battle pass and quests', u: 'battlepass.html', c: 'Progression', i: 'pass_star', d: '100 tiers a season and the daily quests that fill them.', k: 'battlepass bp quests daily premium tiers points season' },
     { t: 'Fishing', u: 'fishing.html', c: 'Progression', i: 'fish', d: '32 fish and their powers, the rods, the tide and the Fishmonger.', k: 'fishing fish rods pond tide fight fishmonger journal orders derby treasure plushie legendary crab king nexus rod' },
     { t: 'Gear and armour sets', u: 'gear.html', c: 'Progression', i: 'crab_chestplate', d: 'Five armour sets and their powers, custom tools and forging.', k: 'crab nexus ocean magma phantom gear armour set armourer forge fragment tide pearl ember core phantom wisp sword pickaxe 3x3 lightning cooldown' },
