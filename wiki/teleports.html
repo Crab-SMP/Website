@@ -108,6 +108,7 @@
           <a href="#spawn">Spawn</a>
           <a href="#wild">The wild</a>
           <a href="#homes">Homes</a>
+          <a href="#player-warps">Player warps</a>
           <a href="#tpa">TPA</a>
           <a href="#back">Back</a>
           <a href="#warps">Warps menu</a>
@@ -122,6 +123,7 @@
             <li>You cannot teleport while in combat.</li>
             <li><button class="cmd" type="button" data-copy="/spawn" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/spawn</button> takes you to spawn; <button class="cmd" type="button" data-copy="/wild" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/wild</button> sends you to a random spot in any dimension.</li>
             <li>Everyone gets <strong>1 home</strong> and can buy up to 4 more. Crab ranks get many more.</li>
+            <li>Set one public warp for <strong>5,000 coins</strong>, and anyone can visit it with <button class="cmd" type="button" data-copy="/pw" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/pw</button>.</li>
             <li><button class="cmd" type="button" data-copy="/tpa" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/tpa</button> asks to teleport to a player. Requests are also in the menu.</li>
             <li><button class="cmd" type="button" data-copy="/back" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/back</button> needs CrabExtra or CrabDemon.</li>
             <li>Idle for <strong>10 minutes</strong> outside spawn and you are moved to the AFK Zone.</li>
@@ -210,6 +212,21 @@
           <div class="note note--tip"><img class="glyph glyph--1" src="../media/icons/glyph/compass.png" alt="" /><p class="note__label">Before a fight</p><p>Home teleports are blocked in combat, so set a home before you head somewhere dangerous.</p></div>
         </section>
 
+        <section class="guide-sec" id="player-warps" aria-labelledby="player-warps-title">
+          <h2 id="player-warps-title">Player warps</h2>
+          <p>A player warp is a spot you open to everyone, such as a shop, a farm or a base. Open the menu with <button class="cmd" type="button" data-copy="/pw" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/pw</button>, or add a name to go straight there: <button class="cmd" type="button" data-copy="/pw" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/pw</button> <span class="mc">[name]</span> takes a warp's name or its owner's name. The Warps menu has a Player Warps button as well.</p>
+          <ul class="bullets">
+            <li>You can own <strong>1 warp</strong>. Setting it costs <span class="money">5,000 coins</span>.</li>
+            <li>Name it with 3 to 16 letters, numbers and underscores, or leave the name blank and it goes by your own name.</li>
+            <li>A name cannot be another warp's name or another player's name.</li>
+            <li>Deleting a warp gives no coins back. To move it, delete it and set it again.</li>
+            <li>The menu lists every warp with the most visited first, and you can search by warp or by player.</li>
+          </ul>
+          <h3>Where you cannot set a warp</h3>
+          <p>The same places as a home: near Freeplay, inside the no build area and past the world border. You also have to be standing on the ground.</p>
+          <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Take care</p><p>Warps are made by players, and PvP may be on where you land. Visiting one follows the rules for every teleport.</p></div>
+        </section>
+
         <section class="guide-sec" id="tpa" aria-labelledby="tpa-title">
           <h2 id="tpa-title">TPA</h2>
           <p>Type <button class="cmd" type="button" data-copy="/tpa" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/tpa</button> with a player's name to ask to teleport to them, or on its own to pick from a list of everyone online. You can only teleport to a player, not bring them to you.</p>
@@ -240,6 +257,7 @@
           <ul class="bullets">
             <li><b>Server Spawn:</b> asks you to confirm first.</li>
             <li><b>Your Homes:</b> opens your homes.</li>
+            <li><b>Player Warps:</b> opens the player warps menu.</li>
             <li><b>The Wild:</b> picks a dimension for a random teleport.</li>
             <li><b>Freeplay and KOTH:</b> PvP is on there, so bring gear you are willing to lose.</li>
             <li><b>PvP Area:</b> the arena or one against one duels.</li>
