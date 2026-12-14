@@ -1312,15 +1312,13 @@
     if (!bar || !grid) return;
     var buttons = $$('[data-filter]', bar);
     var tiles = $$('[data-tier]', grid);
+    var order = ['none', 'plus', 'extra', 'demon'];
     buttons.forEach(function (btn) {
       btn.addEventListener('click', function () {
-        var f = btn.getAttribute('data-filter');
+        var rank = order.indexOf(btn.getAttribute('data-filter'));
         buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-        var order = ['plus', 'extra', 'demon'];
         tiles.forEach(function (tile) {
-          var t = tile.getAttribute('data-tier');
-          var show = f === 'all' || order.indexOf(t) <= order.indexOf(f);
-          tile.classList.toggle('is-dim', !show);
+          tile.classList.toggle('is-owned', order.indexOf(tile.getAttribute('data-tier')) <= rank);
         });
       });
     });
