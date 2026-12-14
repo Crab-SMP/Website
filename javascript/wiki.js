@@ -23,7 +23,7 @@
     { t: 'Gear and armour sets', u: 'gear.html', c: 'Progression', i: 'crab_chestplate', d: 'Five armour sets and their powers, custom tools and forging.', k: 'crab nexus ocean magma phantom gear armour set armourer forge fragment tide pearl ember core phantom wisp sword pickaxe 3x3 lightning cooldown' },
     { t: 'Cosmetics', u: 'cosmetics.html', c: 'Progression', i: 'elytra', d: 'Wings, halos, capes, pets, voids, emotes and songs.', k: 'cosmetics wings halo cape pet void emotes bundles songs song music' },
     { t: 'Plushies, heads and the podium', u: 'collectibles.html', c: 'Progression', i: 'daily_rewards', d: 'Plushies, player heads and the top three statues.', k: 'plushies heads podium leaderboard statue' },
-    { t: 'Factions', u: 'factions.html', c: 'PvP and teams', i: 'clan', d: 'Make a faction, share a bank and go to war.', k: 'faction team clan bank war wager members' },
+    { t: 'Factions', u: 'factions.html', c: 'PvP and teams', i: 'clan', d: 'Make a faction, share a bank and go to war.', k: 'faction team clan bank war wager members outline outlines colour teammates' },
     { t: 'Duels', u: 'duels.html', c: 'PvP and teams', i: 'duel', d: 'Duels, kits, betting, ranked and custom kits.', k: 'duel ranked elo kits bet shards custom kit arena java pvp' },
     { t: 'Events', u: 'events.html', c: 'PvP and teams', i: 'crown_gold', d: 'King of the Hill, the Fallen Knight, chat games and loot drops.', k: 'koth king of the hill boss fallen knight loot drop event chat games chatgames trivia' },
     { t: 'Ranks and the store', u: 'ranks.html', c: 'The server', i: 'rank_crabdemon', d: 'What each rank gives and how purchases arrive.', k: 'ranks store crabplus crabextra crabdemon buy tebex purchase song songs cashout teleport countdown' },

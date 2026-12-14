@@ -111,6 +111,7 @@
           <a href="#home">Home</a>
           <a href="#shop">Shop</a>
           <a href="#land">Land and friendly fire</a>
+          <a href="#outlines">Outlines</a>
           <a href="#wars">Wars</a>
         </div>
       </nav>
@@ -123,6 +124,7 @@
             <li>A faction holds <strong>8 members</strong>, or up to <strong>18</strong> with bought slots.</li>
             <li>The shared bank holds up to <strong>5,000,000 coins</strong>. Co-leaders can withdraw <strong>3 times an hour</strong> in total.</li>
             <li><strong>No land is claimed</strong> by factions and nothing outside spawn is protected. Faction mates cannot hurt each other.</li>
+            <li>Faction mates are <strong>outlined in your faction's colour</strong>, even through blocks. Only your faction sees it.</li>
             <li>Wars last <strong>15 minutes</strong>, are started from the War button, and the most kills takes both wagers.</li>
           </ul>
         </aside>
@@ -148,7 +150,7 @@
 
         <section class="guide-sec" id="command" aria-labelledby="command-title">
           <h2 id="command-title">The faction command</h2>
-          <p><button class="cmd" type="button" data-copy="/faction" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/faction</button> with no action opens the menu. The menu has buttons for Stats, Bank, Home, Logs, Shop, War, Manage, Invite and Leave. These are the actions you can type.</p>
+          <p><button class="cmd" type="button" data-copy="/faction" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/faction</button> with no action opens the menu. The menu has buttons for Stats, Bank, Home, Logs, Shop, War, Outlines, Manage, Invite and Leave. These are the actions you can type.</p>
           <div class="table-wrap"><table class="table">
             <thead><tr><th scope="col">Action</th><th scope="col">What it does</th></tr></thead>
             <tbody>
@@ -173,7 +175,7 @@
             <tbody>
               <tr><th scope="row">Member</th><td>Put coins in the bank, use the faction home, buy from the faction shop.</td></tr>
               <tr><th scope="row">Admin</th><td>Everything a member can, plus invite players.</td></tr>
-              <tr><th scope="row">Co-leader</th><td>Everything an admin can, plus withdraw from the bank, promote and demote, kick, rename the faction, start or answer a war and open Manage.</td></tr>
+              <tr><th scope="row">Co-leader</th><td>Everything an admin can, plus withdraw from the bank, promote and demote, kick, rename the faction, start or answer a war, change the <a href="#outlines">outline</a> colour and open Manage.</td></tr>
               <tr><th scope="row">Leader</th><td>Everything a co-leader can, plus set, move or remove the home and disband the faction.</td></tr>
             </tbody>
           </table></div>
@@ -238,6 +240,25 @@
           <h2 id="land-title">Land, protection and friendly fire</h2>
           <p>Factions do not claim land. There are no claims, no claim slots and no protected chests. Nothing outside spawn is protected, so build and store things with that in mind.</p>
           <p>Members of the same faction can never hurt each other. Friendly fire is always off and there is no setting for it. Your faction mates can still be hurt by anyone else.</p>
+        </section>
+
+        <section class="guide-sec" id="outlines" aria-labelledby="outlines-title">
+          <h2 id="outlines-title">Outlines</h2>
+          <p>Every member of your faction is outlined in your faction's colour. When they are behind blocks the outline still shows, a little fainter, so you can find your team in a cave or across a fight. Only your own faction sees your outlines, and you never see another faction's.</p>
+          <div class="split">
+            <ul class="bullets">
+              <li>The leader and co-leaders pick the colour from the Outlines button in the faction menu. Every member sees the change straight away.</li>
+              <li>The leader and co-leaders can also turn outlines off for the whole faction from the same screen.</li>
+              <li>To hide them on your own screen, press My Outlines on the Outlines screen, or turn off <span class="mc">Teammate Outlines</span> under Display in <button class="cmd" type="button" data-copy="/settings" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/settings</button>. Your faction still sees yours.</li>
+              <li>Outlines are hidden while you or a faction mate is in a <a href="duels.html">duel</a>, and you never see one around yourself.</li>
+            </ul>
+            <dl class="facts">
+              <dt>Colours</dt><dd><b>12</b>: Red, Crimson, Orange, Yellow, Lime, Green, Aqua, Teal, Blue, Purple, Pink, White</dd>
+              <dt>New factions</dt><dd>Start on <b>Lime</b></dd>
+              <dt>Who picks</dt><dd>Leader and co-leaders</dd>
+              <dt>Cost</dt><dd>Free</dd>
+            </dl>
+          </div>
         </section>
 
         <section class="guide-sec" id="wars" aria-labelledby="wars-title">
