@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>CrabSMP Wiki | Events</title>
-  <meta name="description" content="CrabSMP events: King of the Hill, the Fallen Knight boss, Eye of the Knight, loot drops every 15 minutes and chat games, with times and rewards." />
+  <meta name="description" content="CrabSMP events: King of the Hill, four arena bosses, Eye of the Knight, loot drops every 15 minutes and chat games, with times and rewards." />
   <meta name="author" content="CrabSMP" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#100f12" />
@@ -16,7 +16,7 @@
   <meta property="og:site_name" content="CrabSMP" />
   <meta property="og:locale" content="en_GB" />
   <meta property="og:title" content="Events | CrabSMP Wiki" />
-  <meta property="og:description" content="King of the Hill, the Fallen Knight boss, loot drops and chat games, with rewards and times." />
+  <meta property="og:description" content="King of the Hill, four arena bosses, loot drops and chat games, with rewards and times." />
   <meta property="og:url" content="https://crabsmp.net/wiki/events" />
   <meta property="og:image" content="https://crabsmp.net/media/og.jpg" />
 
@@ -99,14 +99,14 @@
           <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/crown_gold.png" alt="" /></span>
           <h1>Events</h1>
         </div>
-        <p class="lead">King of the Hill, the Fallen Knight boss, loot drops and chat games: when they run and what you win.</p>
+        <p class="lead">King of the Hill, four arena bosses, loot drops and chat games: when they run and what you win.</p>
       </header>
       <nav class="subnav" aria-label="On this page" data-toc data-subnav>
         <p class="subnav__title" aria-hidden="true">On this page</p>
         <div class="subnav__track">
           <a href="#schedule">When</a>
           <a href="#koth">King of the Hill</a>
-          <a href="#boss">Fallen Knight</a>
+          <a href="#boss">Arena bosses</a>
           <a href="#eye">Eye of the Knight</a>
           <a href="#drops">Loot drops</a>
           <a href="#chat-games">Chat games</a>
@@ -118,7 +118,7 @@
           <h2 id="tldr-title">In short</h2>
           <ul>
             <li><strong>King of the Hill</strong> runs for 5 minutes about every 30 minutes at Freeplay. Stay closest to the hill centre to win.</li>
-            <li>The <strong>Fallen Knight</strong> boss wakes at the PvP Arena 5 minutes after each round.</li>
+            <li>One of four <strong>arena bosses</strong> wakes at the PvP Arena 5 minutes after each round.</li>
             <li>Boss rewards go to the <strong>top damage</strong> player and everyone with at least 5% of the damage, if they are online.</li>
             <li><strong>Loot drops</strong> fall every 15 minutes, at the PvP Arena or spawn.</li>
             <li><strong>Chat games</strong> pop up about every 10 minutes. The first to type the answer wins 150 to 400 coins.</li>
@@ -128,10 +128,10 @@
 
         <section class="guide-sec" id="schedule" aria-labelledby="schedule-title">
           <h2 id="schedule-title">When events happen</h2>
-          <p>King of the Hill runs on a timer, and the Fallen Knight boss follows each round. The tip line at the top of your screen counts down to the next one, whichever comes first. You do not need to run any command. To hide the tip line, turn off <span class="mc">Bossbar</span> under HUD in <button class="cmd" type="button" data-copy="/settings" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/settings</button>.</p>
+          <p>King of the Hill runs on a timer, and an arena boss follows each round. The tip line at the top of your screen counts down to the next one, whichever comes first, and names the boss that is coming. You do not need to run any command. To hide the tip line, turn off <span class="mc">Bossbar</span> under HUD in <button class="cmd" type="button" data-copy="/settings" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/settings</button>.</p>
           <div class="tiles">
             <div class="tile tile--gold"><img class="glyph" src="../media/icons/glyph/crown_gold.png" alt="" /><strong>King of the Hill</strong><span>A 5 minute round about every 30 minutes, at Freeplay.</span></div>
-            <div class="tile tile--red"><img class="glyph" src="../media/icons/glyph/sword.png" alt="" /><strong>Fallen Knight</strong><span>A boss fight 5 minutes after each King of the Hill round, at the PvP Arena.</span></div>
+            <div class="tile tile--red"><img class="glyph" src="../media/icons/glyph/sword.png" alt="" /><strong>Arena bosses</strong><span>A boss fight 5 minutes after each King of the Hill round, at the PvP Arena.</span></div>
             <div class="tile tile--aqua"><img class="glyph" src="../media/icons/glyph/gift.png" alt="" /><strong>Loot drops</strong><span>Items fall from the sky every 15 minutes, at the PvP Arena or spawn.</span></div>
             <div class="tile tile--green"><img class="glyph" src="../media/icons/glyph/chat.png" alt="" /><strong>Chat games</strong><span>A quick puzzle in chat about every 10 minutes, while 2 or more players are online.</span></div>
           </div>
@@ -175,15 +175,16 @@
         </section>
 
         <section class="guide-sec" id="boss" aria-labelledby="boss-title">
-          <h2 id="boss-title">The Fallen Knight</h2>
-          <p>The Fallen Knight is a boss that wakes at the PvP Arena, about 580 blocks from spawn. You can warp there from the warp menu. Everyone who fights it fights together, and full PvP still applies, so other players can attack you during the fight.</p>
+          <h2 id="boss-title">Arena bosses</h2>
+          <p>Four bosses take turns at the PvP Arena, about 580 blocks from spawn: the Fallen Knight, the Rift Stalker, the Forgotten Colossus and the Ashen Blade. Each one comes once before any of them repeats. You can warp there from the warp menu. Everyone who fights a boss fights together, and full PvP still applies, so other players can attack you during the fight.</p>
           <ul class="bullets">
             <li><strong>When:</strong> 5 minutes after each King of the Hill round ends, so roughly every 30 minutes. It needs at least one player online and no King of the Hill running; if it cannot start it tries again every 2 minutes. A server restart cancels a booked boss, so the next one comes after the next King of the Hill round.</li>
-            <li>The chat announces it with <span class="mc">The Fallen Knight has awoken!</span> and tells you to head to the PvP Arena.</li>
-            <li>It targets players within 48 blocks and is kept within 45 blocks of the arena centre.</li>
-            <li>It cannot be hurt by falling, lightning, drowning, suffocation or the void, and it takes no knockback.</li>
+            <li>The chat names the boss and tells you to head to the PvP Arena.</li>
+            <li>Every boss has 2,500 health (1,250 hearts) and changes at half health, in stage two.</li>
+            <li>A boss is kept within 45 blocks of the arena centre. It cannot be hurt by falling, lightning, drowning, suffocation or the void, and it takes no knockback.</li>
+            <li>Dying to a boss costs a heart, like any other death. See <a href="lifesteal.html">lifesteal</a>.</li>
           </ul>
-          <h3>Stages</h3>
+          <h3>The Fallen Knight</h3>
           <div class="table-wrap"><table class="table">
             <thead><tr><th scope="col">Stat</th><th scope="col">Stage one</th><th scope="col">Stage two (below 50% health)</th></tr></thead>
             <tbody>
@@ -195,11 +196,57 @@
             </tbody>
           </table></div>
           <p>When it drops below half health, lightning strikes and the Knight roars. Four <strong>Fallen Archers</strong> appear, then two more every 30 seconds, with up to 6 alive at once. Each archer has 40 health. The Knight blinks next to the nearest player who is more than 8 blocks away about every 9 seconds, and the archers blink to about 11 blocks from a player every 16 seconds. Damage from archers and the environment does not count toward your share; ranged hits you land do.</p>
+          <h3>How the other three fight</h3>
+          <p>The Rift Stalker, the Forgotten Colossus and the Ashen Blade each fight with their own attacks. Nearly every attack is drawn on the floor before it lands: a circle fills up and hurts when it is full, and a line of diamonds shows where something will run. Shields and armour work against claws, fists and blades. They do not help against eruptions, rings and fire, so get out of those.</p>
+          <p>A boss that makes a mistake is <strong>staggered</strong>. It drops to the floor for 5 seconds and takes <strong>1.5 times</strong> damage. The word above its name tells you when.</p>
+          <h3>The Rift Stalker</h3>
+          <p>A tall shadow that steps through tears in the air. In stage two it grows a second pair of arms. Finding the real one among its copies staggers it.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Attack</th><th scope="col">What it does</th><th scope="col">What to do</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Claws</th><td>Two swipes, often followed by a wide sweep</td><td>Step back or block</td></tr>
+              <tr><th scope="row">Rift step</th><td>A tear opens behind a player, then it steps out swinging</td><td>Turn round when you hear the tear</td></tr>
+              <tr><th scope="row">Rift shards</th><td>Throws crystals ahead of where you are running</td><td>Change direction</td></tr>
+              <tr><th scope="row">Screech</th><td>Hurts and blinds everyone who is looking at it</td><td>Look away until it stops</td></tr>
+              <tr><th scope="row">Shadow copies (stage two)</th><td>Splits into five, and only one is real</td><td>Hit the one with a glowing heart. The others burst when struck</td></tr>
+              <tr><th scope="row">Rifts (stage two)</th><td>Rifts open under every player, three times</td><td>Keep moving</td></tr>
+              <tr><th scope="row">Collapse (stage two)</th><td>Pulls everyone in, then bursts</td><td>Run out of the circle</td></tr>
+            </tbody>
+          </table></div>
+          <h3>The Forgotten Colossus</h3>
+          <p>An old stone giant with a garden on its back. It is slow, and everything it does shakes the floor. In stage two its core burns through the stone.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Attack</th><th scope="col">What it does</th><th scope="col">What to do</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Uppercut</th><td>Throws players up, then slams where one lands</td><td>Leave the circle in front of it</td></tr>
+              <tr><th scope="row">Backhand</th><td>A wide sweep that knocks you far back</td><td>Step back or block</td></tr>
+              <tr><th scope="row">Slam</th><td>Both fists down, and a ring runs across the floor</td><td>Jump over the ring</td></tr>
+              <tr><th scope="row">Barrage</th><td>Its arms turn into cannons</td><td>Leave the marked circles</td></tr>
+              <tr><th scope="row">Thicket</th><td>Lanes of amber spikes burst from the floor</td><td>Stand between the lanes</td></tr>
+              <tr><th scope="row">Charge</th><td>Runs in a straight line and cannot stop</td><td>Lead it into the wall to stagger it</td></tr>
+              <tr><th scope="row">Quake (stage two)</th><td>Three slams in a row with wider rings</td><td>Jump each ring</td></tr>
+              <tr><th scope="row">Mend (once, below 40% health)</th><td>Kneels and heals from three amber hearts. Nothing can hurt it</td><td>Break all three hearts to stagger it</td></tr>
+            </tbody>
+          </table></div>
+          <h3>The Ashen Blade</h3>
+          <p>A duellist with two swords and soul fire in his ribs. Patience beats him.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Attack</th><th scope="col">What it does</th><th scope="col">What to do</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Combo</th><td>Quick cuts and then a heavy one</td><td>Block, and hit back after the heavy cut</td></tr>
+              <tr><th scope="row">Guard</th><td>Returns every blow. Three returned blows set off the whirlwind</td><td>Stop hitting. If nobody touches his guard, he is staggered</td></tr>
+              <tr><th scope="row">Whirlwind</th><td>Spins and follows the nearest player</td><td>Run. He is slower than a sprint</td></tr>
+              <tr><th scope="row">Soul waves</th><td>Waves of fire along marked lanes</td><td>Step aside or jump</td></tr>
+              <tr><th scope="row">Soul skulls</th><td>Fans of five skulls</td><td>Keep your distance and move between them</td></tr>
+              <tr><th scope="row">Leap</th><td>Marks a player and lands on them, three times in a row in stage two</td><td>Leave the circle</td></tr>
+              <tr><th scope="row">Ring of fire (stage two)</th><td>Closes a ring 17 blocks out for 25 seconds</td><td>Stay inside it</td></tr>
+            </tbody>
+          </table></div>
           <h3>How it ends</h3>
           <ul class="bullets">
             <li>Players kill it, and rewards are paid.</li>
             <li>The fight times out after 15 minutes without a kill.</li>
-            <li>The Knight leaves after 3 minutes with no player hit.</li>
+            <li>The boss leaves after 3 minutes with no player hit.</li>
             <li>Staff can cancel it.</li>
           </ul>
           <p>If it is not killed, it vanishes and nothing is paid.</p>
@@ -217,9 +264,9 @@
 
         <section class="guide-sec" id="eye" aria-labelledby="eye-title">
           <h2 id="eye-title">Eye of the Knight</h2>
-          <p>There is a <strong>1 in 3</strong> chance that an <span class="mc">Eye of the Knight</span> drops where the Knight falls. It is a real item, so anyone nearby can grab it.</p>
+          <p>There is a <strong>1 in 3</strong> chance that an <span class="mc">Eye of the Knight</span> drops where a boss falls. Any of the four can drop one. It is a real item, so anyone nearby can grab it.</p>
           <ul class="bullets">
-            <li>Use it while a boss fight is running and the Knight takes <strong>2 times</strong> player damage for the rest of the fight, stage two included. It is announced in chat.</li>
+            <li>Use it while a boss fight is running and that boss takes <strong>2 times</strong> player damage for the rest of the fight, stage two included. It is announced in chat.</li>
             <li>Eyes do not stack. A second one, or one used when no fight is running, is refused and is not used up.</li>
             <li>You can also get an Eye from an Epic crate or a Mythic crate, and from drop parties. See <a href="crates.html">crates</a>.</li>
           </ul>

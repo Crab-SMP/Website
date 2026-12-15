@@ -25,7 +25,7 @@
     { t: 'Plushies, heads and the podium', u: 'collectibles.html', c: 'Progression', i: 'daily_rewards', d: 'Plushies, player heads and the top three statues.', k: 'plushies heads podium leaderboard statue' },
     { t: 'Factions', u: 'factions.html', c: 'PvP and teams', i: 'clan', d: 'Make a faction, share a bank and go to war.', k: 'faction team clan bank war wager members outline outlines colour teammates' },
     { t: 'Duels', u: 'duels.html', c: 'PvP and teams', i: 'duel', d: 'Duels, kits, betting, ranked and custom kits.', k: 'duel ranked elo kits bet shards custom kit arena java pvp' },
-    { t: 'Events', u: 'events.html', c: 'PvP and teams', i: 'crown_gold', d: 'King of the Hill, the Fallen Knight, chat games and loot drops.', k: 'koth king of the hill boss fallen knight loot drop event chat games chatgames trivia' },
+    { t: 'Events', u: 'events.html', c: 'PvP and teams', i: 'crown_gold', d: 'King of the Hill, arena bosses, chat games and loot drops.', k: 'koth king of the hill boss fallen knight rift stalker forgotten colossus ashen blade loot drop event chat games chatgames trivia' },
     { t: 'Ranks and the store', u: 'ranks.html', c: 'The server', i: 'rank_crabdemon', d: 'What each rank gives and how purchases arrive.', k: 'ranks store crabplus crabextra crabdemon buy tebex purchase song songs cashout teleport countdown' },
     { t: 'Voting', u: 'voting.html', c: 'The server', i: 'star', d: 'Where to vote and what each vote pays.', k: 'vote voting rewards sites' },
     { t: 'Discord', u: 'discord.html', c: 'The server', i: 'discord', d: 'Link your account and what linking gives you.', k: 'discord link account verify leaderboards top players translation translate language bump invite' },
