@@ -678,7 +678,7 @@
     var canvas = $('.story__fx', section);
     if (!heartsEl || !steps.length) return;
 
-    var N = 30;
+    var N = 20;
     var hearts = [];
     var states = [];
     for (var i = 0; i < N; i++) {
@@ -782,13 +782,13 @@
     function loseBurst()   { burstAt(10, 'heart', 0.9); sound('lose', { x: heartX(10) }); }
     function deadBurst()   { for (var q = 0; q < 10; q += 3) burstAt(q, 'dust', 0.6); sound('death'); }
     function reviveBurst() { for (var r = 0; r < 10; r += 2) burstAt(r, 'gold', 0.6); sound('totem'); }
-    function thirtyBurst() { for (var q = 20; q < 30; q += 3) burstAt(q, 'gold', 0.5); sound('levelup'); }
+    function capBurst()    { for (var q = 10; q < N; q += 3) burstAt(q, 'gold', 0.5); sound('levelup'); }
     function bottleSound() { sound('beacon'); }
     function enchantSound() { sound('enchant'); }
 
     function heartSound(i, from, to) {
       if (to === 'full' && from === 'empty') {
-        note(i < 10 ? i : 5 + Math.round((i - 10) * 0.55), { inst: 'pling', x: heartX(i), gain: 0.8 });
+        note(i < 10 ? i : i - 5, { inst: 'pling', x: heartX(i), gain: 0.8 });
       } else if (to === 'flash') {
         sound('hurt', cur === 3 ? { x: heartX(i), step: 9 - i, gain: 0.6 } : { x: heartX(i) });
       } else if (to === 'gold' && cur === 4) {
@@ -824,7 +824,7 @@
         }
       } else {
         for (k = 0; k < 10; k++) out[k] = 'full';
-        for (k = 10; k < N; k++) out[k] = t > 0.04 + (k - 10) * 0.034 ? 'full' : 'empty';
+        for (k = 10; k < N; k++) out[k] = t > 0.04 + (k - 10) * 0.068 ? 'full' : 'empty';
       }
       return out;
     }
@@ -886,7 +886,7 @@
       fire('bottle', s > 4 || (s === 4 && t > 0.08), play, bottleSound);
       fire('revive', s > 4 || (s === 4 && t > 0.34), play, reviveBurst);
       fire('full', s === 5 && t > 0.72, play, enchantSound);
-      fire('thirty', s === 5 && t > 0.9, play, thirtyBurst);
+      fire('cap', s === 5 && t > 0.9, play, capBurst);
       lastP = p;
     }
 

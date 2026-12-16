@@ -252,7 +252,7 @@ html.js.is-ready .hero__cue { opacity: 1; }
 .story__hearts {
   display: grid;
   grid-template-columns: repeat(10, calc(var(--h) * 8 / 9));
-  grid-template-rows: repeat(3, calc(var(--h) * 10 / 9));
+  grid-template-rows: repeat(2, calc(var(--h) * 10 / 9));
   padding-right: calc(var(--h) / 9);
 }
 .heart {
@@ -263,9 +263,8 @@ html.js.is-ready .hero__cue { opacity: 1; }
   image-rendering: pixelated;
   transition: transform 220ms var(--ease-pop);
 }
-.story__hearts .heart:nth-child(-n+10)                   { grid-row: 3; }
-.story__hearts .heart:nth-child(n+11):nth-child(-n+20)   { grid-row: 2; }
-.story__hearts .heart:nth-child(n+21)                    { grid-row: 1; }
+.story__hearts .heart:nth-child(-n+10) { grid-row: 2; }
+.story__hearts .heart:nth-child(n+11)  { grid-row: 1; }
 .heart[data-state="empty"]  { background-image: url('../media/ui/hearts/empty.svg'); }
 .heart[data-state="flash"]  { background-image: url('../media/ui/hearts/flash.svg'); transform: scale(1.22); }
 .heart[data-state="gold"]   { background-image: url('../media/ui/hearts/gold.svg'); transform: scale(1.1); }
