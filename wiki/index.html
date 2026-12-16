@@ -83,18 +83,27 @@
 
 <main id="main">
 
-  <section class="page-hero wiki-hero" aria-labelledby="wiki-title">
-    <div class="page-hero__bg" aria-hidden="true">
-      <img class="page-hero__photo"
+  <section class="hero wiki-hero" aria-labelledby="wiki-title">
+    <div class="hero__world" aria-hidden="true">
+      <img class="hero__photo"
            src="../media/header-images/wiki.webp"
            srcset="../media/header-images/wiki-960.webp 960w, ../media/header-images/wiki.webp 1920w"
            sizes="100vw" alt="" fetchpriority="high" decoding="async" />
-      <canvas data-motes="dust"></canvas>
+      <canvas class="hero__motes" data-motes="dust"></canvas>
+      <div class="hero__shade"></div>
     </div>
-    <div class="shell page-hero__content wiki-hero__inner">
-      <h1 class="display-1 on-image" id="wiki-title" data-enter data-split>CrabSMP Wiki</h1>
-      <p class="lead" data-enter>How everything on the server works, with every number taken from the game.</p>
-      <div data-enter>
+
+    <div class="hero__content shell">
+      <div class="hero__mark" data-enter>
+        <picture>
+          <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../media/logo-animated.avif" />
+          <img class="hero__logo" src="../media/logo.png" alt="" width="840" height="840" />
+        </picture>
+        <span class="splash" data-splashes="29 guides!|Crabtastic!|Read all about it!" aria-hidden="true">29 guides!</span>
+      </div>
+      <h1 class="hero__title display-hero on-image" id="wiki-title" data-enter data-split>CrabSMP Wiki</h1>
+      <p class="hero__lead lead" data-enter>How everything on the server works, with every number taken from the game.</p>
+      <div class="wiki-hero__search" data-enter>
         <button class="search-field" type="button" data-search aria-label="Search the wiki">
           <i class="i i-search" aria-hidden="true"></i><span>Search the wiki</span><kbd class="kbd">/</kbd>
         </button>
@@ -106,6 +115,11 @@
         <a class="mc-btn mc-btn--sm mc-btn--ghost" href="lifesteal.html"><img class="glyph glyph--1" src="../media/icons/glyph/lifesteal_heart.png" alt="" />Lifesteal and hearts</a>
       </nav>
     </div>
+
+    <a class="hero__cue" href="#guides">
+      <span>Scroll</span>
+      <i class="i i-arrow-down" aria-hidden="true"></i>
+    </a>
   </section>
 
   <section class="wiki-block" id="guides" aria-labelledby="guides-title">

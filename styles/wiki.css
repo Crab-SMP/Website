@@ -1,13 +1,10 @@
 html { scroll-padding-top: calc(var(--topbar-h) + 64px); }
 
-.wiki-hero {
-  align-items: center;
-  min-height: min(58vh, 540px);
-  text-align: center;
+.wiki-hero .hero__photo { opacity: 0.68; }
+@media (max-width: 760px) {
+  .wiki-hero .hero__photo { opacity: 0.6; }
 }
-.wiki-hero .page-hero__photo { opacity: 0.6; }
-.wiki-hero__inner { width: 100%; }
-.wiki-hero .lead { margin-inline: auto; color: var(--text); }
+.wiki-hero__search { width: min(560px, 100%); }
 .wiki-hero__quick {
   display: flex;
   flex-wrap: wrap;
@@ -30,9 +27,8 @@ html { scroll-padding-top: calc(var(--topbar-h) + 64px); }
   display: flex;
   align-items: center;
   gap: 14px;
-  width: min(560px, 100%);
+  width: 100%;
   min-height: 52px;
-  margin-inline: auto;
   padding: calc(var(--g) * 2) 12px 0 18px;
   font-family: var(--font-ui);
   font-size: 18px;

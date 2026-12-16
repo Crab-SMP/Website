@@ -99,48 +99,52 @@
 
 <main id="main">
 
-  <section class="page-hero store-hero" aria-labelledby="store-title">
-    <div class="page-hero__bg" aria-hidden="true">
-      <img class="page-hero__photo"
+  <section class="hero store-hero" aria-labelledby="store-title">
+    <div class="hero__world" aria-hidden="true">
+      <img class="hero__photo"
            src="media/header-images/store.webp"
            srcset="media/header-images/store-960.webp 960w, media/header-images/store.webp 1920w"
            sizes="100vw" alt="" fetchpriority="high" decoding="async" />
-      <canvas class="store-hero__ash" data-motes="ash"></canvas>
+      <canvas class="hero__motes" data-motes="ash"></canvas>
+      <div class="hero__shade"></div>
     </div>
 
-    <div class="shell page-hero__content store-hero__grid">
-      <div class="store-hero__copy">
-        <p class="label" data-enter>The store</p>
-        <h1 class="display-1 on-image" id="store-title" data-enter data-split>Look the part. <em>Never pay to win.</em></h1>
-        <p class="lead" data-enter>
-          Three permanent ranks, the Premium Battlepass, Lifesteal revives and
-          matching cosmetic sets. Nothing here sells weapons, armour or damage.
-          Buy it, stay online, and it lands on your account within a minute.
-        </p>
-        <div class="store-hero__actions" data-enter>
-          <a class="mc-btn mc-btn--lg" href="#ranks">Browse ranks <i class="i i-arrow-down" aria-hidden="true"></i></a>
-          <button class="promo" type="button" data-copy="CRAB10" data-toast-title="Discount code copied" data-toast="Use CRAB10 at checkout for 10% off" data-toast-icon="media/icons/glyph/tag.png" aria-label="Copy discount code CRAB10, 10% off at checkout">
-            <span class="promo__label">10% off with</span>
-            <span class="promo__code">CRAB10</span>
-            <span class="promo__copy"><span class="swap"><span class="swap__idle"><i class="i i-copy" aria-hidden="true"></i> Copy</span><span class="swap__done"><i class="i i-check" aria-hidden="true"></i> Copied</span></span></span>
-          </button>
+    <div class="hero__content shell">
+      <div class="hero__mark crests" data-enter>
+        <canvas class="crests__trail" data-trail aria-hidden="true"></canvas>
+        <div class="crests__scene">
+          <picture>
+            <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="media/logo-animated.avif" />
+            <img class="hero__logo" src="media/logo.png" alt="" width="840" height="840" />
+          </picture>
+          <div class="crests__orbit" aria-hidden="true">
+            <img class="crest crest--plus" src="media/icons/glyph/rank_crabplus.png" alt="" />
+            <img class="crest crest--extra" src="media/icons/glyph/rank_crabextra.png" alt="" />
+            <img class="crest crest--demon" src="media/icons/glyph/rank_crabdemon.png" alt="" />
+          </div>
         </div>
-        <ul class="store-hero__chips" data-enter>
-          <li class="chip"><img class="glyph glyph--1" src="media/icons/glyph/revive_beacon.png" alt="" /> Permanent, never expires</li>
-          <li class="chip"><img class="glyph glyph--1" src="media/icons/glyph/tpa.png" alt="" /> Delivered within a minute</li>
-          <li class="chip"><img class="glyph glyph--1" src="media/icons/glyph/sword.png" alt="" /> Never pay to win</li>
-        </ul>
+        <span class="splash" data-splashes="Not pay to win!|Crabtastic!|All. For. You." aria-hidden="true">Not pay to win!</span>
       </div>
-
-      <div class="crests" data-enter aria-hidden="true">
-        <canvas class="crests__trail" data-trail></canvas>
-        <div class="crests__orbit">
-          <img class="crest crest--plus" src="media/icons/glyph/rank_crabplus.png" alt="" />
-          <img class="crest crest--extra" src="media/icons/glyph/rank_crabextra.png" alt="" />
-          <img class="crest crest--demon" src="media/icons/glyph/rank_crabdemon.png" alt="" />
-        </div>
+      <h1 class="hero__title display-hero on-image" id="store-title" data-enter data-split>Look the part. Never pay to win.</h1>
+      <p class="hero__lead lead" data-enter>
+        Three permanent ranks, the Premium Battlepass, Lifesteal revives and
+        matching cosmetic sets. Nothing here sells weapons, armour or damage.
+        Buy it, stay online, and it lands on your account within a minute.
+      </p>
+      <div class="hero__actions" data-enter>
+        <a class="mc-btn mc-btn--lg" href="#ranks">Browse ranks <i class="i i-arrow-down" aria-hidden="true"></i></a>
+        <button class="promo" type="button" data-copy="CRAB10" data-toast-title="Discount code copied" data-toast="Use CRAB10 at checkout for 10% off" data-toast-icon="media/icons/glyph/tag.png" aria-label="Copy discount code CRAB10, 10% off at checkout">
+          <span class="promo__label">10% off with</span>
+          <span class="promo__code">CRAB10</span>
+          <span class="promo__copy"><span class="swap"><span class="swap__idle"><i class="i i-copy" aria-hidden="true"></i> Copy</span><span class="swap__done"><i class="i i-check" aria-hidden="true"></i> Copied</span></span></span>
+        </button>
       </div>
     </div>
+
+    <a class="hero__cue" href="#ranks">
+      <span>Scroll</span>
+      <i class="i i-arrow-down" aria-hidden="true"></i>
+    </a>
   </section>
 
   <section class="section" id="ranks" aria-labelledby="ranks-heading">

@@ -79,18 +79,26 @@
 
 <main id="main">
 
-  <section class="page-hero status-hero" aria-labelledby="status-title">
-    <div class="page-hero__bg" aria-hidden="true">
-      <img class="page-hero__photo"
+  <section class="hero status-hero" aria-labelledby="status-title">
+    <div class="hero__world" aria-hidden="true">
+      <img class="hero__photo"
            src="media/header-images/status.webp"
            srcset="media/header-images/status-960.webp 960w, media/header-images/status.webp 1920w"
            sizes="100vw" alt="" fetchpriority="high" decoding="async" />
+      <canvas class="hero__motes" data-motes="dust"></canvas>
+      <div class="hero__shade"></div>
     </div>
 
-    <div class="shell page-hero__content status-hero__content">
-      <p class="label" data-enter>Status</p>
-      <h1 class="display-1 on-image" id="status-title" data-enter data-split>Server <em>status.</em></h1>
-      <p class="lead status-sub" data-enter data-status-sub>
+    <div class="hero__content shell">
+      <div class="hero__mark" data-enter>
+        <picture>
+          <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="media/logo-animated.avif" />
+          <img class="hero__logo" src="media/logo.png" alt="" width="840" height="840" />
+        </picture>
+        <span class="splash" data-splashes="Crabtastic!|See you in there!|All. For. You." aria-hidden="true">Crabtastic!</span>
+      </div>
+      <h1 class="hero__title display-hero on-image" id="status-title" data-enter data-split>Server status</h1>
+      <p class="hero__lead lead status-sub" data-enter data-status-sub>
         <span class="is-shown" data-state="checking">Live status for CrabSMP. Check before you join.</span>
         <span data-state="online">CrabSMP is up and taking players. See you in there.</span>
         <span data-state="offline">The server is not answering right now. Updates go out on Discord first.</span>
@@ -116,14 +124,19 @@
         <span data-status-checked>Checking…</span>
       </div>
 
-      <div class="status-actions" data-enter>
+      <div class="hero__actions" data-enter>
         <button class="mc-btn mc-btn--lg" type="button" data-copy="play.crabsmp.net" data-toast-title="Server IP copied"><span class="swap"><span class="swap__idle"><i class="i i-copy" aria-hidden="true"></i> Copy IP</span><span class="swap__done"><i class="i i-check" aria-hidden="true"></i> Copied!</span></span></button>
         <a class="mc-btn mc-btn--lg mc-btn--ghost" href="about.html#how-to-join"><i class="i i-info" aria-hidden="true"></i> How to join</a>
       </div>
     </div>
+
+    <a class="hero__cue" href="#details">
+      <span>Scroll</span>
+      <i class="i i-arrow-down" aria-hidden="true"></i>
+    </a>
   </section>
 
-  <section class="section section--tight" aria-labelledby="details-title">
+  <section class="section section--tight" id="details" aria-labelledby="details-title">
     <div class="shell">
       <h2 class="visually-hidden" id="details-title">Connection details</h2>
       <dl class="details" data-reveal>

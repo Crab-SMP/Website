@@ -103,23 +103,31 @@
 
 <main id="main">
 
-  <section class="page-hero about-hero" aria-labelledby="about-title">
-    <div class="page-hero__bg" aria-hidden="true">
-      <img class="page-hero__photo"
+  <section class="hero about-hero" aria-labelledby="about-title">
+    <div class="hero__world" aria-hidden="true">
+      <img class="hero__photo"
            src="media/slideshow/slide1.webp"
            srcset="media/slideshow/slide1-960.webp 960w, media/slideshow/slide1.webp 1920w"
            sizes="100vw" alt="" fetchpriority="high" decoding="async" />
-      <canvas class="page-hero__motes" data-motes="dust"></canvas>
+      <canvas class="hero__motes" data-motes="dust"></canvas>
+      <div class="hero__shade"></div>
     </div>
-    <div class="shell page-hero__content">
-      <p class="label" data-enter>About</p>
-      <h1 class="display-1 on-image" id="about-title" data-enter data-split>What is <em>CrabSMP?</em></h1>
-      <p class="lead" data-enter>
+
+    <div class="hero__content shell">
+      <div class="hero__mark" data-enter>
+        <picture>
+          <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="media/logo-animated.avif" />
+          <img class="hero__logo" src="media/logo.png" alt="" width="840" height="840" />
+        </picture>
+        <span class="splash" data-splashes="Crabtastic!|All. For. You.|Free to play!|100% Bedrock!" aria-hidden="true">Crabtastic!</span>
+      </div>
+      <h1 class="hero__title display-hero on-image" id="about-title" data-enter data-split>What is CrabSMP?</h1>
+      <p class="hero__lead lead" data-enter>
         A <strong>Bedrock Lifesteal SMP</strong> where you fight for hearts, hunt
         bounties, and run the auction house. Xbox, PlayStation, Switch, Mobile,
         PC. Free to play.
       </p>
-      <div class="about-hero__actions" data-enter>
+      <div class="hero__actions" data-enter>
         <button class="ip-field" type="button" data-copy="play.crabsmp.net" data-toast-title="Server IP copied" aria-label="Copy server IP, play.crabsmp.net">
           <span class="ip-field__label">Server Address</span>
           <span class="ip-field__value">play.crabsmp.net</span>
@@ -128,9 +136,14 @@
         <a class="mc-btn mc-btn--lg" href="#how-to-join">How to join <i class="i i-arrow-down" aria-hidden="true"></i></a>
       </div>
     </div>
+
+    <a class="hero__cue" href="#how-it-works">
+      <span>Scroll</span>
+      <i class="i i-arrow-down" aria-hidden="true"></i>
+    </a>
   </section>
 
-  <section class="section" aria-labelledby="how-title">
+  <section class="section" id="how-it-works" aria-labelledby="how-title">
     <div class="shell">
       <header class="head">
         <p class="label">How it works</p>

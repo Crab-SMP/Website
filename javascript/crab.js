@@ -596,10 +596,10 @@
   }
 
   function initHero() {
-    var heroes = $$('.hero, .page-hero');
+    var heroes = $$('.hero');
     if (!heroes.length) return;
     heroes.forEach(function (hero) {
-      var movers = $$('.hero__photo, .hero__content, .page-hero__bg img, .page-hero__photo, .page-hero__content', hero);
+      var movers = $$('.hero__photo, .hero__content', hero);
       var top = 0;
       var height = 1;
       var last = -1;

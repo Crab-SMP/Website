@@ -1,10 +1,6 @@
-.about-hero .page-hero__photo { object-position: 50% 40%; }
-.about-hero .page-hero__content { max-width: calc(980px + var(--gutter) * 2); }
-.about-hero__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-  margin-top: 34px;
+.about-hero .hero__photo { object-position: 50% 40%; opacity: 0.78; }
+@media (max-width: 760px) {
+  .about-hero .hero__photo { opacity: 0.64; }
 }
 
 .pillars {

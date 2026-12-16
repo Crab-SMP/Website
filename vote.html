@@ -99,34 +99,46 @@
 
 <main id="main">
 
-  <section class="page-hero vote-hero" aria-labelledby="vote-title">
-    <div class="page-hero__bg" aria-hidden="true">
-      <img class="page-hero__photo"
+  <section class="hero vote-hero" aria-labelledby="vote-title">
+    <div class="hero__world" aria-hidden="true">
+      <img class="hero__photo"
            src="media/header-images/vote.webp"
            srcset="media/header-images/vote-960.webp 960w, media/header-images/vote.webp 1920w"
            sizes="100vw" alt="" fetchpriority="high" decoding="async" />
-      <canvas data-motes="stars"></canvas>
+      <canvas class="hero__motes" data-motes="stars"></canvas>
+      <div class="hero__shade"></div>
     </div>
-    <div class="shell page-hero__content vote-hero__grid">
-      <div>
-        <p class="label" data-enter>Vote</p>
-        <h1 class="display-1 on-image" id="vote-title" data-enter data-split>Vote daily. <em>Get rewarded.</em></h1>
-        <p class="lead" data-enter>
-          Vote for CrabSMP on the sites below and earn rewards in game, while
-          boosting our public visibility. Use <strong class="mc-cmd">/vote</strong>
-          in game for the full breakdown of what you get.
-        </p>
-      </div>
 
-      <div class="vote-meter" data-vote-meter data-enter aria-live="polite">
-        <p class="vote-meter__label">Today</p>
-        <p class="vote-meter__count"><b data-vote-count>0</b><span>/3</span></p>
-        <div class="vote-meter__pips" aria-hidden="true">
-          <span class="vote-meter__pip"></span><span class="vote-meter__pip"></span><span class="vote-meter__pip"></span>
+    <div class="hero__content shell">
+      <div class="hero__mark" data-enter>
+        <picture>
+          <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="media/logo-animated.avif" />
+          <img class="hero__logo" src="media/logo.png" alt="" width="840" height="840" />
+        </picture>
+        <span class="splash" data-splashes="Every vote counts!|Crabtastic!|Vote daily!" aria-hidden="true">Every vote counts!</span>
+      </div>
+      <h1 class="hero__title display-hero on-image" id="vote-title" data-enter data-split>Vote daily. Get rewarded.</h1>
+      <p class="hero__lead lead" data-enter>
+        Vote for CrabSMP on the sites below and earn rewards in game, while
+        boosting our public visibility. Use <strong class="mc-cmd">/vote</strong>
+        in game for the full breakdown of what you get.
+      </p>
+      <div class="hero__actions" data-enter>
+        <div class="vote-meter" data-vote-meter aria-live="polite">
+          <p class="vote-meter__label">Voted in this browser today</p>
+          <p class="vote-meter__count"><b data-vote-count>0</b><span>/3</span></p>
+          <div class="vote-meter__pips" aria-hidden="true">
+            <span class="vote-meter__pip"></span><span class="vote-meter__pip"></span><span class="vote-meter__pip"></span>
+          </div>
         </div>
-        <p class="vote-meter__note">sites voted on in the last 24 hours, in this browser</p>
+        <a class="mc-btn mc-btn--lg" href="#vote-sites">Vote now <i class="i i-arrow-down" aria-hidden="true"></i></a>
       </div>
     </div>
+
+    <a class="hero__cue" href="#vote-sites">
+      <span>Scroll</span>
+      <i class="i i-arrow-down" aria-hidden="true"></i>
+    </a>
   </section>
 
   <section class="section section--tight" id="vote-sites" aria-labelledby="sites-title">

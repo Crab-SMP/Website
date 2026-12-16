@@ -103,17 +103,39 @@
 
 <main id="main">
 
-  <section class="page-hero legal-hero" aria-labelledby="privacy-title">
-    <div class="page-hero__bg" aria-hidden="true"><div class="legal-hero__bg"></div></div>
-    <div class="shell page-hero__content">
-      <p class="label" data-enter>Legal</p>
-      <h1 class="display-1" id="privacy-title" data-enter data-split>Privacy <em>policy.</em></h1>
-      <p class="lead" data-enter>How we handle your data, clearly and honestly.</p>
-      <p class="legal-hero__dates" data-enter>Effective <strong>1 January 2026</strong>. Last updated <strong>27 November 2026</strong>.</p>
+  <section class="hero legal-hero" aria-labelledby="privacy-title">
+    <div class="hero__world" aria-hidden="true">
+      <img class="hero__photo"
+           src="media/slideshow/slide1.webp"
+           srcset="media/slideshow/slide1-960.webp 960w, media/slideshow/slide1.webp 1920w"
+           sizes="100vw" alt="" fetchpriority="high" decoding="async" />
+      <canvas class="hero__motes" data-motes="dust"></canvas>
+      <div class="hero__shade"></div>
     </div>
+
+    <div class="hero__content shell">
+      <div class="hero__mark" data-enter>
+        <picture>
+          <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="media/logo-animated.avif" />
+          <img class="hero__logo" src="media/logo.png" alt="" width="840" height="840" />
+        </picture>
+        <span class="splash" data-splashes="In plain words!|Crabtastic!|All. For. You." aria-hidden="true">In plain words!</span>
+      </div>
+      <h1 class="hero__title display-hero on-image" id="privacy-title" data-enter data-split>Privacy policy</h1>
+      <p class="hero__lead lead" data-enter>How we handle your data, clearly and honestly.</p>
+      <p class="legal-hero__dates" data-enter>Effective <strong>1 January 2026</strong>. Last updated <strong>27 November 2026</strong>.</p>
+      <div class="hero__actions" data-enter>
+        <a class="mc-btn mc-btn--lg" href="#contents">Read the policy <i class="i i-arrow-down" aria-hidden="true"></i></a>
+      </div>
+    </div>
+
+    <a class="hero__cue" href="#contents">
+      <span>Scroll</span>
+      <i class="i i-arrow-down" aria-hidden="true"></i>
+    </a>
   </section>
 
-  <section class="section section--tight" aria-label="Privacy policy contents">
+  <section class="section section--tight" id="contents" aria-label="Privacy policy contents">
     <div class="shell doc">
       <nav class="doc__toc" data-toc aria-label="Contents">
         <p class="doc__toc-title">Contents</p>
