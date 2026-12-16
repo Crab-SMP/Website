@@ -335,7 +335,10 @@
   <div class="shell shell--wide">
     <div class="footer__grid">
       <div class="footer__brand">
-        <img src="../media/logo.png" alt="CrabSMP" width="88" height="88" loading="lazy" />
+        <picture>
+          <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="../media/logo-animated.avif" />
+          <img src="../media/logo.png" alt="CrabSMP" width="88" height="88" loading="lazy" />
+        </picture>
         <p>The #1 Minecraft Bedrock Lifesteal SMP. Free to play, on every device.</p>
         <button class="ip-chip" type="button" data-copy="play.crabsmp.net" data-toast-title="Server IP copied" aria-label="Copy server IP, play.crabsmp.net">play.crabsmp.net <i class="i i-copy" aria-hidden="true"></i></button>
       </div>
