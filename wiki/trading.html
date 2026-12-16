@@ -119,7 +119,7 @@
         <aside class="tldr" data-pop aria-labelledby="tldr-title">
           <h2 id="tldr-title">In short</h2>
           <ul>
-            <li>Send coins with <button class="cmd" type="button" data-copy="/pay" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/pay</button>, even to offline players. Up to <strong>50,000</strong> coins at a time, with a <strong>5%</strong> fee.</li>
+            <li>Send coins with <button class="cmd" type="button" data-copy="/pay" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/pay</button>, even to offline players. Up to <strong>100,000,000</strong> coins at a time, with a <strong>5%</strong> fee.</li>
             <li>Your <button class="cmd" type="button" data-copy="/mailbox" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/mailbox</button> holds coins, items and notices that reach you while you are away or your inventory is full.</li>
             <li><button class="cmd" type="button" data-copy="/trade" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/trade</button> swaps one hotbar stack each. Coins cannot go in a trade.</li>
             <li>The <button class="cmd" type="button" data-copy="/ah" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/ah</button> and buy orders (<button class="cmd" type="button" data-copy="/order" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/order</button>) charge sellers <strong>5%</strong> when something sells.</li>
@@ -140,7 +140,7 @@
               </ul>
             </div>
             <dl class="facts">
-              <dt>Limit</dt><dd><b>50,000</b> coins per transfer</dd>
+              <dt>Limit</dt><dd><b>100,000,000</b> coins per transfer</dd>
               <dt>Fee</dt><dd><b>5%</b>, taken from what they receive</dd>
             </dl>
           </div>
@@ -172,7 +172,7 @@
           </ul>
           <p>Open a mail to read it, then press <span class="mc">Claim Items</span> or <span class="mc">Claim Coins</span>. If only part of an item fits, the rest stays in the mail for later.</p>
           <h3>Sending mail</h3>
-          <p><span class="mc">Send Mail</span> sends a message to any player who has played on the server, online or not. You can attach coins and one item stack from your inventory. Attached coins follow the same rules as <button class="cmd" type="button" data-copy="/pay" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/pay</button>: up to 50,000 at a time, with a 5% fee.</p>
+          <p><span class="mc">Send Mail</span> sends a message to any player who has played on the server, online or not. You can attach coins and one item stack from your inventory. Attached coins follow the same rules as <button class="cmd" type="button" data-copy="/pay" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/pay</button>: up to 100,000,000 at a time, with a 5% fee.</p>
           <p>These cannot be mailed: shulker boxes, bundles, potions, tipped arrows, fireworks, banners, shields, filled maps, books and quills, written books, goat horns, suspicious stew, leather armour, wolf armour, and items that are locked to your inventory or kept on death.</p>
           <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Claim before you clear</p><p><span class="mc">Clear All</span> deletes every mail, including coins and items you have not claimed yet, and it cannot be undone. A mailbox holds 100 mails; past that, the oldest mails with nothing left to claim are removed first.</p></div>
         </section>
@@ -195,6 +195,7 @@
           <ul class="bullets">
             <li>Your bid leaves your balance at once. If someone outbids you, you get it back.</li>
             <li>The first bid can match the starting bid. Every bid after that must be at least 1 coin higher.</li>
+            <li>Prices and bids can go up to 100,000,000 coins.</li>
             <li>A bid in the last 2 minutes pushes the end back to 2 minutes from then. A message goes out 5 minutes before an auction ends.</li>
           </ul>
           <h3>Selling</h3>
@@ -210,7 +211,7 @@
           <h2 id="orders-title">Buy orders</h2>
           <p>A buy order is a request. You say what you want and what you will pay, and other players fill it from their inventories. Use <button class="cmd" type="button" data-copy="/order" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/order</button> or <button class="cmd" type="button" data-copy="/orders" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/orders</button>.</p>
           <ul class="bullets">
-            <li>You can ask for any item the shop stocks, except potions, at 1 to 100,000 coins each, and up to 6,400 items per order.</li>
+            <li>You can ask for any item the shop stocks, except potions, at 1 to 100,000 coins each, and up to 6,400 items per order. One order can cost up to 100,000,000 coins in total.</li>
             <li>The full cost leaves your balance when you post the order and is held until it is filled, cancelled or ends.</li>
             <li>An order lasts 3 days. If you cancel it or it ends, you get back the coins for what was not filled.</li>
             <li>Players who fill your order are paid at once, less a 5% fee. The items wait in the order until you collect them from <button class="cmd" type="button" data-copy="/orders" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/orders</button>, and anything that does not fit in your inventory goes to your mailbox.</li>
@@ -232,14 +233,14 @@
           <p><button class="cmd" type="button" data-copy="/coinflip" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/coinflip</button> is a flip against the house, not against another player. It is a fair 50% chance at even money: win and you gain your wager, lose and you lose it. Over time you break even.</p>
           <ul class="bullets">
             <li>You need at least 10 coins.</li>
-            <li>You choose your wager, from 10% of your balance up to all of it, and never more than 1,000,000,000 coins. It is a slider for smaller balances; with more than 16,777,216 coins you type the amount instead.</li>
+            <li>You choose your wager, from 10% of your balance up to all of it, and never more than 100,000,000 coins. It is a slider for smaller balances; with more than 16,777,216 coins you type the amount instead. With 1,000,000,000 coins or more the wager is always 100,000,000.</li>
             <li>After a short "Flipping..." the result is shown to everyone online.</li>
           </ul>
         </section>
 
         <section class="guide-sec" id="casino" aria-labelledby="casino-title">
           <h2 id="casino-title">Casino games</h2>
-          <p>Four more games against the house use the same wager rules as coinflip: at least 10 coins, a wager from 10% of your balance up to all of it, never more than 1,000,000,000 coins, and the result shown to everyone online. Dice and high low are fair; slots and roulette keep a small cut for the house.</p>
+          <p>Four more games against the house use the same wager rules as coinflip: at least 10 coins, a wager from 10% of your balance up to all of it, never more than 100,000,000 coins, and the result shown to everyone online. Dice and high low are fair; slots and roulette keep a small cut for the house.</p>
           <div class="table-wrap"><table class="table">
             <thead><tr><th scope="col">Game</th><th scope="col">How it works</th></tr></thead>
             <tbody>
@@ -257,7 +258,7 @@
           <div class="split">
             <div>
               <ul class="bullets">
-                <li>The target must be online, and your coins leave your balance as soon as you place it.</li>
+                <li>The target must be online, and your coins leave your balance as soon as you place it. You can put up to 100,000,000 coins on a player at a time.</li>
                 <li>The bounty is announced in chat.</li>
                 <li>The killer collects it, minus a 10% hunter fee.</li>
                 <li>If you are offline when a bounty you put coins on is collected, you get a mail saying who claimed it.</li>
