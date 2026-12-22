@@ -232,15 +232,16 @@
           <h2 id="coinflip-title">Coinflip</h2>
           <p><button class="cmd" type="button" data-copy="/coinflip" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/coinflip</button> is a flip against the house, not against another player. It is a fair 50% chance at even money: win and you gain your wager, lose and you lose it. Over time you break even.</p>
           <ul class="bullets">
-            <li>You need at least 10 coins.</li>
-            <li>You choose your wager, from 10% of your balance up to all of it, and never more than 100,000,000 coins. It is a slider for smaller balances; with more than 16,777,216 coins you type the amount instead. With 1,000,000,000 coins or more the wager is always 100,000,000.</li>
+            <li>You choose your wager, from <strong>100</strong> to <strong>1,000,000 coins</strong>.</li>
+            <li>You can be up or down at most <strong>5,000,000 coins a day</strong>, counting coinflip and every casino game together. Wins and losses cancel out, and the limit resets at midnight, UTC+1.</li>
+            <li>A wager is kept small enough that its best win still fits in what you can win that day. The menu shows how much that is.</li>
             <li>After a short "Flipping..." the result is shown to everyone online.</li>
           </ul>
         </section>
 
         <section class="guide-sec" id="casino" aria-labelledby="casino-title">
           <h2 id="casino-title">Casino games</h2>
-          <p>Four more games against the house use the same wager rules as coinflip: at least 10 coins, a wager from 10% of your balance up to all of it, never more than 100,000,000 coins, and the result shown to everyone online. Dice and high low are fair; slots and roulette keep a small cut for the house.</p>
+          <p>Four more games against the house use the same wager rules and share the same daily limit as <a href="#coinflip">coinflip</a>, and the result is shown to everyone online. Because a win has to fit under the daily limit, games with bigger prizes take smaller bets: up to 100,000 coins on slots and 384,615 on green in roulette at the start of a day. Dice and high low are fair; slots and roulette keep a small cut for the house.</p>
           <div class="table-wrap"><table class="table">
             <thead><tr><th scope="col">Game</th><th scope="col">How it works</th></tr></thead>
             <tbody>
