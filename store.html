@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>CrabSMP | Store</title>
-  <meta name="description" content="The CrabSMP store. Three permanent donator ranks, CRABPLUS+, CRABEXTRA+ and CRABDEMON+, the Premium Battlepass, Lifesteal Revives and cosmetic bundles. Quality of life and cosmetics only, never pay to win. Secure checkout handled by Tebex." />
+  <meta name="description" content="The CrabSMP store. Three permanent donator ranks, CRABPLUS+, CRABEXTRA+ and CRABDEMON+, the Premium Battlepass and Lifesteal Revives. Quality of life and cosmetics only, never pay to win. Secure checkout handled by Tebex." />
   <meta name="keywords" content="crabsmp store, crabsmp ranks, crabplus, crabextra, crabdemon, crabsmp battlepass, crabsmp cosmetics, minecraft bedrock lifesteal ranks, crabsmp revive, bedrock server donator rank" />
   <meta name="author" content="CrabSMP" />
   <meta name="robots" content="index, follow" />
@@ -16,13 +16,13 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="CrabSMP" />
   <meta property="og:title" content="CrabSMP Store | Ranks, Battlepass &amp; Cosmetics" />
-  <meta property="og:description" content="Three permanent ranks, the Premium Battlepass, Lifesteal Revives and cosmetic bundles. Quality of life and cosmetics only, never pay to win. Checkout handled by Tebex." />
+  <meta property="og:description" content="Three permanent ranks, the Premium Battlepass and Lifesteal Revives. Quality of life and cosmetics only, never pay to win. Checkout handled by Tebex." />
   <meta property="og:url" content="https://crabsmp.net/store" />
   <meta property="og:image" content="https://crabsmp.net/media/og.jpg" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="CrabSMP Store | Ranks, Battlepass &amp; Cosmetics" />
-  <meta name="twitter:description" content="Three permanent ranks, the Premium Battlepass, Lifesteal Revives and cosmetic bundles. Never pay to win." />
+  <meta name="twitter:description" content="Three permanent ranks, the Premium Battlepass and Lifesteal Revives. Never pay to win." />
   <meta name="twitter:image" content="https://crabsmp.net/media/og.jpg" />
 
   <script data-cfasync="false">
@@ -127,8 +127,8 @@
       </div>
       <h1 class="hero__title display-hero on-image" id="store-title" data-enter data-split>Look the part. Never pay to win.</h1>
       <p class="hero__lead lead" data-enter>
-        Three permanent ranks, the Premium Battlepass, Lifesteal revives and
-        matching cosmetic sets. Nothing here sells weapons, armour or damage.
+        Three permanent ranks, the Premium Battlepass and Lifesteal revives.
+        Nothing here sells weapons, armour or damage.
         Buy it, stay online, and it lands on your account within a minute.
       </p>
       <div class="hero__actions" data-enter>
@@ -377,11 +377,11 @@
             </div>
           </header>
 
-          <ul class="rank__note bundle__set" aria-label="The Season X set, only from the pass">
-            <li class="bundle__slot"><img src="media/cosmetics/wings_season_x.png" alt="Season X Wings" width="32" height="32" loading="lazy" /></li>
-            <li class="bundle__slot"><img src="media/cosmetics/halo_season_x.png" alt="Season X Halo" width="32" height="32" loading="lazy" /></li>
-            <li class="bundle__slot"><img src="media/cosmetics/cape_season_x.png" alt="Season X Cape" width="32" height="32" loading="lazy" /></li>
-            <li class="bundle__slot"><img src="media/cosmetics/pet_wyrm_season_x.png" alt="Season X Wyrm" width="32" height="32" loading="lazy" /></li>
+          <ul class="rank__note season-set" aria-label="The Season X set, only from the pass">
+            <li class="season-set__slot"><img src="media/cosmetics/wings_season_x.png" alt="Season X Wings" width="32" height="32" loading="lazy" /></li>
+            <li class="season-set__slot"><img src="media/cosmetics/halo_season_x.png" alt="Season X Halo" width="32" height="32" loading="lazy" /></li>
+            <li class="season-set__slot"><img src="media/cosmetics/cape_season_x.png" alt="Season X Cape" width="32" height="32" loading="lazy" /></li>
+            <li class="season-set__slot"><img src="media/cosmetics/pet_wyrm_season_x.png" alt="Season X Wyrm" width="32" height="32" loading="lazy" /></li>
           </ul>
 
           <p class="rank__price"><b>$5.99</b><span>one-off</span></p>
@@ -436,253 +436,48 @@
   <section class="section section--deep" id="cosmetics" aria-labelledby="cosmetics-heading">
     <div class="shell">
       <header class="head head--center">
-        <p class="label">Cosmetic bundles</p>
-        <h2 class="display-2" id="cosmetics-heading" data-reveal data-split>One colour, <em>head to tail.</em></h2>
+        <p class="label">Cosmetics</p>
+        <h2 class="display-2" id="cosmetics-heading" data-reveal data-split>Wear it. <em>Don&rsquo;t win with it.</em></h2>
         <p class="lead" data-reveal>
-          A bundle is a full matching set in one colour: wings, halo, cape, wyrm
-          pet and void aura. It is permanent, works without a rank, and stays
-          yours if a rank ends. Wings and capes share your back, so you wear one
-          at a time.
+          A hundred and nine wings, capes, halos, voids and pets, worn over your
+          skin and visible to everybody. They come with a rank and are never
+          sold on their own. These are the real icons, straight out of the
+          server&rsquo;s wardrobe.
         </p>
       </header>
 
-      <div class="bundle-tools" data-reveal>
-        <p class="bundle-tools__ask" id="bundle-rank">Already have a rank? Grey out what it includes.</p>
-        <div class="filter" data-filter-bar role="group" aria-labelledby="bundle-rank">
-          <button class="filter__btn" type="button" data-filter="none" aria-pressed="true">No rank</button>
-          <button class="filter__btn" type="button" data-filter="plus" aria-pressed="false"><span class="swatch swatch--plus"></span> CRABPLUS</button>
-          <button class="filter__btn" type="button" data-filter="extra" aria-pressed="false"><span class="swatch swatch--extra"></span> CRABEXTRA</button>
-          <button class="filter__btn" type="button" data-filter="demon" aria-pressed="false"><span class="swatch swatch--demon"></span> CRABDEMON</button>
-        </div>
-        <p class="cosmetic-key">
-          <span><span class="swatch swatch--plus"></span> In CRABPLUS and up</span>
-          <span><span class="swatch swatch--extra"></span> In CRABEXTRA and up</span>
-          <span><span class="swatch swatch--demon"></span> In CRABDEMON</span>
-        </p>
+      <div class="filter" data-filter-bar data-reveal role="group" aria-label="Show cosmetics unlocked by">
+        <button class="filter__btn" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter__btn" type="button" data-filter="plus" aria-pressed="false"><span class="swatch swatch--plus"></span> CRABPLUS</button>
+        <button class="filter__btn" type="button" data-filter="extra" aria-pressed="false"><span class="swatch swatch--extra"></span> CRABEXTRA</button>
+        <button class="filter__btn" type="button" data-filter="demon" aria-pressed="false"><span class="swatch swatch--demon"></span> CRABDEMON</button>
       </div>
 
-      <div class="bundle-groups" data-filter-grid>
-        <div class="bundle-group" data-reveal>
-          <h3 class="bundle-group__title">Standard colours <span>$0.79 each</span></h3>
-          <ul class="bundles">
-            <li class="bundle">
-              <h4 class="bundle__name">Tide</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/wings_dragon_tide.png" alt="Tide Dragon Wings, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/halo_tide.png" alt="Tide Halo, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/cape_riptide.png" alt="Riptide Cape, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/pet_wyrm_tide.png" alt="Tide Wyrm, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/void_tide.png" alt="Tide Void, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797317" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Tide bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Verdant</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/wings_dragon_green.png" alt="Green Dragon Wings, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/halo_verdant.png" alt="Verdant Halo, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/cape_verdant.png" alt="Verdant Cape, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/pet_wyrm_verdant.png" alt="Verdant Wyrm, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/void_verdant.png" alt="Verdant Void, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797319" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Verdant bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Ivory</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/wings_dragon_white.png" alt="White Dragon Wings, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/halo_ivory.png" alt="Ivory Halo, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/cape_ivory.png" alt="Ivory Cape, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/pet_wyrm_pearl.png" alt="Pearl Wyrm, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/void_ivory.png" alt="Ivory Void, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797320" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Ivory bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Storm</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/wings_dragon_blue.png" alt="Blue Dragon Wings, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/halo_storm.png" alt="Storm Halo, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/cape_storm.png" alt="Storm Cape, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/pet_wyrm_storm.png" alt="Storm Wyrm, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="plus"><img src="media/cosmetics/void_storm.png" alt="Storm Void, included with CRABPLUS and up" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797321" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Storm bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Ember</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/wings_dragon_ember.png" alt="Ember Dragon Wings, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/halo_ember.png" alt="Ember Halo, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/cape_molten.png" alt="Molten Cape, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/pet_wyrm_ember.png" alt="Ember Wyrm, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/void_ember.png" alt="Ember Void, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797322" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Ember bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Gilded</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/wings_dragon_yellow.png" alt="Yellow Dragon Wings, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/halo_gilded.png" alt="Gilded Halo, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/cape_gilded.png" alt="Gilded Cape, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/pet_wyrm_gilded.png" alt="Gilded Wyrm, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/void_gilded.png" alt="Gilded Void, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797325" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Gilded bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Blush</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/wings_dragon_pink.png" alt="Pink Dragon Wings, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/halo_blush.png" alt="Blush Halo, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/cape_blush.png" alt="Blush Cape, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/pet_wyrm_blush.png" alt="Blush Wyrm, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/void_blush.png" alt="Blush Void, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797326" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Blush bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Frost</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/wings_ice.png" alt="Ice Wings, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/halo_frost.png" alt="Frost Halo, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/cape_frost.png" alt="Frost Cape, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/pet_wyrm_frost.png" alt="Frost Wyrm, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/void_frost.png" alt="Frost Void, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797328" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Frost bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Crimson</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/wings_dragon_red.png" alt="Red Dragon Wings, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/halo_crimson.png" alt="Crimson Halo, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/cape_crimson.png" alt="Crimson Cape, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/pet_wyrm_scarlet.png" alt="Scarlet Wyrm, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/void_crimson.png" alt="Crimson Void, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797330" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Crimson bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Royal</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/wings_dragon_purple.png" alt="Purple Dragon Wings, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/halo_royal.png" alt="Royal Halo, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/cape_royal.png" alt="Royal Cape, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/pet_wyrm_royal.png" alt="Royal Wyrm, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/void_royal.png" alt="Royal Void, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797332" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Royal bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Abyss</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/wings_void.png" alt="Void Wings, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/halo_abyss.png" alt="Abyss Halo, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/cape_abyss.png" alt="Abyss Cape, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/pet_wyrm_abyss.png" alt="Abyss Wyrm, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/void_abyss.png" alt="Abyss Void, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797333" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Abyss bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Onyx</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/wings_dragon_black.png" alt="Black Dragon Wings, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/halo_onyx.png" alt="Onyx Halo, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/cape_onyx.png" alt="Onyx Cape, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/pet_wyrm_onyx.png" alt="Onyx Wyrm, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/void_onyx.png" alt="Onyx Void, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797335" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Onyx bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Jet</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/wings_jet.png" alt="Jet Black Wings, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/halo_jet.png" alt="Jet Black Halo, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/cape_jet.png" alt="Jet Black Cape, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/pet_wyrm_jet.png" alt="Jet Black Wyrm, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="extra"><img src="media/cosmetics/void_jet.png" alt="Jet Black Void, included with CRABEXTRA and up" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$0.79</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797336" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Jet bundle (opens in a new tab)</span></a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="bundle-group" data-reveal>
-          <h3 class="bundle-group__title">Animated gradients <span>$1.29 each</span></h3>
-          <ul class="bundles">
-            <li class="bundle">
-              <h4 class="bundle__name">Rainbow</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/wings_rainbow.png" alt="Rainbow Wings, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/halo_rainbow.png" alt="Rainbow Halo, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/cape_rainbow.png" alt="Rainbow Cape, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/pet_wyrm_rainbow.png" alt="Rainbow Wyrm, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/void_rainbow.png" alt="Rainbow Void, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$1.29</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797338" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Rainbow bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Inferno</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/wings_inferno.png" alt="Inferno Wings, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/halo_inferno.png" alt="Inferno Halo, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/cape_inferno.png" alt="Inferno Cape, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/pet_wyrm_inferno.png" alt="Inferno Wyrm, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/void_inferno.png" alt="Inferno Void, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$1.29</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797341" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Inferno bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Aurora</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/wings_aurora.png" alt="Aurora Wings, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/halo_aurora.png" alt="Aurora Halo, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/cape_aurora.png" alt="Aurora Cape, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/pet_wyrm_aurora.png" alt="Aurora Wyrm, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/void_aurora.png" alt="Aurora Void, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$1.29</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797343" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Aurora bundle (opens in a new tab)</span></a>
-            </li>
-            <li class="bundle">
-              <h4 class="bundle__name">Nebula</h4>
-              <ul class="bundle__set">
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/wings_nebula.png" alt="Nebula Wings, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/halo_nebula.png" alt="Nebula Halo, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/cape_nebula.png" alt="Nebula Cape, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/pet_wyrm_nebula.png" alt="Nebula Wyrm, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-                <li class="bundle__slot" data-tier="demon"><img src="media/cosmetics/void_nebula.png" alt="Nebula Void, included with CRABDEMON" width="32" height="32" loading="lazy" /></li>
-              </ul>
-              <p class="bundle__price">$1.29</p>
-              <a class="mc-btn mc-btn--sm bundle__buy" href="https://store.crabsmp.net/package/7797344" target="_blank" rel="noopener">Buy<span class="visually-hidden"> the Nebula bundle (opens in a new tab)</span></a>
-            </li>
-          </ul>
-        </div>
+      <div class="cosmetic-grid" data-filter-grid>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="plus"><img src="media/cosmetics/head_crown.png" alt="Crab Crown cosmetic" loading="lazy" /><figcaption>Crab Crown</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="plus"><img src="media/cosmetics/halo_storm.png" alt="Storm Halo cosmetic" loading="lazy" /><figcaption>Storm Halo</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="plus"><img src="media/cosmetics/void_tide.png" alt="Tide Void cosmetic" loading="lazy" /><figcaption>Tide Void</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="plus"><img src="media/cosmetics/pet_wyrm_tide.png" alt="Tide Wyrm pet" loading="lazy" /><figcaption>Tide Wyrm</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="plus"><img src="media/cosmetics/cape_crabsmp.png" alt="CrabSMP Cape cosmetic" loading="lazy" /><figcaption>CrabSMP Cape</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="extra"><img src="media/cosmetics/wings_ice.png" alt="Ice Wings cosmetic" loading="lazy" /><figcaption>Ice Wings</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="extra"><img src="media/cosmetics/wings_dragon_red.png" alt="Red Dragon Wings cosmetic" loading="lazy" /><figcaption>Red Dragon Wings</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="extra"><img src="media/cosmetics/halo_royal.png" alt="Royal Halo cosmetic" loading="lazy" /><figcaption>Royal Halo</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="extra"><img src="media/cosmetics/void_frost.png" alt="Frost Void cosmetic" loading="lazy" /><figcaption>Frost Void</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="extra"><img src="media/cosmetics/cape_molten.png" alt="Molten Cape cosmetic" loading="lazy" /><figcaption>Molten Cape</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="demon"><img src="media/cosmetics/wings_demon.png" alt="Demon Wings cosmetic" loading="lazy" /><figcaption>Demon Wings</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="demon"><img src="media/cosmetics/wings_void.png" alt="Void Wings cosmetic" loading="lazy" /><figcaption>Void Wings</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="demon"><img src="media/cosmetics/wings_rainbow.png" alt="Rainbow Wings cosmetic" loading="lazy" /><figcaption>Rainbow Wings</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="demon"><img src="media/cosmetics/wings_aurora.png" alt="Aurora Wings cosmetic" loading="lazy" /><figcaption>Aurora Wings</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="demon"><img src="media/cosmetics/halo_rainbow.png" alt="Rainbow Halo cosmetic" loading="lazy" /><figcaption>Rainbow Halo</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="demon"><img src="media/cosmetics/cape_nebula.png" alt="Nebula Cape cosmetic" loading="lazy" /><figcaption>Nebula Cape</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="demon"><img src="media/cosmetics/cape_royalty.png" alt="Royalty Cape cosmetic" loading="lazy" /><figcaption>Royalty Cape</figcaption></figure>
+        <figure class="cosmetic" data-reveal="zoom" data-tier="demon"><img src="media/cosmetics/pet_guardian_reef.png" alt="Reef Guardian pet" loading="lazy" /><figcaption>Reef Guardian</figcaption></figure>
       </div>
 
-      <p class="footnote">
-        Guardian pets, the Crab Crown, Demon Wings and the CrabSMP, Sunset and
-        Royalty capes are not in any bundle; they come with a rank. Wear what you
-        own from <code>/cosmetics</code>.
+      <p class="cosmetic-key">
+        <span><span class="swatch swatch--plus"></span> CRABPLUS: 18 unlocked</span>
+        <span><span class="swatch swatch--extra"></span> CRABEXTRA: 60 unlocked</span>
+        <span><span class="swatch swatch--demon"></span> CRABDEMON: all 109, 24 of them animated</span>
       </p>
     </div>
   </section>
@@ -699,7 +494,7 @@
         <li class="timeline__step" data-reveal>
           <span class="timeline__slot"><img class="glyph" src="media/icons/glyph/shop.png" alt="" /></span>
           <h3>Pick and check out</h3>
-          <p>Choose a rank, the Premium Battlepass, a Revive or a bundle. You are handed off to Tebex, our payment provider, to pay.</p>
+          <p>Choose a rank, the Premium Battlepass or a Revive. You are handed off to Tebex, our payment provider, to pay.</p>
         </li>
         <li class="timeline__step" data-reveal>
           <span class="timeline__slot"><img class="glyph" src="media/icons/glyph/tag.png" alt="" /></span>
@@ -763,7 +558,7 @@
         </details>
         <details class="faq__item" data-reveal>
           <summary>Does anything expire or auto-renew?</summary>
-          <p>No. Ranks, the Premium Battlepass and cosmetic bundles are one-off payments and permanent. There is no subscription and nothing to cancel. A Revive is used the moment it arrives.</p>
+          <p>No. Ranks and the Premium Battlepass are one-off payments and permanent. There is no subscription and nothing to cancel. A Revive is used the moment it arrives.</p>
         </details>
         <details class="faq__item" data-reveal>
           <summary>Can I upgrade to a higher tier later?</summary>
@@ -772,10 +567,6 @@
         <details class="faq__item" data-reveal>
           <summary>Should I buy the Premium Battlepass?</summary>
           <p>Check first: it is already included with CRABDEMON+, and every player unlocks it for free after 3 days of playtime. Buying it skips that wait.</p>
-        </details>
-        <details class="faq__item" data-reveal>
-          <summary>Do I need a rank to wear a bundle?</summary>
-          <p>No. A bundle opens the wardrobe on its own; type <code>/cosmetics</code> to wear what you own. Bundles stay yours even if your rank is removed. If your rank already includes every piece of a colour, the bundle adds nothing, which is what the rank switch above shows.</p>
         </details>
         <details class="faq__item" data-reveal>
           <summary>How long does delivery take?</summary>
