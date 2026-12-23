@@ -10,7 +10,7 @@
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#100f12" />
   <link rel="canonical" href="https://crabsmp.net/store" />
-  <link rel="icon" type="image/png" href="media/logo.png" />
+  <link rel="icon" type="image/png" href="media/icon-96.png" />
   <link rel="apple-touch-icon" href="media/logo.png" />
 
   <meta property="og:type" content="website" />
@@ -31,18 +31,14 @@
       c.add('js');
       try { if (sessionStorage.getItem('crab-visit')) c.add('warm'); sessionStorage.setItem('crab-visit', '1'); } catch (e) {}
       try { if (localStorage.getItem('crab-sound') === 'off') c.add('sound-off'); } catch (e) {}
+      var n = navigator, net = n.connection || {};
+      if (net.saveData || n.deviceMemory <= 2 || (n.deviceMemory <= 4 && n.hardwareConcurrency <= 4)) c.add('lite');
     })(document);
-  </script>
-  <script type="speculationrules">
-    {
-      "prefetch": [{ "where": { "and": [{ "href_matches": "/*" }, { "not": { "selector_matches": "[target=_blank], [data-replay-intro]" } }] }, "eagerness": "eager" }],
-      "prerender": [{ "where": { "and": [{ "href_matches": "/*" }, { "not": { "selector_matches": "[target=_blank], [data-replay-intro]" } }] }, "eagerness": "moderate" }]
-    }
   </script>
   <link rel="expect" href="#main" blocking="render" />
 
-  <link rel="preload" href="media/fonts/MinecraftTen.ttf" as="font" type="font/ttf" crossorigin />
-  <link rel="preload" href="media/fonts/Mojangles.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="media/fonts/MinecraftTen.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="media/fonts/Mojangles.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="media/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin />
 
   <link rel="stylesheet" href="styles/main.css" />
@@ -69,7 +65,7 @@
   <div class="topbar__inner">
     <div class="topbar__side">
       <a class="topbar__brand" href="index.html" aria-label="CrabSMP home">
-        <img src="media/logo.png" alt="" width="44" height="44" />
+        <img src="media/logo-176.webp" alt="" width="44" height="44" />
       </a>
       <a class="topbar__live live-pill" href="status.html" data-live></a>
     </div>
@@ -101,10 +97,13 @@
 
   <section class="hero store-hero" aria-labelledby="store-title">
     <div class="hero__world" aria-hidden="true">
-      <img class="hero__photo"
-           src="media/header-images/store.webp"
-           srcset="media/header-images/store-960.webp 960w, media/header-images/store.webp 1920w"
-           sizes="100vw" alt="" fetchpriority="high" decoding="async" />
+      <picture>
+        <source media="(max-aspect-ratio: 2/3)" srcset="media/header-images/store-tall.webp" />
+        <img class="hero__photo"
+             src="media/header-images/store.webp"
+             srcset="media/header-images/store-960.webp 960w, media/header-images/store.webp 1920w"
+             sizes="100vw" alt="" fetchpriority="high" decoding="async" />
+      </picture>
       <canvas class="hero__motes" data-motes="ash"></canvas>
       <div class="hero__shade"></div>
     </div>
@@ -113,10 +112,8 @@
       <div class="hero__mark crests" data-enter>
         <canvas class="crests__trail" data-trail aria-hidden="true"></canvas>
         <div class="crests__scene">
-          <picture>
-            <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="media/logo-animated.avif" />
-            <img class="hero__logo" src="media/logo.png" alt="" width="840" height="840" />
-          </picture>
+          <img class="hero__logo" src="media/logo-400.webp" srcset="media/logo-400.webp 400w, media/logo.png 840w"
+               sizes="(max-width: 760px) 130px, 250px" data-animated="media/logo-animated.avif" alt="" width="400" height="400" />
           <div class="crests__orbit" aria-hidden="true">
             <img class="crest crest--plus" src="media/icons/glyph/rank_crabplus.png" alt="" />
             <img class="crest crest--extra" src="media/icons/glyph/rank_crabextra.png" alt="" />
@@ -598,10 +595,7 @@
   <div class="shell shell--wide">
     <div class="footer__grid">
       <div class="footer__brand">
-        <picture>
-          <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="media/logo-animated.avif" />
-          <img src="media/logo.png" alt="CrabSMP" width="88" height="88" loading="lazy" />
-        </picture>
+        <img src="media/logo-176.webp" data-animated="media/logo-animated.avif" alt="CrabSMP" width="88" height="88" loading="lazy" />
         <p>The #1 Minecraft Bedrock Lifesteal SMP. Free to play, on every device.</p>
         <button class="ip-chip" type="button" data-copy="play.crabsmp.net" data-toast-title="Server IP copied" aria-label="Copy server IP, play.crabsmp.net">play.crabsmp.net <i class="i i-copy" aria-hidden="true"></i></button>
       </div>
@@ -642,8 +636,8 @@
   </div>
 </footer>
 
-<script data-cfasync="false" src="javascript/sfx.js" defer></script>
-<script data-cfasync="false" src="javascript/vfx.js" defer></script>
-<script data-cfasync="false" src="javascript/crab.js" defer></script>
+<script data-cfasync="false" fetchpriority="high" src="javascript/sfx.js" defer></script>
+<script data-cfasync="false" fetchpriority="high" src="javascript/vfx.js" defer></script>
+<script data-cfasync="false" fetchpriority="high" src="javascript/crab.js" defer></script>
 </body>
 </html>

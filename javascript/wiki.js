@@ -218,9 +218,13 @@
       var count = $('[data-table-count="' + table.id + '"]');
       var bodies = $$('tbody', table);
       var rows = $$('tbody tr:not(.table__group)', table);
-      rows.forEach(function (tr) { tr._text = tr.textContent.toLowerCase(); });
+      var indexed = false;
 
       function apply() {
+        if (!indexed) {
+          rows.forEach(function (tr) { tr._text = tr.textContent.toLowerCase(); });
+          indexed = true;
+        }
         var tokens = words(input.value);
         var shown = 0;
         rows.forEach(function (tr) {
@@ -234,7 +238,8 @@
         if (count) count.textContent = shown === rows.length ? rows.length + ' items' : shown + ' of ' + rows.length;
       }
       input.addEventListener('input', apply);
-      apply();
+      if (input.value) apply();
+      else if (count) count.textContent = rows.length + ' items';
     });
   }
 

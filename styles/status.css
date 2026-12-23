@@ -1,6 +1,6 @@
 .status-hero .hero__photo { opacity: 0.68; }
 @media (max-width: 760px) {
-  .status-hero .hero__photo { opacity: 0.45; }
+  .status-hero .hero__photo { opacity: 0.42; }
 }
 
 .status-sub { display: grid; }

@@ -662,40 +662,51 @@
 
 @media (max-width: 760px) {
   .compare-scroll { overflow: visible; }
+  .compare,
+  .compare tbody,
+  .compare__group,
+  .compare__group th { display: block; }
   .compare { min-width: 0; }
   .compare thead {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
+    position: sticky;
+    top: var(--topbar-h);
+    z-index: 3;
+    display: block;
   }
+  .compare thead tr,
   .compare tbody tr:not(.compare__group) {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
+  .compare thead th {
+    position: static;
+    padding: 12px 2px 14px;
+    font-size: 14px;
+    letter-spacing: 0;
+  }
+  .compare thead .compare__perk {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .compare thead .compare__col span:first-child { display: none; }
+  .compare thead .compare__col span { color: var(--tier); }
   .compare tbody th[scope="row"] {
     position: static;
     grid-column: 1 / -1;
-    padding: 12px 14px 6px;
+    padding: 12px 14px 4px;
     border-right: 0;
   }
   .compare tbody td {
     padding: 2px 4px 12px;
-    font-size: 13px;
+    font-size: 14px;
+    letter-spacing: 0;
     overflow-wrap: anywhere;
     border-top: 0;
   }
-  .compare tbody td::before {
-    display: block;
-    margin-bottom: 4px;
-    font-size: 13px;
-    color: var(--tier, var(--text-faint));
-  }
-  .compare tbody td:nth-of-type(1)::before { content: "Free"; --tier: var(--text-faint); }
-  .compare tbody td:nth-of-type(2)::before { content: "Plus"; --tier: var(--mc-a); }
-  .compare tbody td:nth-of-type(3)::before { content: "Extra"; --tier: var(--mc-b); }
-  .compare tbody td:nth-of-type(4)::before { content: "Demon"; --tier: var(--mc-c); }
   .rank-grid { grid-template-columns: 1fr; max-width: 480px; margin-inline: auto; }
   .rank--demon { grid-column: auto; }
   .promise { grid-template-columns: 1fr; }
@@ -712,7 +723,11 @@
 }
 
 @media (max-width: 560px) {
-  .cosmetic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cosmetic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .cosmetic { padding-inline: 6px; }
+  .cosmetic figcaption,
+  .rank__secure,
+  .footnote { font-size: 14px; }
   .promo { grid-template-columns: 1fr auto; }
   .faq__item p { padding-left: 22px; }
 }

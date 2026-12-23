@@ -7,6 +7,9 @@
   function sfx(name, opts) { return window.CrabSFX ? window.CrabSFX.play(name, opts) : null; }
 
   var DPR_CAP = 2;
+  var coarsePointer = window.matchMedia &&
+    window.matchMedia('(hover: none), (pointer: coarse)').matches;
+  var AMBIENT = coarsePointer ? { cap: 1, rest: 24 } : { cap: DPR_CAP, rest: 0 };
 
   function rand(a, b) { return a + Math.random() * (b - a); }
   function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
@@ -21,26 +24,30 @@
     return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
   }
 
-  function Layer(canvas, draw, onResize) {
+  function Layer(canvas, draw, onResize, pace) {
     this.canvas = canvas;
     this.ctx = canvas.getContext('2d');
     this.draw = draw;
     this.onResize = onResize;
-    this.dpr = Math.min(window.devicePixelRatio || 1, DPR_CAP);
+    this.cap = pace ? pace.cap : DPR_CAP;
+    this.rest = pace ? pace.rest : 0;
+    this.dpr = 1;
     this.w = 0;
     this.h = 0;
     this.onScreen = true;
     this.raf = 0;
+    this.timer = 0;
     this.last = 0;
     this.awake = true;
 
     var self = this;
     this.frame = function (now) { self.step(now); };
+    this.ask = function () { self.timer = 0; self.raf = requestAnimationFrame(self.frame); };
 
-    this.resize();
     if ('ResizeObserver' in window) {
       new ResizeObserver(function () { self.resize(); }).observe(canvas);
     } else {
+      this.resize();
       window.addEventListener('resize', function () { self.resize(); });
     }
     if ('IntersectionObserver' in window) {
@@ -54,7 +61,7 @@
 
   Layer.prototype.resize = function () {
     var r = this.canvas.getBoundingClientRect();
-    this.dpr = Math.min(window.devicePixelRatio || 1, DPR_CAP);
+    this.dpr = Math.min(window.devicePixelRatio || 1, this.cap);
     this.w = r.width;
     this.h = r.height;
     this.canvas.width = Math.max(1, Math.round(r.width * this.dpr));
@@ -67,12 +74,15 @@
 
   Layer.prototype.kick = function () {
     var should = this.awake && this.onScreen && !document.hidden;
-    if (should && !this.raf) {
+    var running = this.raf || this.timer;
+    if (should && !running) {
       this.last = 0;
-      this.raf = requestAnimationFrame(this.frame);
-    } else if (!should && this.raf) {
+      this.ask();
+    } else if (!should && running) {
       cancelAnimationFrame(this.raf);
+      clearTimeout(this.timer);
       this.raf = 0;
+      this.timer = 0;
     }
   };
 
@@ -84,7 +94,8 @@
     this.last = now;
     var more = this.draw(dt, now);
     if (more === false) { this.awake = false; return; }
-    this.kick();
+    if (this.rest) this.timer = setTimeout(this.ask, this.rest);
+    else this.ask();
   };
 
   Layer.prototype.snap = function (v) { return Math.round(v * this.dpr) / this.dpr; };
@@ -243,7 +254,7 @@
         }
       }
       return true;
-    }, fill);
+    }, fill, AMBIENT);
 
     if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
       window.addEventListener('pointermove', function (e) {
@@ -399,7 +410,7 @@
       orbit = new DOMMatrix(getComputedStyle(items[0].parentNode).transform);
       depth = parseFloat(getComputedStyle(canvas.parentNode).perspective);
       emitters.forEach(function (e) { e.size = e.el.offsetWidth; });
-    });
+    }, AMBIENT);
     return layer;
   }
 
@@ -424,7 +435,7 @@
     var W = 0;
     var H = 0;
     var logo = new Image();
-    logo.src = root.getAttribute('data-logo') || 'media/logo.png';
+    logo.src = root.getAttribute(window.innerWidth < 700 ? 'data-logo-small' : 'data-logo');
 
     var words = ['ALL.', 'FOR.', 'YOU.'];
     var wordColours = ['#f5f5f6', '#f5f5f6', '#f1543f'];

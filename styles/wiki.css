@@ -2,7 +2,7 @@ html { scroll-padding-top: calc(var(--topbar-h) + 64px); }
 
 .wiki-hero .hero__photo { opacity: 0.68; }
 @media (max-width: 760px) {
-  .wiki-hero .hero__photo { opacity: 0.6; }
+  .wiki-hero .hero__photo { opacity: 0.54; }
 }
 .wiki-hero__search { width: min(560px, 100%); }
 .wiki-hero__quick {
@@ -194,7 +194,7 @@ html.js .catalog.is-dealing .guide-link {
   animation-delay: calc(var(--d, 0) * 24ms);
 }
 @keyframes deal {
-  from { opacity: 0; transform: translate3d(0, 8px, 0); }
+  from { opacity: 0; transform: translateY(8px); }
 }
 
 .qa-list {
@@ -634,6 +634,10 @@ html.is-ready .tldr[data-pop] {
 }
 .table-wrap--long { max-height: 70vh; overflow-y: auto; overscroll-behavior: contain; }
 .table-wrap--long thead th { position: sticky; top: 0; z-index: 1; }
+.table-wrap--prices {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 70vh;
+}
 .table-tools {
   display: flex;
   flex-wrap: wrap;
@@ -1005,6 +1009,30 @@ button.cmd.is-success { color: var(--mc-a); }
   .search__item { gap: 2px 12px; padding: 8px; }
   .search__item em { display: none; }
   .table-wrap--long { max-height: none; overscroll-behavior: auto; }
+  .table-wrap--prices { content-visibility: visible; }
+  .table-wrap--prices :is(.table, tbody:not([hidden])) { display: block; }
+  .table-wrap--prices thead { display: block; }
+  .table-wrap--prices tbody {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 4400px;
+  }
+  .table-wrap--prices tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 88px 88px;
+    align-items: center;
+  }
+  .table-wrap--prices .num { padding-inline: 8px; }
+  .table-wrap--prices .table__group th { grid-column: 1 / -1; }
+  .table-wrap--prices tbody th { white-space: normal; }
+  .table-wrap--prices tbody tr + tr { border-top: var(--g) solid var(--line); }
+  .table-wrap--prices .table tbody tr + tr > * { border-top: 0; }
+  .table:has(tbody th > .cmd),
+  .table:has(tbody th > .cmd) :is(tbody, tr, th, td) { display: block; }
+  .table:has(tbody th > .cmd) thead { display: none; }
+  .table:has(tbody th > .cmd) tbody th { padding: 14px 14px 6px; }
+  .table:has(tbody th > .cmd) tbody td { padding: 0 14px 14px; }
+  .table:has(tbody th > .cmd) tbody tr + tr td { border-top: 0; }
+  .crumbs a { padding-block: 10px; }
   .tldr { padding: 16px 18px 18px; }
 }
 

@@ -9,7 +9,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#100f12" />
   <link rel="canonical" href="https://crabsmp.net" />
-  <link rel="icon" type="image/png" href="media/logo.png" />
+  <link rel="icon" type="image/png" href="media/icon-96.png" />
   <link rel="apple-touch-icon" href="media/logo.png" />
 
   <meta property="og:type" content="website" />
@@ -29,19 +29,15 @@
       c.add('js');
       try { if (sessionStorage.getItem('crab-visit')) c.add('warm'); sessionStorage.setItem('crab-visit', '1'); } catch (e) {}
       try { if (localStorage.getItem('crab-sound') === 'off') c.add('sound-off'); } catch (e) {}
+      var n = navigator, net = n.connection || {};
+      if (net.saveData || n.deviceMemory <= 2 || (n.deviceMemory <= 4 && n.hardwareConcurrency <= 4)) c.add('lite');
       try { if (/[?&]intro=1(&|$)/.test(location.search) || !localStorage.getItem('crab-intro-v2')) c.add('has-intro'); } catch (e) { c.add('has-intro'); }
     })(document);
   </script>
-  <script type="speculationrules">
-    {
-      "prefetch": [{ "where": { "and": [{ "href_matches": "/*" }, { "not": { "selector_matches": "[target=_blank], [data-replay-intro]" } }] }, "eagerness": "eager" }],
-      "prerender": [{ "where": { "and": [{ "href_matches": "/*" }, { "not": { "selector_matches": "[target=_blank], [data-replay-intro]" } }] }, "eagerness": "moderate" }]
-    }
-  </script>
   <link rel="expect" href="#main" blocking="render" />
 
-  <link rel="preload" href="media/fonts/MinecraftTen.ttf" as="font" type="font/ttf" crossorigin />
-  <link rel="preload" href="media/fonts/Mojangles.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="media/fonts/MinecraftTen.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="media/fonts/Mojangles.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="media/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin />
 
   <link rel="stylesheet" href="styles/main.css" />
@@ -67,10 +63,10 @@
 
 <a class="skip-link" href="#main">Skip to content</a>
 
-<div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="Welcome to CrabSMP" data-logo="media/logo.png">
+<div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="Welcome to CrabSMP" data-logo="media/logo.png" data-logo-small="media/logo-400.webp">
   <canvas class="intro__canvas" aria-hidden="true"></canvas>
   <div class="intro__still" aria-hidden="true">
-    <img src="media/logo.png" alt="" />
+    <img src="media/logo-400.webp" alt="" width="400" height="400" />
     <p>All. For. <em>You.</em></p>
   </div>
   <p class="visually-hidden">Welcome to CrabSMP. All. For. You.</p>
@@ -81,7 +77,7 @@
   <div class="topbar__inner">
     <div class="topbar__side">
       <a class="topbar__brand" href="index.html" aria-label="CrabSMP home">
-        <img src="media/logo.png" alt="" width="44" height="44" />
+        <img src="media/logo-176.webp" alt="" width="44" height="44" />
       </a>
       <a class="topbar__live live-pill" href="status.html" data-live></a>
     </div>
@@ -113,10 +109,13 @@
 
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero__world" aria-hidden="true">
-      <img class="hero__photo"
-           src="media/assets/background.webp"
-           srcset="media/assets/background-960.webp 960w, media/assets/background.webp 1920w"
-           sizes="100vw" alt="" fetchpriority="high" decoding="async" />
+      <picture>
+        <source media="(max-aspect-ratio: 2/3)" srcset="media/assets/background-tall.webp" />
+        <img class="hero__photo"
+             src="media/assets/background.webp"
+             srcset="media/assets/background-960.webp 960w, media/assets/background.webp 1920w"
+             sizes="100vw" alt="" fetchpriority="high" decoding="async" />
+      </picture>
       <div class="hero__rays"></div>
       <canvas class="hero__motes" data-motes="dust"></canvas>
       <div class="hero__shade"></div>
@@ -124,10 +123,8 @@
 
     <div class="hero__content shell">
       <div class="hero__mark" data-enter>
-        <picture>
-          <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="media/logo-animated.avif" />
-          <img class="hero__logo" src="media/logo.png" alt="CrabSMP" width="840" height="840" />
-        </picture>
+        <img class="hero__logo" src="media/logo-400.webp" srcset="media/logo-400.webp 400w, media/logo.png 840w"
+             sizes="(max-width: 760px) 130px, 250px" data-animated="media/logo-animated.avif" alt="CrabSMP" width="400" height="400" />
         <span class="splash" aria-hidden="true">Free to play!</span>
       </div>
       <h1 class="hero__title display-hero on-image" id="hero-title" data-enter data-split>The #1 Bedrock Lifesteal SMP</h1>
@@ -382,7 +379,7 @@
     <div class="shell">
       <div class="founder__grid">
         <div class="founder__portrait" data-reveal="zoom">
-          <img src="https://relaxed-kataifi-f99935.netlify.app/avatar.png" alt="Ozorical, the owner of CrabSMP" loading="lazy" width="320" height="320" />
+          <img src="https://relaxed-kataifi-f99935.netlify.app/.netlify/images?url=/avatar.png&amp;w=680&amp;fm=webp&amp;q=80" alt="Ozorical, the owner of CrabSMP" loading="lazy" width="320" height="320" />
           <span class="chip chip--red founder__badge"><img class="glyph glyph--1" src="media/icons/glyph/crab_chestplate.png" alt="" /> Owner</span>
         </div>
         <div class="founder__text">
@@ -502,9 +499,12 @@
 
   <section class="join" id="join" aria-labelledby="join-title">
     <div class="join__world" aria-hidden="true">
-      <img class="join__photo" src="media/slideshow/slide1.webp"
-           srcset="media/slideshow/slide1-960.webp 960w, media/slideshow/slide1.webp 1920w"
-           sizes="100vw" alt="" loading="lazy" decoding="async" />
+      <picture>
+        <source media="(max-aspect-ratio: 2/3)" srcset="media/slideshow/slide1-tall.webp" />
+        <img class="join__photo" src="media/slideshow/slide1.webp"
+             srcset="media/slideshow/slide1-960.webp 960w, media/slideshow/slide1.webp 1920w"
+             sizes="100vw" alt="" loading="lazy" decoding="async" />
+      </picture>
       <canvas class="join__embers" data-motes="embers"></canvas>
     </div>
 
@@ -572,10 +572,7 @@
   <div class="shell shell--wide">
     <div class="footer__grid">
       <div class="footer__brand">
-        <picture>
-          <source type="image/avif" media="(prefers-reduced-motion: no-preference)" srcset="media/logo-animated.avif" />
-          <img src="media/logo.png" alt="CrabSMP" width="88" height="88" loading="lazy" />
-        </picture>
+        <img src="media/logo-176.webp" data-animated="media/logo-animated.avif" alt="CrabSMP" width="88" height="88" loading="lazy" />
         <p>The #1 Minecraft Bedrock Lifesteal SMP. Free to play, on every device.</p>
         <button class="ip-chip" type="button" data-copy="play.crabsmp.net" data-toast-title="Server IP copied" aria-label="Copy server IP, play.crabsmp.net">play.crabsmp.net <i class="i i-copy" aria-hidden="true"></i></button>
       </div>
@@ -616,8 +613,8 @@
   </div>
 </footer>
 
-<script data-cfasync="false" src="javascript/sfx.js" defer></script>
-<script data-cfasync="false" src="javascript/vfx.js" defer></script>
-<script data-cfasync="false" src="javascript/crab.js" defer></script>
+<script data-cfasync="false" fetchpriority="high" src="javascript/sfx.js" defer></script>
+<script data-cfasync="false" fetchpriority="high" src="javascript/vfx.js" defer></script>
+<script data-cfasync="false" fetchpriority="high" src="javascript/crab.js" defer></script>
 </body>
 </html>
