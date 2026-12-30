@@ -700,7 +700,7 @@ a, button, summary, [role="button"], [role="tab"] {
 
 .topbar__link {
   gap: 8px;
-  padding-inline: 14px;
+  padding-inline: 10px;
 }
 .topbar__link[aria-current="page"] {
   --btn-fill: var(--bg-deep);
@@ -780,7 +780,7 @@ html.sound-off .sound { --btn-ink: var(--text-faint); }
 html.sound-off .sound__bars { visibility: hidden; }
 html.sound-off .sound__icon::after { visibility: visible; }
 
-@media (max-width: 1300px) {
+@media (max-width: 1360px) {
   .topbar__inner { gap: 12px; }
   .topbar__side { gap: 10px; }
   .topbar__link {
@@ -802,6 +802,7 @@ html.sound-off .sound__icon::after { visibility: visible; }
 
 @media (max-width: 1180px) {
   .topbar__live { display: none; }
+  .topbar__link { padding-inline: 7px; }
 }
 
 @media (max-width: 1000px) {
