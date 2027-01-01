@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>CrabSMP Wiki | The world</title>
-  <meta name="description" content="The CrabSMP world: border sizes for the Overworld, Nether and End, no land claims, no build zones, the 20 minute lag clear, sleeping and mob stacking." />
+  <meta name="description" content="The CrabSMP world: border sizes for the Overworld, Nether and End, no land claims, protected places, the 20 minute lag clear, sleeping and mob stacking." />
   <meta name="author" content="CrabSMP" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#100f12" />
@@ -16,7 +16,7 @@
   <meta property="og:site_name" content="CrabSMP" />
   <meta property="og:locale" content="en_GB" />
   <meta property="og:title" content="The world | CrabSMP Wiki" />
-  <meta property="og:description" content="Borders, the Nether and End, no land claims, no build zones, lag clear and sleeping." />
+  <meta property="og:description" content="Borders, the Nether and End, no land claims, protected places, lag clear and sleeping." />
   <meta property="og:url" content="https://crabsmp.net/wiki/world" />
   <meta property="og:image" content="https://crabsmp.net/media/og.jpg" />
 
@@ -102,7 +102,7 @@
           <a href="#border">World border</a>
           <a href="#dimensions">Nether and End</a>
           <a href="#protection">No land claims</a>
-          <a href="#no-build">No build zones</a>
+          <a href="#no-build">Protected places</a>
           <a href="#lag-clear">Lag clear</a>
           <a href="#sleeping">Sleeping</a>
           <a href="#mobs">Mob stacking</a>
@@ -117,7 +117,7 @@
           <ul>
             <li>The Overworld border is <strong>15,000 blocks</strong> from the centre in each direction.</li>
             <li><strong>Nothing outside spawn and the arenas is protected.</strong> There are no land claims, so hide your base and keep valuables in a vault.</li>
-            <li>You cannot build within <strong>1,000 blocks</strong> of spawn or the arenas, or within <strong>250 blocks</strong> of Freeplay.</li>
+            <li>You can build anywhere in the wild except the <strong>Nether hub</strong>. Spawn and the arenas are separate worlds.</li>
             <li>Every <strong>20 minutes</strong> the server clears dropped items, XP orbs and some mobs. Pick up what you need first.</li>
             <li>See the explored world on the <a href="https://map.crabsmp.net">live map</a>. Most player builds are left off it, but a base out of dirt or stone, or cleared land, can still be noticed.</li>
             <li>Night is skipped when <strong>3 players</strong> are asleep.</li>
@@ -168,20 +168,9 @@
         </section>
 
         <section class="guide-sec" id="no-build" aria-labelledby="no-build-title">
-          <h2 id="no-build-title">No build zones</h2>
-          <p>Near some places you cannot break blocks, place blocks, use buckets or light fires. The message tells you how many blocks further out to go.</p>
-          <div class="table-wrap">
-            <table class="table">
-              <thead><tr><th scope="col">Around</th><th scope="col" class="num">No build radius</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">Spawn</th><td class="num">1,000 blocks</td></tr>
-                <tr><th scope="row">PvP Arena</th><td class="num">1,000 blocks</td></tr>
-                <tr><th scope="row">Duel arena</th><td class="num">1,000 blocks</td></tr>
-                <tr><th scope="row">Freeplay and the KOTH hill</th><td class="num">250 blocks</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p>You also cannot set a home inside any of these zones. Spawn and the arenas are about 100,000 blocks from the centre of the world, so you will not meet these zones while you are out exploring.</p>
+          <h2 id="no-build-title">Protected places</h2>
+          <p>Spawn, the PvP Arena, the duel arenas and the minigames are worlds of their own, so they never get in the way of your base. Nobody can break or place blocks, use buckets or light fires there, or set a home.</p>
+          <p>The only protected place in the wild is the <b>Nether hub</b>, about 40 blocks around X -2023, Z 1429 in the Nether.</p>
         </section>
 
         <section class="guide-sec" id="lag-clear" aria-labelledby="lag-clear-title">
@@ -237,7 +226,7 @@
 
         <section class="guide-sec" id="spawn-away" aria-labelledby="spawn-away-title">
           <h2 id="spawn-away-title">Spawn is far away</h2>
-          <p>Spawn is about 100,000 blocks from the centre of the world, well past the border, so you cannot walk back to it from your base. Use <span class="mc">/spawn</span> or the MENU item, then Warps. If you walk to within 400 blocks of the centre of the Overworld, you are sent to spawn.</p>
+          <p>Spawn is a world of its own, so you cannot walk back to it from your base. Use <span class="mc">/spawn</span> or the MENU item, then Warps. If you walk to within 400 blocks of the centre of the Overworld, you are sent to spawn.</p>
           <p>Because you cannot return on foot, set a <a href="teleports.html#homes">home</a> before you go to spawn. Rejoining the server also puts you at spawn by default, and the <span class="mc">/wild</span> menu is the quickest way back out.</p>
           <div class="note note--info"><img class="glyph glyph--1" src="../media/icons/glyph/compass.png" alt="" /><p class="note__label">See also</p><p><a href="spawn.html">Spawn map</a> lists everything at spawn and the other places you can warp to.</p></div>
         </section>

@@ -102,9 +102,10 @@
         <p class="subnav__title" aria-hidden="true">On this page</p>
         <div class="subnav__track">
           <a href="#start">Starting</a>
-          <a href="#arena">Arena and queue</a>
+          <a href="#arena">Arenas and queue</a>
           <a href="#match">Match flow</a>
           <a href="#keep">What you keep</a>
+          <a href="#modes">Gamemodes</a>
           <a href="#kits">Kits</a>
           <a href="#betting">Betting</a>
           <a href="#ranked">Ranked</a>
@@ -118,7 +119,7 @@
           <ul>
             <li>Run <strong>/duel</strong>, or punch a player at spawn and press Ask to Duel.</li>
             <li><strong>You keep everything.</strong> No items, hearts or coins are lost, and you go back to where you were.</li>
-            <li>There is <strong>one arena</strong>. If it is busy you queue and can spectate.</li>
+            <li>Pick from <strong>24 gamemodes</strong>, from a plain sword fight to Bed Wars. Several duels can run at once.</li>
             <li>Spectators can <strong>bet</strong> with /bet, from 100 to 25,000 coins.</li>
             <li><strong>Ranked duels</strong> need 10 placement matches and pay prizes by rank each season.</li>
             <li>Win duels to earn <strong>Duel Shards</strong> and spend them on custom kits.</li>
@@ -131,7 +132,7 @@
           <div class="table-wrap"><table class="table">
             <thead><tr><th scope="col">Command</th><th scope="col">What it does</th></tr></thead>
             <tbody>
-              <tr><th scope="row"><button class="cmd" type="button" data-copy="/duel" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/duel</button></th><td>Opens the duel hub: Challenge a Player, Ranked Duels, Custom Kits and How It Works.</td></tr>
+              <tr><th scope="row"><button class="cmd" type="button" data-copy="/duel" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/duel</button></th><td>Opens the Play menu: every duel, the <a href="minigames.html">minigames</a>, Ranked Duels, Custom Kits and How It Works. The Rivals, the two fighters at spawn, open it too.</td></tr>
               <tr><th scope="row"><button class="cmd" type="button" data-copy="/accept" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/accept</button></th><td>Accepts a pending duel. If you have several, it shows a list.</td></tr>
               <tr><th scope="row"><button class="cmd" type="button" data-copy="/decline" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/decline</button></th><td>Declines a pending duel.</td></tr>
               <tr><th scope="row"><button class="cmd" type="button" data-copy="/leave" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/leave</button></th><td>Forfeits your duel, stops you spectating, or takes you out of the duel queue or ranked queue.</td></tr>
@@ -140,9 +141,9 @@
             </tbody>
           </table></div>
           <ol class="steps">
-            <li><strong>Challenge</strong>Run <button class="cmd" type="button" data-copy="/duel" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/duel</button>, choose Challenge a Player, then pick the player, the kit and the number of rounds. You can also punch a player at spawn and press <span class="mc">Ask to Duel</span>, or use the Duels entry in the warp menu.</li>
+            <li><strong>Challenge</strong>Run <button class="cmd" type="button" data-copy="/duel" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/duel</button>, choose Challenge, then pick the player, the gamemode and the number of rounds. You can also punch a player at spawn and press <span class="mc">Ask to Duel</span>, or use the Duels entry in the warp menu.</li>
             <li><strong>They answer</strong>The request lasts 60 seconds. The other player gets a form with Accept and Decline, plus a chat line. They can also use <button class="cmd" type="button" data-copy="/accept" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/accept</button> or <button class="cmd" type="button" data-copy="/decline" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/decline</button>.</li>
-            <li><strong>Fight</strong>You are moved to the arena when the match starts.</li>
+            <li><strong>Fight</strong>You are moved to an arena when the match starts.</li>
           </ol>
           <ul class="bullets">
             <li>Rounds can be 1, or best of 2, 3, 4 or 5. The default is best of 3. When <strong>10 or more players</strong> are online the rounds choice is hidden and every casual duel is one round.</li>
@@ -152,13 +153,13 @@
         </section>
 
         <section class="guide-sec" id="arena" aria-labelledby="arena-title">
-          <h2 id="arena-title">The arena, queue and spectating</h2>
-          <p>There is one duel arena, so only one duel can run at a time. If it is busy, you and your opponent join a queue and carry on playing where you are. You are told your place in the queue.</p>
+          <h2 id="arena-title">Arenas, queue and spectating</h2>
+          <p>Normal kits share three arenas: Frostbite, Emberfall and Overgrowth. Gamemodes with a map of their own have two or three copies of it. If every arena for your gamemode is busy, you and your opponent join a queue and carry on playing where you are. You are told your place in the queue.</p>
           <ul class="bullets">
             <li>While you wait you are offered the chance to <strong>spectate</strong> the current match from the stands.</li>
             <li>Using <button class="cmd" type="button" data-copy="/leave" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/leave</button> while spectating stops spectating but keeps your queue place. Using it a second time gives up your place. Using <button class="cmd" type="button" data-copy="/wild" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/wild</button> or <button class="cmd" type="button" data-copy="/rtp" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/rtp</button> also stops spectating.</li>
             <li>Fighters have to stay inside the arena. If you step out, you are teleported back to where you started.</li>
-            <li>Blocks in the arena cannot be broken or placed.</li>
+            <li>Blocks cannot be broken or placed, except in gamemodes about building or digging. Those maps rebuild themselves after the fight.</li>
           </ul>
         </section>
 
@@ -166,7 +167,7 @@
           <h2 id="match-title">How a match works</h2>
           <p>Every round starts with a short intro and a 3 second countdown where you cannot move. Then the chat says <span class="mc">FIGHT!</span>.</p>
           <ul class="bullets">
-            <li>You lose a round when your health would drop to half a heart. You do not really die.</li>
+            <li>With a kit, you lose a round when your health would drop to half a heart. You do not really die. Other <a href="#modes">gamemodes</a> have their own way to win.</li>
             <li>Both of you are healed between rounds.</li>
             <li>Both fighters have <strong>20 hearts</strong> for the fight, whatever your real hearts are. You get your real hearts back afterwards. See <a href="lifesteal.html">lifesteal</a> for hearts.</li>
             <li>Only your opponent can hurt you.</li>
@@ -175,7 +176,7 @@
             <li>Commands are blocked except <button class="cmd" type="button" data-copy="/leave" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/leave</button> and <button class="cmd" type="button" data-copy="/bet" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/bet</button>.</li>
             <li>The result is announced in chat, like <span class="mc">winner defeated loser in a duel, 2-1</span>. Wins and losses are added to your stats.</li>
           </ul>
-          <p>The bar at the top of the screen shows your clicks per second and combo, your opponent's, and the round time. You can hide it by turning off <span class="mc">Bossbar</span> under HUD in settings.</p>
+          <p>The bar at the top of the screen shows your clicks per second and combo, your opponent's, and the round time. You can hide it by turning off <span class="mc">Event Bar</span> in settings.</p>
         </section>
 
         <section class="guide-sec" id="keep" aria-labelledby="keep-title">
@@ -189,20 +190,44 @@
           </ul>
         </section>
 
+        <section class="guide-sec" id="modes" aria-labelledby="modes-title">
+          <h2 id="modes-title">Gamemodes</h2>
+          <p>Besides the <a href="#kits">kits</a>, these gamemodes have rules or a map of their own. Random Mode picks one for you.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th scope="col">Gamemode</th><th scope="col">How it works</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">The Bridge</th><td>Cross the bridge and jump into the hole behind your opponent. First to 5 goals. You respawn every time you die.</td></tr>
+              <tr><th scope="row">Bed Wars</th><td>Stand on the metal blocks of your island for iron and gold, buy gear in the Item Shop, and break their bed so they stop respawning.</td></tr>
+              <tr><th scope="row">Bed Rush</th><td>Bridge across and break the other bed before yours is broken. You respawn every time you die.</td></tr>
+              <tr><th scope="row">SkyWars</th><td>Loot the chests on your island, then bridge to the middle for better gear. One life each round, and the chests refill once.</td></tr>
+              <tr><th scope="row">Blitz</th><td>Start with a wooden sword and race for the chests. After a minute they refill and a Blitz Star appears in the middle.</td></tr>
+              <tr><th scope="row">Mega Walls</th><td>Loot, dig and build until the wall falls. Your hits charge Wrath; use the blaze rod when it is full.</td></tr>
+              <tr><th scope="row">UHC</th><td>Build, dig and pour lava. You do not heal on your own; only golden apples bring your hearts back.</td></tr>
+              <tr><th scope="row">Sumo</th><td>Nobody loses hearts. Knock your opponent off the platform.</td></tr>
+              <tr><th scope="row">Boxing</th><td>Nobody loses hearts. The first to land 100 hits wins the round.</td></tr>
+              <tr><th scope="row">Bow</th><td>Bows only, with cover to hide behind.</td></tr>
+              <tr><th scope="row">Quakecraft</th><td>A one shot railgun. The first to 10 points wins, and you run and jump faster.</td></tr>
+              <tr><th scope="row">Spleef</th><td>Dig the snow away under your opponent.</td></tr>
+              <tr><th scope="row">Bow Spleef</th><td>Shoot the TNT floor away under your opponent.</td></tr>
+            </tbody>
+          </table></div>
+        </section>
+
         <section class="guide-sec" id="kits" aria-labelledby="kits-title">
           <h2 id="kits-title">Kits</h2>
           <p>Pick a kit when you challenge someone. Both fighters get the same one. Every piece of gear has Unbreaking III. Healing means Healing II, and potions are splash potions unless it says drink.</p>
           <div class="table-wrap"><table class="table">
             <thead><tr><th scope="col">Kit</th><th scope="col">Armour</th><th scope="col">Weapons</th><th scope="col">Food</th><th scope="col">Potions</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Iron (default)</th><td>Iron, Protection II</td><td>Iron Sword Sharpness I; Bow Power II; 16 arrows</td><td>16 steak, 6 golden apples</td><td>4 Healing, 2 Swiftness</td></tr>
+              <tr><th scope="row">Classic (default)</th><td>Iron</td><td>Iron Sword; Fishing Rod; Bow; 16 arrows</td><td>16 steak</td><td>None</td></tr>
               <tr><th scope="row">Diamond</th><td>Diamond, Protection II</td><td>Diamond Sword Sharpness III; Bow Power II, Punch I; 16 arrows</td><td>16 steak, 8 golden apples</td><td>8 Healing, 2 Swiftness, 1 Fire Resistance</td></tr>
               <tr><th scope="row">Netherite</th><td>Netherite, Protection IV; boots Feather Falling IV</td><td>Netherite Sword Sharpness V, Fire Aspect II; Bow Power III, Punch I, Flame; 16 arrows</td><td>16 steak, 8 golden apples, 4 enchanted golden apples</td><td>4 Healing, 2 Regeneration, 2 Swiftness, 1 Strength (drink)</td></tr>
               <tr><th scope="row">NoDebuff</th><td>Diamond, Protection II</td><td>Diamond Sword Sharpness I, Fire Aspect II</td><td>8 golden apples</td><td>18 Healing, 6 Swiftness, 1 Fire Resistance</td></tr>
               <tr><th scope="row">Mace PvP</th><td>Diamond, Protection IV; boots Feather Falling IV</td><td>Mace Density V, Breach IV, Wind Burst III; 128 wind charges</td><td>16 steak, 6 golden apples</td><td>3 Healing, 2 Leaping II (drink), 1 Swiftness</td></tr>
               <tr><th scope="row">Spear PvP</th><td>Diamond, Protection III; boots Depth Strider III</td><td>Netherite Spear Sharpness IV, Knockback I</td><td>16 steak, 6 golden apples</td><td>2 Healing, 1 Swiftness, 1 Strength (drink)</td></tr>
               <tr><th scope="row">Axe &amp; Shield</th><td>Netherite, Protection III; Shield in the offhand</td><td>Netherite Axe Sharpness IV</td><td>16 steak, 6 golden apples, 1 enchanted golden apple</td><td>2 Healing, 1 Swiftness</td></tr>
-              <tr><th scope="row">Archer</th><td>Chainmail, Projectile Protection IV; boots Depth Strider III</td><td>Bow Power V, Punch II, Flame, Infinity; Iron Sword Sharpness I; 16 arrows</td><td>16 steak, 6 golden apples</td><td>2 Swiftness, 4 Healing</td></tr>
+              <tr><th scope="row">Bow</th><td>Leather, Projectile Protection I</td><td>Bow Power II, Infinity</td><td>16 steak</td><td>None</td></tr>
+              <tr><th scope="row">UHC</th><td>Diamond, Protection I</td><td>Diamond Sword Sharpness II; Fishing Rod; Bow Power I; water and lava buckets; 64 cobblestone; 8 cobwebs; diamond tools</td><td>6 golden apples</td><td>None</td></tr>
               <tr><th scope="row">OP Kit</th><td>Netherite, Protection IV; boots Feather Falling IV</td><td>Netherite Sword Sharpness V, Fire Aspect II; Bow Power V, Punch II, Flame, Infinity; 16 arrows</td><td>16 steak, 16 golden apples, 8 enchanted golden apples</td><td>4 Healing, 2 Regeneration, 2 Swiftness, 2 Strength (drink)</td></tr>
               <tr><th scope="row">Crystal PvP</th><td>Netherite, Protection IV; boots Feather Falling IV</td><td>Netherite Axe Sharpness V; Netherite Sword Sharpness V; 32 end crystals</td><td>16 steak, 16 golden apples, 8 enchanted golden apples</td><td>4 Healing, 1 Fire Resistance</td></tr>
               <tr><th scope="row">Combo</th><td>Diamond, Protection II</td><td>Iron Sword Sharpness I</td><td>16 steak, 8 golden apples</td><td>4 Healing, 2 Swiftness</td></tr>
@@ -248,7 +273,7 @@
           <ul class="bullets">
             <li><strong>Rating:</strong> everyone starts each season on 1000. It is a hidden number that goes up when you win and down when you lose. A win is worth at least 15, and your rating never goes below 0.</li>
             <li><strong>Placements:</strong> your first 10 matches only tell you "Placement match N/10 done". After the tenth you are told your starting rank.</li>
-            <li><strong>Matches:</strong> best of 3, with both players on the same kit, picked at random from Iron, Diamond, Netherite, NoDebuff, Combo and Axe &amp; Shield. Custom kits are never used.</li>
+            <li><strong>Matches:</strong> best of 3, with both players on the same kit, picked at random from Classic, Diamond, Netherite, NoDebuff, Combo and Axe &amp; Shield. Custom kits are never used.</li>
             <li><strong>Matchmaking:</strong> you can keep playing while you wait. You are skipped while you are in the air, <a href="combat.html">combat tagged</a> or busy with a duel. The rating gap allowed starts at 100 and widens by 10 for every second you wait. The same two players can play at most 4 ranked matches each server day.</li>
             <li>Leaving, forfeiting or disconnecting counts as a loss. There is no betting on ranked.</li>
             <li>Your rank shows on <button class="cmd" type="button" data-copy="/stats" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/stats</button> and on the punch profile as <span class="mc">Unranked (N/10 placed)</span> or the rank and rating.</li>

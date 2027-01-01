@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>CrabSMP Wiki | Minigames</title>
+  <meta name="description" content="The three CrabSMP minigames you can join at any time: The Pit, Arms Race and TNT Run. How they work and what a win pays." />
+  <meta name="author" content="CrabSMP" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#100f12" />
+  <link rel="canonical" href="https://crabsmp.net/wiki/minigames" />
+  <link rel="icon" type="image/png" href="../media/icon-96.png" />
+  <link rel="apple-touch-icon" href="../media/logo.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="CrabSMP" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:title" content="Minigames | CrabSMP Wiki" />
+  <meta property="og:description" content="The Pit, Arms Race and TNT Run: how to join, how to win and what they pay." />
+  <meta property="og:url" content="https://crabsmp.net/wiki/minigames" />
+  <meta property="og:image" content="https://crabsmp.net/media/og.jpg" />
+
+  <script data-cfasync="false">
+    (function (d) {
+      var c = d.documentElement.classList;
+      c.add('js');
+      try { if (sessionStorage.getItem('crab-visit')) c.add('warm'); sessionStorage.setItem('crab-visit', '1'); } catch (e) {}
+      try { if (localStorage.getItem('crab-sound') === 'off') c.add('sound-off'); } catch (e) {}
+      var n = navigator, net = n.connection || {};
+      if (net.saveData || n.deviceMemory <= 2 || (n.deviceMemory <= 4 && n.hardwareConcurrency <= 4)) c.add('lite');
+    })(document);
+  </script>
+  <link rel="expect" href="#main" blocking="render" />
+
+  <link rel="preload" href="../media/fonts/MinecraftTen.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../media/fonts/Mojangles.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../media/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin />
+
+  <link rel="stylesheet" href="../styles/main.css" />
+  <link rel="stylesheet" href="../styles/icons.css" />
+  <link rel="stylesheet" href="../styles/glyphs.css" />
+  <link rel="stylesheet" href="../styles/wiki.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <div class="topbar__side">
+      <a class="topbar__brand" href="../index.html" aria-label="CrabSMP home">
+        <img src="../media/logo-176.webp" alt="" width="44" height="44" />
+      </a>
+      <a class="topbar__live live-pill" href="../status.html" data-live></a>
+    </div>
+    <nav class="topbar__nav" id="site-nav" aria-label="Main">
+      <ul class="topbar__links">
+        <li><a class="topbar__link" href="../index.html"><img class="topbar__ico" src="../media/icons/glyph/castle.png" alt="" />Home</a></li>
+        <li><a class="topbar__link" href="../about.html"><img class="topbar__ico" src="../media/icons/glyph/billboard.png" alt="" />About</a></li>
+        <li><a class="topbar__link" href="../wiki/index.html" aria-current="page"><img class="topbar__ico" src="../media/icons/glyph/book.png" alt="" />Wiki<span class="topbar__mark" aria-hidden="true"></span></a></li>
+        <li><a class="topbar__link" href="https://map.crabsmp.net"><img class="topbar__ico" src="../media/icons/glyph/compass.png" alt="" />Map</a></li>
+        <li><a class="topbar__link" href="../store.html"><img class="topbar__ico" src="../media/icons/glyph/shop.png" alt="" />Store</a></li>
+        <li><a class="topbar__link" href="../vote.html"><img class="topbar__ico" src="../media/icons/glyph/star.png" alt="" />Vote</a></li>
+        <li><a class="topbar__link" href="../status.html"><img class="topbar__ico" src="../media/icons/glyph/mt.png" alt="" />Status</a></li>
+        <li><a class="topbar__link" href="../discord.html" target="_blank" rel="noopener"><img class="topbar__ico" src="../media/icons/glyph/discord.png" alt="" />Discord<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+        <li class="topbar__panel-cta"><a class="mc-btn" href="../index.html#join"><i class="i i-play" aria-hidden="true"></i>Join Server</a></li>
+      </ul>
+    </nav>
+    <div class="topbar__side topbar__side--end">
+      <button class="topbar__key sound" type="button" data-sound-toggle aria-pressed="true" aria-label="Sound">
+        <span class="sound__icon" aria-hidden="true"><span class="sound__bars"><i></i><i></i><i></i></span></span>
+      </button>
+      <a class="mc-btn topbar__cta" href="../index.html#join"><i class="i i-play" aria-hidden="true"></i>Join Server</a>
+      <button class="topbar__key topbar__menu" type="button" aria-expanded="false" aria-controls="site-nav">
+        <i class="i i-menu" aria-hidden="true"></i><span class="visually-hidden">Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="shell shell--wide docs">
+    <aside class="docs__side">
+      <nav class="wiki-nav" aria-label="All guides" data-wiki-nav></nav>
+    </aside>
+    <article class="docs__main">
+      <header class="guide-head" data-enter>
+        <div class="guide-head__bar">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="index.html">Wiki</a><i class="i i-chevron" aria-hidden="true"></i><span>PvP and teams</span>
+          </nav>
+          <button class="search-key" type="button" data-search><i class="i i-search" aria-hidden="true"></i><span>Search</span><kbd class="kbd">/</kbd></button>
+        </div>
+        <div class="guide-head__title">
+          <span class="icon-slot"><img class="glyph" src="../media/icons/glyph/fire.png" alt="" /></span>
+          <h1>Minigames</h1>
+        </div>
+        <p class="lead">Three games you can drop into at any time, with nothing of your own at risk.</p>
+      </header>
+      <nav class="subnav" aria-label="On this page" data-toc data-subnav>
+        <p class="subnav__title" aria-hidden="true">On this page</p>
+        <div class="subnav__track">
+          <a href="#join">Joining</a>
+          <a href="#pit">The Pit</a>
+          <a href="#arms">Arms Race</a>
+          <a href="#tnt">TNT Run</a>
+        </div>
+      </nav>
+      <div class="guide">
+
+        <aside class="tldr" data-pop aria-labelledby="tldr-title">
+          <h2 id="tldr-title">In short</h2>
+          <ul>
+            <li>Run <strong>/duel</strong> or talk to the Rivals at spawn, then pick a game from the list.</li>
+            <li><strong>The Pit</strong> is an endless fight that levels up a skill of its own and pays coins for every kill.</li>
+            <li><strong>Arms Race</strong> gives you a worse weapon with each kill. The first through all 12 wins.</li>
+            <li><strong>TNT Run</strong> drops the floor behind you. The last one standing wins.</li>
+            <li>Everyone plays with <strong>10 hearts</strong>, whatever your own are.</li>
+          </ul>
+        </aside>
+
+        <section class="guide-sec" id="join" aria-labelledby="join-title">
+          <h2 id="join-title">Joining and leaving</h2>
+          <p>Open the Play menu with <button class="cmd" type="button" data-copy="/duel" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/duel</button> or from the Rivals, the two fighters at spawn. You do not need an opponent: pick a game and you are moved there.</p>
+          <ul class="bullets">
+            <li>Your items are put away while you play and given back when you leave. Your real hearts are safe too.</li>
+            <li>Leave with <button class="cmd" type="button" data-copy="/leave" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/leave</button>.</li>
+            <li>Wins in Arms Race and TNT Run pay up to <span class="money">1,000,000 coins</span> a day in total.</li>
+          </ul>
+        </section>
+
+        <section class="guide-sec" id="pit" aria-labelledby="pit-title">
+          <h2 id="pit-title">The Pit</h2>
+          <p>Jump off the top and fight anyone below. You start with chainmail armour, an iron sword, a bow, 16 arrows and a golden apple. Dying only costs you your streak.</p>
+          <ul class="bullets">
+            <li>A kill pays <span class="money">5,000 coins</span> and 50 Pit XP, plus 5 more XP for each kill in your streak, up to 50 extra. It also heals you.</li>
+            <li>From a streak of 5 there is a bounty on you. It grows with each kill, up to <span class="money">50,000 coins</span>, and goes to whoever ends the streak.</li>
+            <li>Killing the same player over and over stops paying in full after 3 kills in 10 minutes.</li>
+            <li>Kills pay up to <span class="money">2,000,000 coins</span> a day.</li>
+          </ul>
+          <p>Pit XP levels up <strong>The Pit</strong>, the sixth <a href="skills.html">skill</a>. Its perks only work in the Pit.</p>
+        </section>
+
+        <section class="guide-sec" id="arms" aria-labelledby="arms-title">
+          <h2 id="arms-title">Arms Race</h2>
+          <p>Everyone starts with the best weapon, and each kill gives you a worse one. The first to get a kill with all 12 wins.</p>
+          <p>The order is: Netherite Sword, Diamond Axe, Crossbow, Diamond Sword, Bow, Iron Axe, Iron Sword, Stone Axe, Stone Sword, Golden Sword, Wooden Sword, Wooden Shovel.</p>
+          <p>A win pays <span class="money">10,000 coins</span> for each rival, up to 5 rivals.</p>
+        </section>
+
+        <section class="guide-sec" id="tnt" aria-labelledby="tnt-title">
+          <h2 id="tnt-title">TNT Run</h2>
+          <p>The floor falls away wherever you stand, so keep moving. There are three floors. Fall through the last one and you are out.</p>
+          <ul class="bullets">
+            <li>A round needs at least 2 players and starts 15 seconds after the second one joins.</li>
+            <li>After 45 seconds the floor starts to crumble by itself, and it gets worse the longer the round lasts.</li>
+            <li>A win pays <span class="money">10,000 coins</span> for each rival.</li>
+          </ul>
+        </section>
+
+        <aside class="help-box" aria-labelledby="help-title">
+          <div>
+            <h2 id="help-title">Need more players?</h2>
+            <p>Ask in the Discord and someone will join you.</p>
+          </div>
+          <div class="help-box__actions">
+            <a class="mc-btn mc-btn--sm" href="../discord.html" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i>Open Discord<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </div>
+        </aside>
+
+        <nav class="pager" aria-label="More guides" data-pager></nav>
+
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer__bedrock" aria-hidden="true"></div>
+  <div class="shell shell--wide">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="../media/logo-176.webp" data-animated="../media/logo-animated.avif" alt="CrabSMP" width="88" height="88" loading="lazy" />
+        <p>The #1 Minecraft Java and Bedrock Lifesteal SMP. Free to play, on every device.</p>
+        <button class="ip-chip" type="button" data-copy="play.crabsmp.net" data-toast-title="Server IP copied" aria-label="Copy server IP, play.crabsmp.net">play.crabsmp.net <i class="i i-copy" aria-hidden="true"></i></button>
+      </div>
+      <nav class="footer__col" aria-labelledby="f-server">
+        <h2 id="f-server">Server</h2>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../wiki/index.html">Wiki</a></li>
+          <li><a href="https://map.crabsmp.net">Live map</a></li>
+          <li><a href="../store.html">Store</a></li>
+          <li><a href="../vote.html">Vote</a></li>
+          <li><a href="../status.html">Status</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-labelledby="f-community">
+        <h2 id="f-community">Community</h2>
+        <ul>
+          <li><a href="https://discord.gg/es6snXqXW5" target="_blank" rel="noopener"><i class="i i-discord" aria-hidden="true"></i> Discord</a></li>
+          <li><a href="https://www.tiktok.com/@Crabrealms" target="_blank" rel="noopener"><i class="i i-tiktok" aria-hidden="true"></i> TikTok</a></li>
+          <li><a href="https://www.youtube.com/@CrabSMP-MinecraftBedrock" target="_blank" rel="noopener"><i class="i i-youtube" aria-hidden="true"></i> YouTube</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-labelledby="f-more">
+        <h2 id="f-more">More</h2>
+        <ul>
+          <li><a href="../index.html#rules">Rules</a></li>
+          <li><a href="../terms.html">Terms of service</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../index.html?intro=1" data-replay-intro>Replay intro</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer__legal">
+      <p>&copy; 2026 CrabSMP. All rights reserved.</p>
+      <p>NOT AN OFFICIAL MINECRAFT SERVICE. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+      <p>CrabSMP is run by Ozorical. Contact: <a class="link" href="mailto:ozorical@icloud.com">ozorical@icloud.com</a></p>
+    </div>
+  </div>
+</footer>
+
+<script data-cfasync="false" fetchpriority="high" src="../javascript/sfx.js" defer></script>
+<script data-cfasync="false" fetchpriority="high" src="../javascript/vfx.js" defer></script>
+<script data-cfasync="false" fetchpriority="high" src="../javascript/crab.js" defer></script>
+<script data-cfasync="false" src="../javascript/wiki.js" defer></script>
+</body>
+</html>
