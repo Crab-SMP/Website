@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>CrabSMP Wiki | Getting started</title>
-  <meta name="description" content="How to join CrabSMP on PC, mobile and console, what happens on your first join, your starter kit, and a plan for your first ten minutes." />
+  <meta name="description" content="How to join CrabSMP on Java and Bedrock, how to move your Bedrock progress to Java, what happens on your first join, your starter kit, and a plan for your first ten minutes." />
   <meta name="author" content="CrabSMP" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#100f12" />
@@ -100,6 +100,7 @@
         <p class="subnav__title" aria-hidden="true">On this page</p>
         <div class="subnav__track">
           <a href="#join">Joining</a>
+          <a href="#editions">Java and Bedrock</a>
           <a href="#first-join">Your first join</a>
           <a href="#protection">New player protection</a>
           <a href="#starter-kit">Starter kit</a>
@@ -113,7 +114,8 @@
         <aside class="tldr" data-pop aria-labelledby="tldr-title">
           <h2 id="tldr-title">In short</h2>
           <ul>
-            <li>Join at <strong>play.crabsmp.net</strong>, port <strong>19132</strong>. It is free on every device.</li>
+            <li>Join at <strong>play.crabsmp.net</strong> on Java or Bedrock. Bedrock also uses port <strong>19132</strong>; Java needs no port.</li>
+            <li>Moving from Bedrock to Java? <strong>/linkaccount</strong> brings your progress with you.</li>
             <li>You start with a <strong>starter kit</strong> and <strong>5 minutes</strong> of protection from all damage.</li>
             <li>Your kit comes back from the starter chest or <span class="mc">/starterkit</span> every 10 minutes.</li>
             <li>The <strong>MENU</strong> item opens everything. It is given back every time you join or respawn.</li>
@@ -123,9 +125,21 @@
 
         <section class="guide-sec" id="join" aria-labelledby="join-title">
           <h2 id="join-title">Joining</h2>
-          <p>CrabSMP runs on Minecraft Bedrock, so phones, consoles and PCs can all play together.</p>
+          <p>CrabSMP runs on Java and Bedrock, so phones, consoles and PCs can all play together in one world.</p>
 
-          <h3>PC and mobile</h3>
+          <h3>Java Edition</h3>
+          <ol class="steps">
+            <li><strong>Pick a version</strong>Any 26.x version of Java Edition works. You need a paid Minecraft account; cracked clients are not supported.</li>
+            <li><strong>Open the server list</strong>Go to Multiplayer, then Add Server.</li>
+            <li><strong>Enter the address</strong>The address is <span class="mc">play.crabsmp.net</span>. There is no port to type.</li>
+          </ol>
+          <div class="copyrow">
+            <span class="copyrow__label">Server Address</span>
+            <code class="copyrow__value">play.crabsmp.net</code>
+            <button class="mc-btn mc-btn--sm" type="button" data-copy="play.crabsmp.net" data-toast-title="Server IP copied"><span class="swap"><span class="swap__idle"><i class="i i-copy" aria-hidden="true"></i> Copy IP</span><span class="swap__done"><i class="i i-check" aria-hidden="true"></i> Copied!</span></span></button>
+          </div>
+
+          <h3>Bedrock on PC and mobile</h3>
           <ol class="steps">
             <li><strong>Open the server list</strong>In Minecraft Bedrock, go to Servers, then Add Server.</li>
             <li><strong>Enter the address</strong>Server IP is <span class="mc">play.crabsmp.net</span>.</li>
@@ -137,7 +151,7 @@
             <button class="mc-btn mc-btn--sm" type="button" data-copy="play.crabsmp.net" data-toast-title="Server IP copied"><span class="swap"><span class="swap__idle"><i class="i i-copy" aria-hidden="true"></i> Copy IP</span><span class="swap__done"><i class="i i-check" aria-hidden="true"></i> Copied!</span></span></button>
           </div>
 
-          <h3>Console</h3>
+          <h3>Bedrock on console</h3>
           <p>Consoles cannot add a server by address, so use one of these.</p>
           <ol class="steps">
             <li><strong>Method 1: the Realm code</strong>Join through the Realm code below and accept the invite.</li>
@@ -151,7 +165,7 @@
           </div>
 
           <h3>Friend Connect</h3>
-          <p>This works on any device.</p>
+          <p>This works on any Bedrock device.</p>
           <ol class="steps">
             <li><strong>Add the friend</strong>In Minecraft, add the gamertag below as a friend.</li>
             <li><strong>Wait</strong>Give it about 30 seconds.</li>
@@ -163,6 +177,25 @@
             <button class="mc-btn mc-btn--sm" type="button" data-copy="JoinCrabMC" data-toast-title="Gamertag copied" data-toast-icon="../media/icons/glyph/friends.png"><span class="swap"><span class="swap__idle"><i class="i i-copy" aria-hidden="true"></i> Copy gamertag</span><span class="swap__done"><i class="i i-check" aria-hidden="true"></i> Copied!</span></span></button>
           </div>
           <div class="note note--warn"><img class="glyph glyph--1" src="../media/icons/glyph/warning.png" alt="" /><p class="note__label">Joined from a friend invite?</p><p>On the welcome screen press <span class="mc">Play</span>, then add the server on the profile that opens. If you skip this, you will not be able to join back.</p></div>
+        </section>
+
+        <section class="guide-sec" id="editions" aria-labelledby="editions-title">
+          <h2 id="editions-title">Java and Bedrock</h2>
+          <p>Java and Bedrock players share the same world and economy, and the features are the same on both.</p>
+
+          <h3>Move your Bedrock progress to Java</h3>
+          <ol class="steps">
+            <li><strong>Run the command</strong>In game, type <button class="cmd" type="button" data-copy="/linkaccount" data-toast-title="Command copied" data-toast-icon="../media/icons/glyph/chat.png">/linkaccount</button>.</li>
+            <li><strong>Follow the instructions</strong>The game tells you what to do next.</li>
+            <li><strong>Carry on playing</strong>Once the accounts are linked, everything you earned on Bedrock is there on Java.</li>
+          </ol>
+          <div class="note"><img class="glyph glyph--1" src="../media/icons/glyph/discord.png" alt="" /><p class="note__label">Not the Discord command</p><p>/linkaccount joins your Java and Bedrock accounts. To link your Discord, use <span class="mc">/link</span> in Discord instead. See <a href="discord.html#link">Linking your account</a>.</p></div>
+
+          <h3>What is different on Java</h3>
+          <ul class="bullets">
+            <li><strong>Menus look plainer.</strong> The custom menu designs are only on Bedrock.</li>
+            <li><strong>You cannot see your own cosmetics.</strong> Other players still see them on you.</li>
+          </ul>
         </section>
 
         <section class="guide-sec" id="first-join" aria-labelledby="first-join-title">
@@ -308,7 +341,7 @@
     <div class="footer__grid">
       <div class="footer__brand">
         <img src="../media/logo-176.webp" data-animated="../media/logo-animated.avif" alt="CrabSMP" width="88" height="88" loading="lazy" />
-        <p>The #1 Minecraft Bedrock Lifesteal SMP. Free to play, on every device.</p>
+        <p>The #1 Minecraft Java and Bedrock Lifesteal SMP. Free to play, on every device.</p>
         <button class="ip-chip" type="button" data-copy="play.crabsmp.net" data-toast-title="Server IP copied" aria-label="Copy server IP, play.crabsmp.net">play.crabsmp.net <i class="i i-copy" aria-hidden="true"></i></button>
       </div>
       <nav class="footer__col" aria-labelledby="f-server">

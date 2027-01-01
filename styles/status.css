@@ -120,7 +120,7 @@
 
 .details {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   background: var(--surface);
   border: var(--border);
   box-shadow: var(--bevel);
@@ -129,7 +129,8 @@
   padding: 22px 22px 24px;
   border-left: var(--g) solid var(--line);
 }
-.details > div:first-child { border-left: 0; }
+.details > div:nth-child(3n + 1) { border-left: 0; }
+.details > div:nth-child(n + 4) { border-top: var(--g) solid var(--line); }
 .details dt {
   font-family: var(--font-ui);
   font-size: 14px;

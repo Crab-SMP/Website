@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>CrabSMP | MCBE Lifesteal</title>
-  <meta name="description" content="CrabSMP is the top Minecraft Bedrock Lifesteal SMP: play on Xbox, PlayStation, Switch, Mobile, or PC. Bounties, auction house, player economy. Free to play. Join now!" />
-  <meta name="keywords" content="Minecraft Bedrock server 2026, Bedrock Lifesteal SMP, Xbox Minecraft server, PlayStation Minecraft server, Switch Minecraft server, best Bedrock SMP, CrabSMP, Minecraft Bedrock realms, lifesteal Minecraft, free Minecraft Bedrock server" />
+  <title>CrabSMP | Java &amp; Bedrock Lifesteal</title>
+  <meta name="description" content="CrabSMP is the top Minecraft Java and Bedrock Lifesteal SMP: play on Xbox, PlayStation, Switch, Mobile, or PC. Bounties, auction house, player economy. Free to play. Join now!" />
+  <meta name="keywords" content="Minecraft Java server, Java Lifesteal SMP, Java and Bedrock crossplay server, Minecraft Bedrock server, Bedrock Lifesteal SMP, Xbox Minecraft server, PlayStation Minecraft server, Switch Minecraft server, best Bedrock SMP, CrabSMP, Minecraft Bedrock realms, lifesteal Minecraft, free Minecraft Bedrock server" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#100f12" />
   <link rel="canonical" href="https://crabsmp.net" />
@@ -14,8 +14,8 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="CrabSMP" />
-  <meta property="og:title" content="CrabSMP | #1 Minecraft Bedrock Lifesteal SMP" />
-  <meta property="og:description" content="Bedrock Lifesteal SMP: bounties, auction house, player economy. Play on Xbox, PlayStation, Switch, Mobile, or PC. Free to play. Join now!" />
+  <meta property="og:title" content="CrabSMP | #1 Minecraft Java &amp; Bedrock Lifesteal SMP" />
+  <meta property="og:description" content="Java and Bedrock Lifesteal SMP: bounties, auction house, player economy. Play on Xbox, PlayStation, Switch, Mobile, or PC. Free to play. Join now!" />
   <meta property="og:url" content="https://crabsmp.net" />
   <meta property="og:image" content="https://crabsmp.net/media/og.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -51,8 +51,8 @@
     "@type": "VideoGame",
     "name": "CrabSMP",
     "url": "https://crabsmp.net",
-    "description": "A free Minecraft Bedrock lifesteal SMP with bounties, an auction house and a player-run economy.",
-    "gamePlatform": ["Xbox", "PlayStation", "Nintendo Switch", "Android", "iOS", "Windows"],
+    "description": "A free Minecraft Java and Bedrock lifesteal SMP with bounties, an auction house and a player-run economy.",
+    "gamePlatform": ["Xbox", "PlayStation", "Nintendo Switch", "Android", "iOS", "Windows", "macOS", "Linux"],
     "genre": "Survival multiplayer",
     "image": "https://crabsmp.net/media/og.jpg"
   }
@@ -128,10 +128,16 @@
              sizes="(max-width: 760px) 130px, 250px" data-animated="media/logo-animated.avif" alt="CrabSMP" width="400" height="400" />
         <span class="splash" aria-hidden="true">Free to play!</span>
       </div>
-      <h1 class="hero__title display-hero on-image" id="hero-title" data-enter data-split>The #1 Bedrock Lifesteal SMP</h1>
+      <h1 class="hero__title display-hero on-image" id="hero-title" data-enter data-split data-titles="The #1 Java &amp; Bedrock Lifesteal SMP|Now with Java support|Now with Bedrock and Java support|One world for Java and Bedrock|Steal hearts on Java or Bedrock|Fight for hearts on any edition">The #1 Java &amp; Bedrock Lifesteal SMP</h1>
+      <script data-cfasync="false">
+        (function (title) {
+          var list = title.getAttribute('data-titles').split('|');
+          title.textContent = list[Math.floor(Math.random() * list.length)];
+        })(document.getElementById('hero-title'));
+      </script>
       <p class="hero__lead lead" data-enter>
         Fight for hearts, hunt bounties and run the auction house, on Xbox,
-        PlayStation, Switch, mobile and PC. Free to play.
+        PlayStation, Switch, mobile and PC. Java and Bedrock, free to play.
       </p>
       <div class="hero__actions" data-enter>
         <button class="ip-field" type="button" data-copy="play.crabsmp.net" data-toast-title="Server IP copied" aria-label="Copy server IP, play.crabsmp.net">
@@ -309,7 +315,7 @@
         <article class="tile tile--devices" data-reveal>
           <div class="tile__body">
             <h3 class="tile__title">One world. Every device.</h3>
-            <p>Console, mobile and PC players share one world and one economy.</p>
+            <p>Java and Bedrock players share one world and one economy, on console, mobile and PC.</p>
           </div>
           <ul class="devices" data-cycle aria-label="Supported platforms">
             <li>Xbox</li>
@@ -513,21 +519,35 @@
       <header class="head head--center">
         <p class="label">Join</p>
         <h2 class="display-1 on-image" id="join-title" data-reveal data-split>Your world is <em>waiting.</em></h2>
-        <p class="lead" data-reveal>Free on every Bedrock device. You need your own copy of Minecraft Bedrock Edition. Pick yours.</p>
+        <p class="lead" data-reveal>Free on Java and Bedrock. You need your own copy of Minecraft, in either edition. Pick yours.</p>
       </header>
 
       <div class="join__box" data-reveal="zoom">
-        <div class="seg" role="tablist" aria-label="Choose your device" data-detect>
-          <button class="seg__tab" role="tab" id="jt-pc" aria-controls="join-pc" aria-selected="true" data-platform="pc" type="button"><img class="glyph glyph--1" src="media/icons/glyph/tpa.png" alt="" /> PC &amp; Mobile</button>
+        <div class="seg" role="tablist" aria-label="Choose how you play" data-detect>
+          <button class="seg__tab" role="tab" id="jt-pc" aria-controls="join-pc" aria-selected="true" data-platform="pc" type="button"><img class="glyph glyph--1" src="media/icons/glyph/tpa.png" alt="" /> Bedrock</button>
+          <button class="seg__tab" role="tab" id="jt-java" aria-controls="join-java" aria-selected="false" data-platform="java" type="button"><img class="glyph glyph--1" src="media/icons/glyph/globe.png" alt="" /> Java</button>
           <button class="seg__tab" role="tab" id="jt-console" aria-controls="join-console" aria-selected="false" data-platform="console" type="button"><img class="glyph glyph--1" src="media/icons/glyph/freeplay.png" alt="" /> Console</button>
           <button class="seg__tab" role="tab" id="jt-friend" aria-controls="join-friend" aria-selected="false" data-platform="friend" type="button"><img class="glyph glyph--1" src="media/icons/glyph/friends.png" alt="" /> Friend Connect</button>
         </div>
 
         <div class="join__panel" role="tabpanel" id="join-pc" aria-labelledby="jt-pc">
           <ol class="join__steps">
-            <li>Open Minecraft Bedrock and go to <strong>Servers</strong>.</li>
+            <li>On PC or mobile, open Minecraft Bedrock and go to <strong>Servers</strong>.</li>
             <li>Hit <strong>Add Server</strong> and enter the address below.</li>
             <li>Leave the port at the default, <strong>19132</strong>, and join.</li>
+          </ol>
+          <div class="copyrow">
+            <span class="copyrow__label">Server Address</span>
+            <code class="copyrow__value">play.crabsmp.net</code>
+            <button class="mc-btn mc-btn--sm" type="button" data-copy="play.crabsmp.net" data-toast-title="Server IP copied"><span class="swap"><span class="swap__idle"><i class="i i-copy" aria-hidden="true"></i> Copy IP</span><span class="swap__done"><i class="i i-check" aria-hidden="true"></i> Copied!</span></span></button>
+          </div>
+        </div>
+
+        <div class="join__panel" role="tabpanel" id="join-java" aria-labelledby="jt-java">
+          <ol class="join__steps">
+            <li>Open Minecraft Java Edition on any <strong>26.x</strong> version and go to <strong>Multiplayer</strong>.</li>
+            <li>Hit <strong>Add Server</strong> and enter the address below. There is no port to type.</li>
+            <li>Played on Bedrock before? Type <strong>/linkaccount</strong> in game and follow the instructions to bring your progress over.</li>
           </ol>
           <div class="copyrow">
             <span class="copyrow__label">Server Address</span>
@@ -552,7 +572,7 @@
 
         <div class="join__panel" role="tabpanel" id="join-friend" aria-labelledby="jt-friend">
           <ol class="join__steps">
-            <li>On any device, add the gamertag below as a <strong>friend</strong> in Minecraft.</li>
+            <li>On any Bedrock device, add the gamertag below as a <strong>friend</strong> in Minecraft.</li>
             <li>Wait about thirty seconds.</li>
             <li>Join the world from your <strong>Friends</strong> tab.</li>
           </ol>
@@ -574,7 +594,7 @@
     <div class="footer__grid">
       <div class="footer__brand">
         <img src="media/logo-176.webp" data-animated="media/logo-animated.avif" alt="CrabSMP" width="88" height="88" loading="lazy" />
-        <p>The #1 Minecraft Bedrock Lifesteal SMP. Free to play, on every device.</p>
+        <p>The #1 Minecraft Java and Bedrock Lifesteal SMP. Free to play, on every device.</p>
         <button class="ip-chip" type="button" data-copy="play.crabsmp.net" data-toast-title="Server IP copied" aria-label="Copy server IP, play.crabsmp.net">play.crabsmp.net <i class="i i-copy" aria-hidden="true"></i></button>
       </div>
       <nav class="footer__col" aria-labelledby="f-server">

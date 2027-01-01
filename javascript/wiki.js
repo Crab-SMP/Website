@@ -2,7 +2,7 @@
   'use strict';
 
   var GUIDES = [
-    { t: 'Getting started', u: 'getting-started.html', c: 'New players', i: 'gift', d: 'Join, your first ten minutes and what to do next.', k: 'new join first starter kit wild rtp how to play beginner' },
+    { t: 'Getting started', u: 'getting-started.html', c: 'New players', i: 'gift', d: 'Join, your first ten minutes and what to do next.', k: 'java edition bedrock linkaccount transfer progress new join first starter kit wild rtp how to play beginner' },
     { t: 'Spawn map', u: 'spawn.html', c: 'New players', i: 'compass', d: 'Every NPC, warp and spot at spawn on one map.', k: 'map hub npc warps arena pond spawn jukebox music mailbox afk low end parkour timer checkpoint' },
     { t: 'Commands', u: 'commands.html', c: 'New players', i: 'chat', d: 'Every command you can type, and what it does.', k: 'commands list help slash worth chatgames tpa tpaccept tpdeny pay mail mailbox quests playtime song swap javapvp afk pvp freeplay' },
     { t: 'Rules and fair play', u: 'rules.html', c: 'New players', i: 'warning', d: 'What gets you warned, muted or banned.', k: 'rules ban mute hacking duping alts afk translate translation language automod chat' },

@@ -609,7 +609,7 @@
       'Now with bounties!',
       'Join a faction!',
       'All. For. You.',
-      '100% Bedrock!',
+      'Now on Java!',
       'Also try the Nether!',
       'Not pay to win!',
       'Hearts are earned!'
