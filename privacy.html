@@ -178,7 +178,7 @@
           <ul class="policy-list">
             <li><strong>Identity</strong>: your Minecraft username, your Xbox user ID (XUID), your client UUID, and when we first and last saw you. This is the same on Java and Bedrock.</li>
             <li><strong>Device type</strong>: we read which kind of device you play on (Windows, Xbox and so on). It is kept as a tag on your player and shown on your nametag and in the Discord player list.</li>
-            <li><strong>IP address on Java</strong>: if you join from Java Edition, we store the IP address you connect from. We use it to detect VPNs and for other connection filtering.</li>
+            <li><strong>IP address on Java</strong>: if you join from Java Edition, we store the IP address you connect from. We use it for connection filtering, and send it to a lookup service called ipapi to check whether it belongs to a VPN (see <a href="#third-parties">Third-Party Services</a>).</li>
             <li><strong>IP address on Bedrock</strong>: Bedrock connections to the game server pass through Verixen (<a href="https://dashboard.verixen.com" target="_blank" rel="noopener noreferrer">dashboard.verixen.com</a>), which handles them under its own terms and privacy policy. While you are online the server software may be able to see the address you connect from, and a data request export can include it. We do not keep your Bedrock IP address in our player database. The exception is voting, on either edition: vote sites pass us an address with each vote, which we do store (see below).</li>
             <li><strong>Game progress</strong>: kills, deaths, level, experience, coins, bounty, blocks broken and placed, playtime, ranks, and the contents of your inventory, armour, off-hand, ender chest and vaults. Also your nickname, bio, faction and faction role, homes, battle pass, quests, settings, mail and auction listings.</li>
             <li><strong>Chat</strong>: in-game chat is relayed to a channel in our Discord with your player name and rank.</li>
@@ -222,11 +222,11 @@
           <h2>Data Sharing</h2>
           <p>We do not sell or rent your personal data. We share limited data in the following circumstances:</p>
           <ul class="policy-list">
-            <li><strong>Service providers</strong>: the companies listed under <a href="#third-parties">Third-Party Services</a>, which host, deliver, pay for or display parts of CrabSMP.</li>
+            <li><strong>Service providers</strong>: the companies listed under <a href="#third-parties">Third-Party Services</a>, which host, deliver, protect, pay for or display parts of CrabSMP.</li>
             <li><strong>Legal obligations</strong>: if required by law or to protect the rights and safety of CrabSMP and its players.</li>
             <li><strong>Moderation networks</strong>: shared ban lists (Minecraft username and UUID only) with partner networks to protect the community.</li>
           </ul>
-          <p>Discord, Cloudflare, Tebex and PayPal may process data outside the UK and the European Economic Area. Their own privacy policies describe the safeguards they use.</p>
+          <p>Discord, Cloudflare, Tebex, PayPal and ipapi may process data outside the UK and the European Economic Area. Their own privacy policies describe the safeguards they use.</p>
         </section>
 
         <section class="policy" id="cookies">
@@ -323,6 +323,13 @@
               <div>
                 <strong>Cloudflare</strong>
                 <p>Hosts crabsmp.net and runs the worker that answers the server status requests. Its logs include visitor IP addresses, under <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare&rsquo;s privacy policy</a>.</p>
+              </div>
+            </div>
+            <div class="party">
+              <span class="party__icon"><img class="glyph" src="media/icons/glyph/globe.png" alt="" /></span>
+              <div>
+                <strong>ipapi</strong>
+                <p>Checks whether a Java player is connecting through a VPN. Our server sends it the IP address the player connects from, and it answers with what it knows about that address. It handles the request under its own privacy policy.</p>
               </div>
             </div>
             <div class="party">
